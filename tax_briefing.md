@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-11-28 16:01
+# Tax Intelligence Briefing - 2026-11-28 22:01
 
-Global tax policy continues to experience structural transformations driven by the worldwide operationalization of OECD Pillar Two rules, increasing geopolitical tariff protections, and accelerated continuous transaction controls through digital e-invoicing frameworks like Singapore's GST InvoiceNow mandate. Jurisdictions are actively balancing regional economic competitiveness with stringent international transparency standards.
+Global tax policy in late 2026 is defined by rapid protectionist tariff escalations and strict operationalization of international tax standards. While multinational corporations face heavy administrative compliance requirements under OECD Pillar Two global minimum tax rules, regional hubs across ASEAN are aggressively recalibrating domestic corporate tax structures to protect trade competitiveness. Simultaneously, tax authorities are accelerating digital transformation by mandating Peppol-based continuous transaction controls and structured e-invoicing frameworks like Singapore's GST InvoiceNow initiative.
