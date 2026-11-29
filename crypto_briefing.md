@@ -1,3 +1,3 @@
-# Crypto Intelligence Briefing - 2026-11-29 16:01
+# Crypto Intelligence Briefing - 2026-11-29 22:01
 
 The cryptographic and institutional landscape continues to pivot around structural adoption dynamics and legislative developments. The stalling of the Digital Asset Market Clarity Act in the US Senate has reinforced developer incentives toward non-regulatory and decidable programming environments like Clarity on Bitcoin to rival EVM complexity. Meanwhile, Ethereum maintains its standard as the foundational DeFi liquidity engine, while native cross-chain BTC-to-ETH routing protocols and institutional BTC ETF integration drive cross-ecosystem liquidity and sovereign asset integration.
