@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-11-30 16:01
+# Tax Intelligence Briefing - 2026-11-30 22:01
 
-Global tax policy in late 2026 remains centered on the enforcement and institutionalization of the OECD Pillar Two 15% minimum corporate tax, alongside heightened trade protectionism and unilateral tariff actions. Concurrently, tax administrations are aggressively scaling up digital compliance mandates, particularly Peppol-based e-invoicing networks like Singapore's InvoiceNow, to close indirect tax gaps and modernize compliance.
+Global tax policy continues its heavy structural transition around the institutionalization of the OECD Pillar Two 15% minimum corporate tax, alongside steady enforcement of digital e-invoicing networks such as Singapore's InvoiceNow. Statutory corporate tax rates globally have largely stabilized, arresting previous downward trends while countries aggressively adapt to international minimum tax requirements and evolving trade protectionism.
