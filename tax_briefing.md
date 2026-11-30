@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-11-29 22:01
+# Tax Intelligence Briefing - 2026-11-30 04:01
 
-Global tax policy continues to experience high turbulence driven by aggressive trade protectionism and the formal operationalization of international tax frameworks. Multinational enterprises are aggressively managing compliance overhead under the OECD Pillar Two 15% global minimum tax. Meanwhile, trade protectionism is expanding via swift tariff escalations and structured supply chain realignments, while regional hubs like ASEAN balance statutory incentives with digital tax administration mandates.
+Global tax policy in late 2026 exhibits structural stabilization in statutory corporate tax rates alongside intensified operational enforcement of international tax frameworks like OECD Pillar Two. While statutory corporate income tax rates have arrested their decades-long decline, multinational enterprises face mounting operational complexity from trade tariffs, regional tax competition within economic blocks like ASEAN, and aggressive digital tax compliance enforcement via mandatory continuous transaction controls such as Peppol-powered e-invoicing networks.
