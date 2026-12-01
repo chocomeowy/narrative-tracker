@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T04:01:07.706751Z",
-  "executive_briefing": "Institutional capital allocation into Bitcoin spot ETFs and corporate treasuries has surpassed $100 billion, firmly establishing BTC as a macro institutional reserve asset. In parallel, technical architecture is evolving away from centralized bridge dependencies toward trustless native cross-chain swaps between BTC and ETH using non-custodial DEX liquidity pools. Meanwhile, legislative inertia surrounding US market structure\u2014highlighted by the failure of the CLARITY Act\u2014has reinforced developer interest in deterministic, decidable execution environments like Clarity for Bitcoin L2s. This offers a predictable alternative to EVM complexity as Ethereum maintains its baseline role as the primary settlement and liquidity hub for global decentralized finance.",
+  "last_updated": "2026-12-01T10:01:13.725768Z",
+  "executive_briefing": "Institutional allocation into Bitcoin spot ETFs and corporate treasuries continues to expand, cementing BTC as a cornerstone macro reserve asset. Simultaneously, the regulatory landscape remains fragmented following the legislative stall of the CLARITY Act in the US Senate, prompting developers to double down on deterministic, decidable execution frameworks like Clarity for Bitcoin L2 architectures. In the cross-chain space, trustless atomic swaps between native BTC and ETH are bypassing traditional bridge risks, while Ethereum maintains its dominance as the central settlement and liquidity layer for decentralized finance.",
   "trends": [
     {
       "id": "clarity-based-bitcoin-smart-contracts",
@@ -8,15 +8,15 @@
       "stage": "Incubation",
       "velocity": "Medium",
       "category": "Bitcoin L2 & Smart Contracts",
-      "summary": "Development of decidable, deterministic smart contract environments on Bitcoin using Clarity is expanding as an alternative to EVM execution risk, sustained by legislative gridlock around US market structure legislation.",
+      "summary": "Development of decidable, deterministic smart contract environments on Bitcoin using Clarity is expanding as a predictable alternative to Turing-complete EVM execution risk, fueled by regulatory stagnation around US market structure legislation.",
       "evidence": [
-        "Failure of the US Senate to advance the CLARITY Act in late 2026.",
-        "Developer preference for predictable, decidable execution paradigms over Turing-complete EVM complexity on Bitcoin layers."
+        "Failure of the US Senate to advance the CLARITY Act following bipartisan committee debate and updated draft releases.",
+        "Developer preference for predictable, decidable execution paradigms over EVM complexity on Bitcoin layers."
       ],
       "source_links": [
         "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
         "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text",
-        "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act"
+        "https://www.lummis.senate.gov/press-releases/lummis-boozman-scott-release-final-clarity-act-text"
       ],
       "source_details": [
         {
@@ -32,8 +32,8 @@
           "published_date": null
         },
         {
-          "url": "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act",
-          "domain": "banking.senate.gov",
+          "url": "https://www.lummis.senate.gov/press-releases/lummis-boozman-scott-release-final-clarity-act-text",
+          "domain": "lummis.senate.gov",
           "type": "primary",
           "published_date": null
         }
@@ -48,7 +48,7 @@
         "source_risk": "low"
       },
       "confidence": 0.94,
-      "reasoning": "Legislative stagnation creates a regulatory vacuum while technical developers continue building decidable contract frameworks like Clarity to minimize smart contract attack vectors on Bitcoin L2s.",
+      "reasoning": "Legislative gridlock on the federal level reinforces the need for developers to build deterministic code frameworks like Clarity on Bitcoin layers to avoid broad regulatory ambiguity.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -56,8 +56,12 @@
         "previous_stage": "Incubation",
         "velocity_delta": 0,
         "previous_velocity": "Medium",
-        "new_sources": [],
-        "dropped_sources": [],
+        "new_sources": [
+          "https://www.lummis.senate.gov/press-releases/lummis-boozman-scott-release-final-clarity-act-text"
+        ],
+        "dropped_sources": [
+          "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act"
+        ],
         "summary_changed": true
       }
     },
@@ -67,17 +71,14 @@
       "stage": "Breakthrough",
       "velocity": "High",
       "category": "Interoperability & DeFi",
-      "summary": "Decentralized liquidity protocols such as THORChain enable trustless atomic swaps directly between native BTC and ETH, significantly reducing ecosystem reliance on synthetic ERC-20 wrappers like WBTC and centralized bridges.",
+      "summary": "Decentralized liquidity protocols enabling trustless atomic swaps directly between native BTC and ETH are scaling rapidly, diminishing reliance on synthetic wrappers and vulnerable centralized bridges.",
       "evidence": [
-        "Expanded throughput and liquidity across THORChain and non-custodial cross-chain DEX protocols.",
-        "Active migration of users away from centralized bridge infrastructure to native cross-chain liquidity pools."
+        "Growth of non-custodial cross-chain DEX liquidity protocols handling native asset swaps.",
+        "User migration away from traditional centralized bridge infrastructure toward trustless multi-chain routing."
       ],
       "source_links": [
         "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps",
-        "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange",
-        "https://trustwallet.com/blog/academy/cross-chain-swaps-explained",
-        "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi",
-        "https://dailycoin.com/best-cross-chain-bridges-in-crypto"
+        "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange"
       ],
       "source_details": [
         {
@@ -91,37 +92,19 @@
           "domain": "hackread.com",
           "type": "secondary",
           "published_date": null
-        },
-        {
-          "url": "https://trustwallet.com/blog/academy/cross-chain-swaps-explained",
-          "domain": "trustwallet.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi",
-          "domain": "bitunix.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://dailycoin.com/best-cross-chain-bridges-in-crypto",
-          "domain": "dailycoin.com",
-          "type": "secondary",
-          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 5,
+        "total_sources": 2,
         "primary_source_count": 0,
-        "secondary_source_count": 5,
+        "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
         "source_risk": "medium"
       },
-      "confidence": 0.96,
-      "reasoning": "Operational liquidity across non-custodial cross-chain DEX protocols confirms a structural shift toward native asset swaps, mitigating smart contract bridge vulnerability risks.",
+      "confidence": 0.95,
+      "reasoning": "Sustained operational volumes across cross-chain atomic swap infrastructure validate the technical shift toward trustless native interoperability.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -129,10 +112,12 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [
-          "https://dailycoin.com/best-cross-chain-bridges-in-crypto"
+        "new_sources": [],
+        "dropped_sources": [
+          "https://dailycoin.com/best-cross-chain-bridges-in-crypto",
+          "https://trustwallet.com/blog/academy/cross-chain-swaps-explained",
+          "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi"
         ],
-        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -142,24 +127,24 @@
       "stage": "Peak Hype",
       "velocity": "High",
       "category": "Smart Contracts & DeFi",
-      "summary": "Ethereum remains the dominant global liquidity hub and baseline execution layer for decentralized finance, backed by established ERC token standards and expanding Layer-2 ecosystems.",
+      "summary": "Ethereum maintains its position as the preeminent global settlement layer and liquidity hub for decentralized finance, supported by widespread ERC standards and mature L2 ecosystems.",
       "evidence": [
-        "Dominant share of total value locked (TVL) and institutional DeFi tooling concentrated on Ethereum and L2 networks.",
-        "Widespread implementation of ERC standards for cross-chain liquidity routing and tokenization."
+        "Dominance in total value locked and institutional-grade DeFi tooling concentrated on Ethereum and its L2 networks.",
+        "Continuous ecosystem integration of ERC standards for tokenization and liquidity routing."
       ],
       "source_links": [
-        "https://ethereum.org/bridges",
-        "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance"
+        "https://ethereum.org",
+        "https://en.wikipedia.org/wiki/Ethereum"
       ],
       "source_details": [
         {
-          "url": "https://ethereum.org/bridges",
+          "url": "https://ethereum.org",
           "domain": "ethereum.org",
           "type": "primary",
           "published_date": null
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance",
+          "url": "https://en.wikipedia.org/wiki/Ethereum",
           "domain": "en.wikipedia.org",
           "type": "wikipedia",
           "published_date": null
@@ -174,8 +159,8 @@
         "has_primary_sources": true,
         "source_risk": "low"
       },
-      "confidence": 0.95,
-      "reasoning": "Ethereum's entrenched developer network effects, composability, and liquidity sustain its role as the default settlement standard for global DeFi.",
+      "confidence": 0.96,
+      "reasoning": "Ethereum's deeply rooted network effects and extensive developer tooling continue to cement its status as the default execution layer for global DeFi.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -184,9 +169,13 @@
         "velocity_delta": 0,
         "previous_velocity": "High",
         "new_sources": [
-          "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance"
+          "https://en.wikipedia.org/wiki/Ethereum",
+          "https://ethereum.org"
         ],
-        "dropped_sources": [],
+        "dropped_sources": [
+          "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance",
+          "https://ethereum.org/bridges"
+        ],
         "summary_changed": true
       }
     },
@@ -196,17 +185,17 @@
       "stage": "Peak Hype",
       "velocity": "High",
       "category": "Institutional Finance",
-      "summary": "Institutional exposure to Bitcoin has breached $100 billion, driven by sustained spot ETF inflows, corporate treasury reserves, and institutional-grade custody integrations across asset management firms.",
+      "summary": "Regulated financial exposure to Bitcoin via spot ETFs and corporate reserve allocations has crossed major historical milestones, institutionalizing BTC as a core portfolio asset.",
       "evidence": [
-        "Spot Bitcoin ETF holdings and institutional exposure exceeding $100 billion in late 2026.",
-        "Capital allocation into spot BTC products by pension funds, insurance providers, and public corporate treasuries."
+        "Spot Bitcoin ETF assets and institutional holdings surpassing the $100 billion threshold.",
+        "Ongoing capital inflows from corporate treasuries, asset managers, and institutional funds."
       ],
       "source_links": [
         "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
         "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
-        "https://www.blockchain-council.org/bitcoin/bitcoin-etf-inflows-btc-price",
+        "https://bitcoincompleteguide.com/guide/bitcoin-institutional-adoption",
         "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
-        "https://bitcoincompleteguide.com/guide/bitcoin-institutional-adoption"
+        "https://www.blockchain-council.org/bitcoin/bitcoin-etf-inflows-btc-price"
       ],
       "source_details": [
         {
@@ -222,8 +211,8 @@
           "published_date": null
         },
         {
-          "url": "https://www.blockchain-council.org/bitcoin/bitcoin-etf-inflows-btc-price",
-          "domain": "blockchain-council.org",
+          "url": "https://bitcoincompleteguide.com/guide/bitcoin-institutional-adoption",
+          "domain": "bitcoincompleteguide.com",
           "type": "secondary",
           "published_date": null
         },
@@ -234,8 +223,8 @@
           "published_date": null
         },
         {
-          "url": "https://bitcoincompleteguide.com/guide/bitcoin-institutional-adoption",
-          "domain": "bitcoincompleteguide.com",
+          "url": "https://www.blockchain-council.org/bitcoin/bitcoin-etf-inflows-btc-price",
+          "domain": "blockchain-council.org",
           "type": "secondary",
           "published_date": null
         }
@@ -250,7 +239,7 @@
         "source_risk": "medium"
       },
       "confidence": 0.98,
-      "reasoning": "Verified financial data confirms institutional BTC holdings through regulated ETFs and treasury balance sheets exceed $100 billion, maintaining high market velocity.",
+      "reasoning": "Consistent multi-source financial data tracking spot ETF inflows and corporate balance sheet integrations confirms sustained high velocity in institutional adoption.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -258,20 +247,16 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [
-          "https://bitcoincompleteguide.com/guide/bitcoin-institutional-adoption"
-        ],
-        "dropped_sources": [
-          "https://www.blockchain-council.org/cryptocurrency/bitcoin-institutional-adoption"
-        ],
+        "new_sources": [],
+        "dropped_sources": [],
         "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.6-flash",
+    "agent": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-01T04:01:07.706751Z",
+    "timestamp": "2026-12-01T10:01:13.725768Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -280,20 +265,20 @@
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-3.6-flash",
+      "model": "gemini-3.5-flash-lite",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-01T04:01:07.706751Z",
-      "search_result_count": 11,
+      "timestamp": "2026-12-01T10:01:13.725768Z",
+      "search_result_count": 15,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-01T04:01:07.706751Z",
-    "search_result_count": 11,
+    "timestamp": "2026-12-01T10:01:13.725768Z",
+    "search_result_count": 15,
     "validation_error_count": 0,
     "validation_failures": []
   }
