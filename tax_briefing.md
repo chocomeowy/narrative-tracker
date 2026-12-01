@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-01 16:01
+# Tax Intelligence Briefing - 2026-12-01 22:01
 
-Global tax policy is currently defined by the institutionalization of the OECD Pillar Two minimum tax, the intensification of trade protectionism through unilateral tariff deployment, and the rapid, mandatory digitalization of tax compliance. As jurisdictions operationalize Pillar Two, corporate governance is increasingly centered on tax risk management. Concurrently, regional tax harmonization in ASEAN and the universal adoption of e-invoicing are creating a fragmented but digitally linked compliance landscape for multinational enterprises.
+Global tax policy continues to experience structural evolution driven by the institutionalization of the OECD Pillar Two minimum tax, escalating trade protectionism through targeted import tariffs, and the rapid deployment of national e-invoicing networks. Jurisdictions globally are solidifying corporate tax oversight, arresting historical downward trends in statutory rates while enforcing rigorous compliance and transparency mechanisms for multinational enterprises.
