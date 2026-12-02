@@ -1,3 +1,3 @@
-# Crypto Intelligence Briefing - 2026-12-01 22:01
+# Crypto Intelligence Briefing - 2026-12-02 04:01
 
 Institutional demand for Bitcoin continues to cement its status as a core treasury asset via robust spot ETF inflows, crossing major institutional thresholds. Meanwhile, the stagnation of the CLARITY Act highlights ongoing federal regulatory ambiguity, driving developer interest toward predictable execution layers and deterministic smart contracts. Cross-chain activity is experiencing a structural pivot away from vulnerable synthetic wrappers and centralized bridges toward trustless native routing mechanisms like THORChain, while Ethereum maintains its dominant settlement and DeFi role.
