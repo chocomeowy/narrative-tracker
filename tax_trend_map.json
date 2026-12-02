@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T22:01:50.017421Z",
+  "last_updated": "2026-12-02T04:01:50.421316Z",
   "executive_briefing": "Global tax policy continues to experience structural evolution driven by the institutionalization of the OECD Pillar Two minimum tax, escalating trade protectionism through targeted import tariffs, and the rapid deployment of national e-invoicing networks. Jurisdictions globally are solidifying corporate tax oversight, arresting historical downward trends in statutory rates while enforcing rigorous compliance and transparency mechanisms for multinational enterprises.",
   "trends": [
     {
@@ -15,21 +15,15 @@
       ],
       "source_links": [
         "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
-        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report.html",
         "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
-        "https://taxrate.org/corporate-tax-rates"
+        "https://taxrate.org/corporate-tax-rates",
+        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
       ],
       "source_details": [
         {
           "url": "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
           "domain": "ey.com",
           "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report.html",
-          "domain": "oecd.org",
-          "type": "primary",
           "published_date": null
         },
         {
@@ -42,6 +36,12 @@
           "url": "https://taxrate.org/corporate-tax-rates",
           "domain": "taxrate.org",
           "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+          "domain": "oecd.org",
+          "type": "primary",
           "published_date": null
         }
       ],
@@ -64,90 +64,12 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [
-          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
-          "https://taxrate.org/corporate-tax-rates",
-          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+        ],
+        "dropped_sources": [
           "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report.html"
         ],
-        "dropped_sources": [
-          "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html",
-          "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf",
-          "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
-          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
-        ],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "geopolitical-tariff-escalation-and-trade-protectionism",
-      "name": "Geopolitical Tariff Escalation and Trade Protectionism",
-      "stage": "Breakthrough",
-      "velocity": "Fast",
-      "category": "Tariffs",
-      "summary": "Governments are actively deploying import tariffs and trade measures as core components of industrial policy, creating continuous volatility in landed costs and supply chain reconfigurations.",
-      "evidence": [
-        "Recent executive actions ordering new import tariffs and trade adjustments.",
-        "Ongoing updates to U.S. and international harmonized tariff schedules."
-      ],
-      "source_links": [
-        "https://www.reuters.com/business/tariffs",
-        "https://usacustomsclearance.com/import-tariffs-updates",
-        "https://importivity.com/tariff-news",
-        "https://www.oiaglobal.com/tariff-updates"
-      ],
-      "source_details": [
-        {
-          "url": "https://www.reuters.com/business/tariffs",
-          "domain": "reuters.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://usacustomsclearance.com/import-tariffs-updates",
-          "domain": "usacustomsclearance.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://importivity.com/tariff-news",
-          "domain": "importivity.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.oiaglobal.com/tariff-updates",
-          "domain": "oiaglobal.com",
-          "type": "secondary",
-          "published_date": null
-        }
-      ],
-      "source_quality": {
-        "total_sources": 4,
-        "primary_source_count": 0,
-        "secondary_source_count": 4,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "medium"
-      },
-      "confidence": 0.97,
-      "reasoning": "Remains in Breakthrough stage due to persistent, highly active tariff deployments and ongoing trade policy shifts affecting multinational importers.",
-      "validation_flags": [],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
-        "new_sources": [
-          "https://importivity.com/tariff-news",
-          "https://usacustomsclearance.com/import-tariffs-updates",
-          "https://www.oiaglobal.com/tariff-updates"
-        ],
-        "dropped_sources": [
-          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
-        ],
-        "summary_changed": true
+        "summary_changed": false
       }
     },
     {
@@ -163,9 +85,9 @@
       ],
       "source_links": [
         "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
-        "https://www.cleartax.com/sg/en/e-invoicing-singapore",
-        "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-        "https://dddinvoices.com/learn/e-invoicing-in-singapore"
+        "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
+        "https://corporate.taxinfo.sg/tax-rates/corporate-tax-rate",
+        "https://www.sap.com/resources/what-is-e-invoicing"
       ],
       "source_details": [
         {
@@ -175,20 +97,20 @@
           "published_date": null
         },
         {
-          "url": "https://www.cleartax.com/sg/en/e-invoicing-singapore",
-          "domain": "cleartax.com",
+          "url": "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
+          "domain": "taxsummaries.pwc.com",
           "type": "secondary",
           "published_date": null
         },
         {
-          "url": "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-          "domain": "avalara.com",
+          "url": "https://corporate.taxinfo.sg/tax-rates/corporate-tax-rate",
+          "domain": "corporate.taxinfo.sg",
           "type": "secondary",
           "published_date": null
         },
         {
-          "url": "https://dddinvoices.com/learn/e-invoicing-in-singapore",
-          "domain": "dddinvoices.com",
+          "url": "https://www.sap.com/resources/what-is-e-invoicing",
+          "domain": "sap.com",
           "type": "secondary",
           "published_date": null
         }
@@ -212,16 +134,16 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [
-          "https://dddinvoices.com/learn/e-invoicing-in-singapore",
-          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-          "https://www.cleartax.com/sg/en/e-invoicing-singapore",
-          "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates"
+          "https://corporate.taxinfo.sg/tax-rates/corporate-tax-rate",
+          "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
+          "https://www.sap.com/resources/what-is-e-invoicing"
         ],
         "dropped_sources": [
-          "https://grokipedia.com/page/Invoicing_Software",
-          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
+          "https://dddinvoices.com/learn/e-invoicing-in-singapore",
+          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+          "https://www.cleartax.com/sg/en/e-invoicing-singapore"
         ],
-        "summary_changed": true
+        "summary_changed": false
       }
     },
     {
@@ -236,11 +158,17 @@
         "Ongoing adjustments to regional corporate tax exemptions and incentives."
       ],
       "source_links": [
+        "https://assets.kpmg.com/content/dam/kpmg/pdf/2013/12/asean-tax-guide-v2.pdf",
         "https://pathmakerid.com/blog/corporate-tax-rates-in-asia-2026-a-9-country-asean-comparison",
-        "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026",
-        "https://assets.kpmg.com/content/dam/kpmg/pdf/2013/12/asean-tax-guide-v2.pdf"
+        "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026"
       ],
       "source_details": [
+        {
+          "url": "https://assets.kpmg.com/content/dam/kpmg/pdf/2013/12/asean-tax-guide-v2.pdf",
+          "domain": "assets.kpmg.com",
+          "type": "secondary",
+          "published_date": "2013-12-01"
+        },
         {
           "url": "https://pathmakerid.com/blog/corporate-tax-rates-in-asia-2026-a-9-country-asean-comparison",
           "domain": "pathmakerid.com",
@@ -252,12 +180,6 @@
           "domain": "grantthornton.co.th",
           "type": "secondary",
           "published_date": null
-        },
-        {
-          "url": "https://assets.kpmg.com/content/dam/kpmg/pdf/2013/12/asean-tax-guide-v2.pdf",
-          "domain": "assets.kpmg.com",
-          "type": "secondary",
-          "published_date": "2013-12-01"
         }
       ],
       "source_quality": {
@@ -278,21 +200,19 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [
-          "https://assets.kpmg.com/content/dam/kpmg/pdf/2013/12/asean-tax-guide-v2.pdf"
-        ],
+        "new_sources": [],
         "dropped_sources": [],
-        "summary_changed": true
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-01T22:01:50.017421Z",
-    "active_narratives": 4,
+    "timestamp": "2026-12-02T04:01:50.421316Z",
+    "active_narratives": 3,
     "validation": {
-      "accepted": 4,
+      "accepted": 3,
       "rejected": 0,
       "validation_error_count": 0
     },
@@ -300,8 +220,8 @@
       "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-01T22:01:50.017421Z",
-      "search_result_count": 32,
+      "timestamp": "2026-12-02T04:01:50.421316Z",
+      "search_result_count": 21,
       "validation_error_count": 0,
       "validation_failures": []
     }
@@ -310,8 +230,8 @@
     "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-01T22:01:50.017421Z",
-    "search_result_count": 32,
+    "timestamp": "2026-12-02T04:01:50.421316Z",
+    "search_result_count": 21,
     "validation_error_count": 0,
     "validation_failures": []
   }
