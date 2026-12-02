@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-02 04:01
+# Tax Intelligence Briefing - 2026-12-02 10:01
 
-Global tax policy continues to experience structural evolution driven by the institutionalization of the OECD Pillar Two minimum tax, escalating trade protectionism through targeted import tariffs, and the rapid deployment of national e-invoicing networks. Jurisdictions globally are solidifying corporate tax oversight, arresting historical downward trends in statutory rates while enforcing rigorous compliance and transparency mechanisms for multinational enterprises.
+Global tax policy continues to experience structural evolution driven by the ongoing implementation of the OECD Pillar Two minimum tax, surging trade protectionism and import tariffs, and the expansion of national digital e-invoicing networks. Jurisdictions are reinforcing corporate tax oversight and compliance mechanisms for multinational enterprises.
