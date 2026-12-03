@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-03 16:02
+# Tax Intelligence Briefing - 2026-12-03 22:02
 
-Global tax policy continues to evolve rapidly, driven by the institutionalization of the OECD Pillar Two 15% global minimum tax, escalating international trade protectionism and import tariffs, and the widespread adoption of mandated digital tax reporting and e-invoicing networks. Tax authorities are systematically shifting toward real-time transaction monitoring and reinforcing cross-border compliance mechanisms for multinational enterprises.
+Global tax policy continues to undergo significant structural evolution, anchored by the institutionalization of the OECD Pillar Two 15% global minimum tax, an acceleration of international trade tariffs and protectionist measures, and the sweeping adoption of automated electronic invoicing and real-time digital reporting networks. Tax authorities worldwide are transitioning toward systemic transaction monitoring to ensure cross-border tax compliance for multinational enterprises.
