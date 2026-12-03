@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T16:01:48.053446Z",
-  "executive_briefing": "The crypto landscape is solidifying around a bifurcated narrative: Bitcoin is increasingly recognized as a foundational digital asset, driven by overwhelming institutional adoption through spot ETFs, while Ethereum continues its dominance as the primary platform for decentralized finance and smart contract innovation. The legislative misstep of the CLARITY Act has inadvertently spurred a move towards native Bitcoin smart contract solutions, aiming for regulatory resilience. Simultaneously, a maturation in cross-chain interoperability is evident, favoring native routing protocols over risky custodial wrappers, further highlighting Ethereum's role as a settlement hub.",
+  "last_updated": "2026-12-03T22:01:47.180800Z",
+  "executive_briefing": "The crypto market in late 2026 continues to demonstrate a structural maturation centered around Bitcoin and Ethereum. Bitcoin's integration into traditional institutional portfolios via spot ETFs has firmly established it as a primary macro asset, while legislative shifts\u2014particularly following the stagnation of the CLARITY Act\u2014have catalyzed technical ingenuity, pushing developers toward native, regulatory-resilient smart contract layers on Bitcoin. Simultaneously, cross-chain liquidity between Bitcoin and Ethereum has evolved past risky custodial wrapped tokens. Protocols like THORChain and Zeus Network are pioneering trustless, native routing mechanisms, solidifying Ethereum's position as the primary settlement hub for decentralized finance.",
   "trends": [
     {
       "id": "clarity-based-bitcoin-smart-contracts",
@@ -8,10 +8,10 @@
       "stage": "Incubation",
       "velocity": "Medium",
       "category": "Regulation & Development",
-      "summary": "Following the failure to pass the CLARITY Act, developers are pivoting toward building native, deterministic smart contract environments on Bitcoin to avoid the regulatory uncertainty of EVM-adjacent frameworks. This shift is driven by the need for regulatory-resilient execution layers on Bitcoin.",
+      "summary": "Following the legislative stall of the CLARITY Act, developers are aggressively pivoting toward native, deterministic smart contract execution environments on Bitcoin to circumvent EVM-related regulatory complexities.",
       "evidence": [
-        "Senate failure to advance the CLARITY Act in September 2026.",
-        "Shift in developer focus toward regulatory-resilient execution layers on Bitcoin."
+        "Senate failure to advance the CLARITY Act.",
+        "Developer migration toward regulatory-resilient execution layers on Bitcoin."
       ],
       "source_links": [
         "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
@@ -41,7 +41,7 @@
         "source_risk": "low"
       },
       "confidence": 0.92,
-      "reasoning": "The legislative path for the CLARITY Act has stalled, directly influencing developers to seek alternative, native solutions for smart contract functionality on Bitcoin. The trend remains in the 'Incubation' stage as these technical implementations are still nascent.",
+      "reasoning": "The stagnation of the CLARITY Act directly drives the search for native Bitcoin execution paradigms. It remains in the 'Incubation' phase as technical implementations are still being built out.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -49,12 +49,8 @@
         "previous_stage": "Incubation",
         "velocity_delta": 0,
         "previous_velocity": "Medium",
-        "new_sources": [
-          "https://www.lummis.senate.gov/press-releases/lummis-boozman-scott-release-final-clarity-act-text"
-        ],
-        "dropped_sources": [
-          "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text"
-        ],
+        "new_sources": [],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -64,27 +60,77 @@
       "stage": "Breakthrough",
       "velocity": "High",
       "category": "Interoperability",
-      "summary": "The industry is moving away from centralized custodial wrappers toward trustless, native routing protocols and liquidity pools to facilitate secure asset transfer between Bitcoin and Ethereum. This trend prioritizes native swaps over wrapped assets, enhancing security and decentralization.",
+      "summary": "The market is definitively shifting away from centralized custodial wrappers and traditional bridges toward trustless, native routing protocols like THORChain and Zeus Network to facilitate secure asset transfers between Bitcoin and Ethereum.",
       "evidence": [
-        "Increased utilization of THORChain for native swaps without wrapped assets.",
-        "Rising market preference for trustless cross-chain architecture over traditional bridge models."
+        "Increased adoption of THORChain for native asset swaps without wrapped tokens.",
+        "Emergence of advanced interoperability layers bridging native Bitcoin liquidity into EVM environments."
       ],
       "source_links": [
-        "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps",
-        "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange",
-        "https://ethereum.org/bridges"
+        "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi",
+        "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps"
       ],
       "source_details": [
+        {
+          "url": "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi",
+          "domain": "bitunix.com",
+          "type": "secondary",
+          "published_date": null
+        },
         {
           "url": "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps",
           "domain": "gate.com",
           "type": "secondary",
           "published_date": null
-        },
+        }
+      ],
+      "source_quality": {
+        "total_sources": 2,
+        "primary_source_count": 0,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": false,
+        "source_risk": "medium"
+      },
+      "confidence": 0.95,
+      "reasoning": "The architectural pivot toward trustless, native multi-chain execution without relying on wrapped tokens represents a structural breakthrough in cross-chain security.",
+      "validation_flags": [],
+      "changed_since_previous_run": {
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Breakthrough",
+        "velocity_delta": 0,
+        "previous_velocity": "High",
+        "new_sources": [
+          "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi"
+        ],
+        "dropped_sources": [
+          "https://ethereum.org/bridges",
+          "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange"
+        ],
+        "summary_changed": true
+      }
+    },
+    {
+      "id": "ethereum-defi-foundational-standard",
+      "name": "Ethereum DeFi Foundational Standard",
+      "stage": "Peak Hype",
+      "velocity": "High",
+      "category": "DeFi",
+      "summary": "Ethereum retains its undisputed dominance as the primary settlement layer for decentralized finance, leveraging advanced L2 scaling architectures and deep liquidity pools to anchor global crypto applications.",
+      "evidence": [
+        "Continued historical leadership in Total Value Locked (TVL) and core developer mindshare.",
+        "Sustained integration into the global financial stack via Layer 2 rollups."
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance",
+        "https://ethereum.org/bridges"
+      ],
+      "source_details": [
         {
-          "url": "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange",
-          "domain": "hackread.com",
-          "type": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
           "published_date": null
         },
         {
@@ -95,68 +141,16 @@
         }
       ],
       "source_quality": {
-        "total_sources": 3,
-        "primary_source_count": 1,
-        "secondary_source_count": 2,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
-      },
-      "confidence": 0.95,
-      "reasoning": "The shift towards native, trustless protocols like THORChain represents a significant improvement in cross-chain security and efficiency, moving beyond the risks associated with traditional bridges. This marks a 'Breakthrough' as the technology is proving viable and gaining traction.",
-      "validation_flags": [],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "High",
-        "new_sources": [],
-        "dropped_sources": [],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "ethereum-defi-foundational-standard",
-      "name": "Ethereum DeFi Foundational Standard",
-      "stage": "Peak Hype",
-      "velocity": "High",
-      "category": "DeFi",
-      "summary": "Ethereum continues to command the largest share of decentralized liquidity, functioning as the primary settlement layer for global DeFi and cross-chain activity. Its ecosystem boasts mature developer tooling and ongoing integration with Layer 2 scaling solutions.",
-      "evidence": [
-        "Persistent leadership in total value locked and developer tooling.",
-        "Ongoing integration into the global financial stack via L2 scaling solutions."
-      ],
-      "source_links": [
-        "https://ethereum.org",
-        "https://coinmarketcap.com/currencies/ethereum"
-      ],
-      "source_details": [
-        {
-          "url": "https://ethereum.org",
-          "domain": "ethereum.org",
-          "type": "primary",
-          "published_date": null
-        },
-        {
-          "url": "https://coinmarketcap.com/currencies/ethereum",
-          "domain": "coinmarketcap.com",
-          "type": "secondary",
-          "published_date": null
-        }
-      ],
-      "source_quality": {
         "total_sources": 2,
         "primary_source_count": 1,
-        "secondary_source_count": 1,
-        "wikipedia_source_count": 0,
+        "secondary_source_count": 0,
+        "wikipedia_source_count": 1,
         "blog_source_count": 0,
         "has_primary_sources": true,
         "source_risk": "low"
       },
-      "confidence": 0.97,
-      "reasoning": "Ethereum's position as the leading smart contract platform and DeFi hub remains unchallenged, with high developer activity and Total Value Locked (TVL). Its role as a settlement layer is firmly established, indicating it is at 'Peak Hype' for its current functionality.",
+      "confidence": 0.96,
+      "reasoning": "Ethereum's foundational position in DeFi remains solid and heavily utilized, justifying its continuation at 'Peak Hype'.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -164,8 +158,14 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [],
-        "dropped_sources": [],
+        "new_sources": [
+          "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance",
+          "https://ethereum.org/bridges"
+        ],
+        "dropped_sources": [
+          "https://coinmarketcap.com/currencies/ethereum",
+          "https://ethereum.org"
+        ],
         "summary_changed": true
       }
     },
@@ -175,20 +175,21 @@
       "stage": "Peak Hype",
       "velocity": "High",
       "category": "Institutional Finance",
-      "summary": "Spot Bitcoin ETFs have surpassed $100 billion in Assets Under Management (AUM), cementing Bitcoin's role as a staple asset in institutional portfolios, including corporate, insurance, and pension funds. This reflects deep integration into traditional asset allocation models.",
+      "summary": "Spot Bitcoin ETFs have successfully scaled past $100 billion in Assets Under Management, turning Bitcoin into a staple component of diversified traditional asset allocation models across pensions, insurers, and corporate treasuries.",
       "evidence": [
-        "Cumulative institutional BTC exposure exceeding $100 billion.",
-        "Deepening inclusion of Bitcoin in diversified traditional asset allocation models."
+        "Cumulative institutional BTC exposure crossing the $100 billion threshold.",
+        "ETFs firmly replacing halving events as the primary market demand driver in 2026."
       ],
       "source_links": [
-        "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
+        "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
         "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
-        "https://www.spark.money/research/bitcoin-etf-institutional-adoption-analysis"
+        "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/bitcoin-market-outlook-2026-etf-inflows-regulations-and-price-structure-explained",
+        "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111"
       ],
       "source_details": [
         {
-          "url": "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
-          "domain": "theblock.co",
+          "url": "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
+          "domain": "cryptothreads.io",
           "type": "secondary",
           "published_date": null
         },
@@ -199,23 +200,29 @@
           "published_date": null
         },
         {
-          "url": "https://www.spark.money/research/bitcoin-etf-institutional-adoption-analysis",
-          "domain": "spark.money",
+          "url": "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/bitcoin-market-outlook-2026-etf-inflows-regulations-and-price-structure-explained",
+          "domain": "analyticsinsight.net",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
+          "domain": "theblock.co",
           "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 3,
+        "total_sources": 4,
         "primary_source_count": 0,
-        "secondary_source_count": 3,
+        "secondary_source_count": 4,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
         "source_risk": "medium"
       },
-      "confidence": 0.99,
-      "reasoning": "The massive AUM in Bitcoin ETFs and sustained inflows confirm that institutional adoption has moved beyond early adoption and is now a standard component of traditional finance. This trend is at 'Peak Hype' for its current integration phase.",
+      "confidence": 0.98,
+      "reasoning": "Sustained high-volume ETF inflows and massive corporate/institutional allocation milestones keep this trend firmly locked at 'Peak Hype'.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -223,16 +230,21 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [],
-        "dropped_sources": [],
+        "new_sources": [
+          "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
+          "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/bitcoin-market-outlook-2026-etf-inflows-regulations-and-price-structure-explained"
+        ],
+        "dropped_sources": [
+          "https://www.spark.money/research/bitcoin-etf-institutional-adoption-analysis"
+        ],
         "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-2.5-flash-lite",
+    "agent": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-03T16:01:48.053446Z",
+    "timestamp": "2026-12-03T22:01:47.180800Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -241,20 +253,20 @@
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-2.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-03T16:01:48.053446Z",
-      "search_result_count": 20,
+      "timestamp": "2026-12-03T22:01:47.180800Z",
+      "search_result_count": 11,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-2.5-flash-lite",
+    "model": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-03T16:01:48.053446Z",
-    "search_result_count": 20,
+    "timestamp": "2026-12-03T22:01:47.180800Z",
+    "search_result_count": 11,
     "validation_error_count": 0,
     "validation_failures": []
   }
