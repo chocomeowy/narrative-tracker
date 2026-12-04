@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-04 10:02
+# Tax Intelligence Briefing - 2026-12-04 16:01
 
-Global corporate and international tax policy in 2026 is anchored by the stabilization of statutory corporate income tax rates, full institutionalization of the OECD Pillar Two 15% global minimum tax, escalating international trade tariffs driving supply chain uncertainty, and widespread adoption of digital e-invoicing compliance frameworks across regional hubs like Singapore and ASEAN.
+Global corporate and international tax policy in 2026 is characterized by rapid legislative reforms, full institutionalization of OECD Pillar Two minimum tax frameworks, escalating protective tariffs, and mandatory digital tax compliance including e-invoicing. Financial hubs like Singapore continue to balance competitive statutory rates and target incentives with global tax transparency mandates.
