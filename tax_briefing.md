@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-04 04:01
+# Tax Intelligence Briefing - 2026-12-04 10:02
 
-Global tax policy is currently defined by the deepening institutionalization of the OECD Pillar Two 15% global minimum tax, an acceleration of protectionist trade tariffs and import controls across major economies, and the systematic nationwide rollout of real-time electronic invoicing and digital reporting networks for multinational enterprises.
+Global corporate and international tax policy in 2026 is anchored by the stabilization of statutory corporate income tax rates, full institutionalization of the OECD Pillar Two 15% global minimum tax, escalating international trade tariffs driving supply chain uncertainty, and widespread adoption of digital e-invoicing compliance frameworks across regional hubs like Singapore and ASEAN.
