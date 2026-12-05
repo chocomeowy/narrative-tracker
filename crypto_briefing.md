@@ -1,3 +1,3 @@
-# Crypto Intelligence Briefing - 2026-12-05 04:01
+# Crypto Intelligence Briefing - 2026-12-05 10:01
 
-Institutional integration and cross-chain execution paradigms define late 2026 crypto macro structure. Spot Bitcoin ETFs approaching $100B in AUM solidify BTC as a core institutional treasury asset, while legislative stalls following the tabling of the U.S. CLARITY Act spur developer innovation toward native, deterministic execution layers like Clarity on Bitcoin. Simultaneously, trustless native BTC-to-ETH cross-chain DEX protocols and liquidity hubs are displacing legacy wrapped tokens, directly embedding Bitcoin liquidity into Ethereum's primary DeFi settlement layer.
+The late 2026 landscape is defined by the hardening of Bitcoin as a institutional macro-asset, contrasted with the stalling of the CLARITY Act which has shifted developer focus toward non-EVM, deterministic smart contract execution directly on Bitcoin. Concurrently, Ethereum is transitioning from a standalone execution layer toward an overarching settlement hub, increasingly powered by native, trustless cross-chain liquidity networks that bypass traditional wrapped token security risks.
