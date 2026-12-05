@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-05 16:01
+# Tax Intelligence Briefing - 2026-12-05 22:01
 
 As of late 2026, global corporate tax policy and compliance mandates are intensifying across three key frontiers: global implementation of OECD Pillar Two rules alongside shifting corporate income tax codes, broad enforcement of real-time digital tax reporting via e-invoicing frameworks (such as Singapore's GST InvoiceNow regime), and ongoing regional corporate tax recalibrations across ASEAN economies alongside shifting tariff policies. Multi-national enterprise groups face complex operational pressures as revenue authorities transition to direct system-to-system transactional monitoring and updated statutory frameworks.
