@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-05 04:01
+# Tax Intelligence Briefing - 2026-12-05 10:01
 
-Corporate tax policy and international trade compliance in late 2026 are defined by two dominant forces: the systematic enforcement of OECD Pillar Two global minimum tax mandates and a sudden escalation in unilateral import tariffs. Multi-national enterprises (MNEs) face growing operational complexity, navigating trade policy volatility alongside mandatory digital tax reporting frameworks like real-time e-invoicing while ASEAN jurisdictions balance competitive investment incentives with international governance.
+As of late 2026, corporate tax policy and international trade compliance are defined by four dominant vectors: domestic enforcement of OECD Pillar Two global minimum corporate tax rules (15%), widespread enterprise adoption of mandated real-time e-invoicing networks (such as Singapore's GST InvoiceNow regime), volatile tariff adjustments alongside high-stakes trade litigation, and strategic realignment of corporate tax incentive structures within ASEAN economies to balance global governance with regional competitiveness.
