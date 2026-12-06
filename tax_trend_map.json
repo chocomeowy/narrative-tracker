@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T10:02:10.258368Z",
-  "executive_briefing": "The corporate tax landscape in late 2026 remains dominated by the consolidation of the OECD Pillar Two global minimum tax framework and the rapid digitization of tax administration, particularly through e-invoicing mandates. Simultaneously, international trade policy is characterized by high volatility, with protectionist tariff measures requiring significant adjustment in supply chain financial strategies. ASEAN nations are increasingly balancing domestic incentive competition with the necessity of aligning tax regimes with the new global minimum standards.",
+  "last_updated": "2026-12-06T16:01:18.481521Z",
+  "executive_briefing": "The corporate tax landscape in late 2026 is defined by the stabilization of global statutory corporate tax rates alongside operational enforcement of OECD Pillar Two global minimum tax standards. Concurrently, heightened trade tariff volatility and protectionist measures are disrupting supply chain financial management. Indirect tax administration is undergoing rapid digital modernization, driven by mandatory e-invoicing mandates such as Singapore's GST InvoiceNow network based on Peppol standards, shifting tax compliance toward real-time digital transaction reporting.",
   "trends": [
     {
       "id": "global-minimum-corporate-tax-and-pillar-two-implementation",
@@ -8,31 +8,31 @@
       "stage": "Peak Hype",
       "velocity": "Fast",
       "category": "Corporate Tax",
-      "summary": "OECD Pillar Two implementation is moving from legislative adoption to operational enforcement, creating a standardized 15% global minimum tax floor that curtails profit shifting and tax competition.",
+      "summary": "OECD Pillar Two rules and BEPS measures are reshaping international corporate taxation by enforcing a 15% effective minimum tax floor and stabilizing statutory rates worldwide.",
       "evidence": [
-        "Broad national legislative adoption of GloBE rules is now a primary compliance hurdle for multinational enterprises.",
-        "Global integration of the 15% minimum tax framework is effectively setting a new floor for effective tax rates."
+        "OECD Corporate Tax Statistics 2026 report statutory tax rates stabilizing after decades of decline as Pillar Two rules take effect.",
+        "Multinational enterprises face complex operational compliance burdens to track and report effective tax rates globally."
       ],
       "source_links": [
-        "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
-        "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
-        "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf"
+        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+        "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+        "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide"
       ],
       "source_details": [
         {
-          "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
-          "domain": "pwc.com",
-          "type": "secondary",
+          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+          "domain": "oecd.org",
+          "type": "primary",
           "published_date": null
         },
         {
-          "url": "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
-          "domain": "moodys.com",
+          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "domain": "kpmg.com",
           "type": "secondary",
-          "published_date": null
+          "published_date": "2026-07-01"
         },
         {
-          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf",
+          "url": "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
           "domain": "ey.com",
           "type": "secondary",
           "published_date": null
@@ -40,15 +40,15 @@
       ],
       "source_quality": {
         "total_sources": 3,
-        "primary_source_count": 0,
-        "secondary_source_count": 3,
+        "primary_source_count": 1,
+        "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "medium"
+        "has_primary_sources": true,
+        "source_risk": "low"
       },
       "confidence": 0.99,
-      "reasoning": "The trend remains at Peak Hype as the focus shifts from policy debate to the operational complexities of global Pillar Two reporting and compliance.",
+      "reasoning": "Pillar Two remains in Peak Hype as multi-jurisdictional compliance enforcement creates substantial operational complexity for global enterprises.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -56,8 +56,16 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [],
+        "new_sources": [
+          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+        ],
+        "dropped_sources": [
+          "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf",
+          "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
+          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
+        ],
         "summary_changed": true
       }
     },
@@ -67,32 +75,32 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "Authorities are rapidly digitizing tax collection via mandatory structured e-invoicing and real-time data sharing, with the Singaporean Peppol model serving as a template for global compliance.",
+      "summary": "Tax authorities are accelerating mandatory structured e-invoicing regimes built on frameworks like Peppol, shifting tax oversight to real-time transaction data transmission.",
       "evidence": [
-        "Rapid adoption of e-invoicing technologies to reduce administrative errors and close tax gaps.",
-        "Increased focus by tax authorities on integrating digital invoice data directly into filing processes."
+        "Singapore mandates InvoiceNow GST e-invoicing for voluntary registrants starting April 2026, leading toward full adoption by 2031.",
+        "Global tax administration relies increasingly on automated data matching between corporate digital invoices and tax authorities."
       ],
       "source_links": [
-        "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
-        "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
-        "https://www.sap.com/resources/what-is-e-invoicing"
+        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+        "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+        "https://e-invoicing.org/singapore"
       ],
       "source_details": [
         {
-          "url": "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
-          "domain": "imda.gov.sg",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+          "domain": "iras.gov.sg",
           "type": "primary",
           "published_date": null
         },
         {
-          "url": "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
+          "url": "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
           "domain": "avalara.com",
           "type": "secondary",
           "published_date": null
         },
         {
-          "url": "https://www.sap.com/resources/what-is-e-invoicing",
-          "domain": "sap.com",
+          "url": "https://e-invoicing.org/singapore",
+          "domain": "e-invoicing.org",
           "type": "secondary",
           "published_date": null
         }
@@ -107,7 +115,7 @@
         "source_risk": "low"
       },
       "confidence": 0.98,
-      "reasoning": "Maintains Breakthrough stage as the transition from voluntary to mandatory digital compliance cycles accelerates across key economic regions.",
+      "reasoning": "The transition from optional digital invoicing to mandatory real-time GST/VAT data reporting keeps this trend in a rapid Breakthrough phase.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -116,13 +124,14 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [
-          "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
-          "https://www.sap.com/resources/what-is-e-invoicing"
-        ],
-        "dropped_sources": [
           "https://e-invoicing.org/singapore",
           "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-          "https://www.cleartax.com/sg/en/e-invoicing-singapore"
+          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
+        ],
+        "dropped_sources": [
+          "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
+          "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
+          "https://www.sap.com/resources/what-is-e-invoicing"
         ],
         "summary_changed": true
       }
@@ -133,23 +142,17 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Tariffs",
-      "summary": "Administrative tariff volatility and shifting trade barriers are forcing multinationals to restructure cross-border supply chains and reconsider import cost management.",
+      "summary": "Unilateral tariff orders and frequent updates to Harmonized Tariff Schedules are escalating landed costs and driving supply chain restructuring worldwide.",
       "evidence": [
-        "Continued updates to Harmonized Tariff Schedules due to presidential and regulatory trade orders.",
-        "Increased economic uncertainty regarding landed import costs for global supply chains."
+        "Recent U.S. tariff orders on imports generate economic volatility and cost recalculations across international markets.",
+        "Customs agencies regularly update Harmonized Tariff Schedules, necessitating continuous tariff code management by importers."
       ],
       "source_links": [
-        "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
         "https://www.reuters.com/business/tariffs",
-        "https://www.spglobal.com/market-intelligence/en/news-insights/topics/international-trade-tariffs-news"
+        "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
+        "https://usacustomsclearance.com/import-tariffs-updates"
       ],
       "source_details": [
-        {
-          "url": "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
-          "domain": "usitc.gov",
-          "type": "primary",
-          "published_date": null
-        },
         {
           "url": "https://www.reuters.com/business/tariffs",
           "domain": "reuters.com",
@@ -157,8 +160,14 @@
           "published_date": null
         },
         {
-          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/topics/international-trade-tariffs-news",
-          "domain": "spglobal.com",
+          "url": "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
+          "domain": "usitc.gov",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://usacustomsclearance.com/import-tariffs-updates",
+          "domain": "usacustomsclearance.com",
           "type": "secondary",
           "published_date": null
         }
@@ -173,7 +182,7 @@
         "source_risk": "low"
       },
       "confidence": 0.97,
-      "reasoning": "Maintains Breakthrough status due to the immediate impact of trade policy orders on multinational financial management.",
+      "reasoning": "Active policy updates and protective trade measures continue to drive immediate structural impacts on corporate import strategies.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -181,9 +190,11 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [
+        "new_sources": [
           "https://usacustomsclearance.com/import-tariffs-updates"
+        ],
+        "dropped_sources": [
+          "https://www.spglobal.com/market-intelligence/en/news-insights/topics/international-trade-tariffs-news"
         ],
         "summary_changed": true
       }
@@ -194,40 +205,40 @@
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Southeast Asian nations are recalibrating tax incentive regimes to harmonize with Pillar Two standards while maintaining regional competitiveness for foreign direct investment.",
+      "summary": "Southeast Asian nations are updating corporate income tax regimes and incentive structures to align with global minimum tax standards while sustaining FDI growth.",
       "evidence": [
-        "Updated tax guides for 2026 highlight regional corporate tax adjustments in response to international fiscal pressures.",
-        "Shift from broad tax holidays to targeted incentives for strategic sectors."
+        "Updated corporate tax guidance for Singapore and ASEAN markets outlines shifts in tax exemptions and deductible allowances for 2026.",
+        "Regional authorities are transitioning from broad tax holidays to targeted strategic industry incentives."
       ],
       "source_links": [
-        "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026",
-        "https://www.grantthornton.sg/globalassets/1.-member-firms/singapore/pdf-articles/asean-tax-guide-2026_updated.pdf"
+        "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income",
+        "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates"
       ],
       "source_details": [
         {
-          "url": "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026",
-          "domain": "grantthornton.co.th",
+          "url": "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income",
+          "domain": "taxsummaries.pwc.com",
           "type": "secondary",
           "published_date": null
         },
         {
-          "url": "https://www.grantthornton.sg/globalassets/1.-member-firms/singapore/pdf-articles/asean-tax-guide-2026_updated.pdf",
-          "domain": "grantthornton.sg",
-          "type": "secondary",
+          "url": "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
+          "domain": "iras.gov.sg",
+          "type": "primary",
           "published_date": null
         }
       ],
       "source_quality": {
         "total_sources": 2,
-        "primary_source_count": 0,
-        "secondary_source_count": 2,
+        "primary_source_count": 1,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "medium"
+        "has_primary_sources": true,
+        "source_risk": "low"
       },
-      "confidence": 0.96,
-      "reasoning": "Remains in Breakthrough as regional governments refine tax structures to navigate the new global minimum tax reality without sacrificing investment attractiveness.",
+      "confidence": 0.95,
+      "reasoning": "ASEAN tax authorities continue to recalibrate incentive governance steadily to maintain regional competitiveness under Pillar Two rules.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -235,16 +246,22 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [],
-        "dropped_sources": [],
+        "new_sources": [
+          "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income",
+          "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates"
+        ],
+        "dropped_sources": [
+          "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026",
+          "https://www.grantthornton.sg/globalassets/1.-member-firms/singapore/pdf-articles/asean-tax-guide-2026_updated.pdf"
+        ],
         "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.1-flash-lite",
+    "agent": "gemini-3.6-flash",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-06T10:02:10.258368Z",
+    "timestamp": "2026-12-06T16:01:18.481521Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -253,20 +270,20 @@
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.6-flash",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-06T10:02:10.258368Z",
-      "search_result_count": 25,
+      "timestamp": "2026-12-06T16:01:18.481521Z",
+      "search_result_count": 30,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3.6-flash",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-06T10:02:10.258368Z",
-    "search_result_count": 25,
+    "timestamp": "2026-12-06T16:01:18.481521Z",
+    "search_result_count": 30,
     "validation_error_count": 0,
     "validation_failures": []
   }
