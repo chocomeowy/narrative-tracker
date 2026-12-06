@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-06 16:01
+# Tax Intelligence Briefing - 2026-12-06 22:01
 
-The corporate tax landscape in late 2026 is defined by the stabilization of global statutory corporate tax rates alongside operational enforcement of OECD Pillar Two global minimum tax standards. Concurrently, heightened trade tariff volatility and protectionist measures are disrupting supply chain financial management. Indirect tax administration is undergoing rapid digital modernization, driven by mandatory e-invoicing mandates such as Singapore's GST InvoiceNow network based on Peppol standards, shifting tax compliance toward real-time digital transaction reporting.
+Global tax policy in late 2026 centers on operational execution of OECD Pillar Two rules alongside structured digital tax administration. Multinational enterprises face an evolving landscape of statutory compliance, real-time transaction reporting through mandatory e-invoicing, and shifting regional incentives across ASEAN. Simultaneously, ongoing international trade tariffs continue to reshape global supply chains and cross-border trade economics.
