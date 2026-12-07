@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-07 10:01
+# Tax Intelligence Briefing - 2026-12-07 16:01
 
 Global tax policy continues to adapt to structural shifts, driven by the operational execution of OECD Pillar Two minimum tax rules and widespread stabilization of statutory corporate income tax rates. Tax administrations are accelerating digital enforcement via mandatory structured e-invoicing frameworks, particularly across regions like Singapore and ASEAN. Concurrently, international trade policies and tariff adjustments require multinational enterprises to continuously re-evaluate supply chain economics and cross-border compliance.
