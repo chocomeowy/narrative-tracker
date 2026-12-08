@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-07 22:01
+# Tax Intelligence Briefing - 2026-12-08 04:01
 
-Global tax policy is deeply influenced by the ongoing operationalization of OECD Pillar Two minimum tax frameworks, widespread e-invoicing and digital tax enforcement, and dynamic international trade tariff adjustments. Multinational enterprises must continue navigating complex cross-border compliance, evolving regional tax incentives in ASEAN, and new tariff disputes and tracking updates.
+Global tax policy continues its dynamic evolution, heavily shaped by the ongoing implementation of OECD Pillar Two, the widespread adoption of digital tax enforcement mechanisms like e-invoicing, and significant shifts in international trade tariffs. Multinational enterprises face increasing complexity in cross-border compliance, navigating regional tax incentive adjustments, particularly within ASEAN, and adapting to new trade disputes and tariff structures. Digital tax compliance is accelerating globally, with real-time reporting and e-invoicing mandates becoming standard, pushing many jurisdictions into a breakthrough phase of adoption.

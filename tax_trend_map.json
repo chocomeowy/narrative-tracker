@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T22:01:41.848598Z",
-  "executive_briefing": "Global tax policy is deeply influenced by the ongoing operationalization of OECD Pillar Two minimum tax frameworks, widespread e-invoicing and digital tax enforcement, and dynamic international trade tariff adjustments. Multinational enterprises must continue navigating complex cross-border compliance, evolving regional tax incentives in ASEAN, and new tariff disputes and tracking updates.",
+  "last_updated": "2026-12-08T04:01:26.975133Z",
+  "executive_briefing": "Global tax policy continues its dynamic evolution, heavily shaped by the ongoing implementation of OECD Pillar Two, the widespread adoption of digital tax enforcement mechanisms like e-invoicing, and significant shifts in international trade tariffs. Multinational enterprises face increasing complexity in cross-border compliance, navigating regional tax incentive adjustments, particularly within ASEAN, and adapting to new trade disputes and tariff structures. Digital tax compliance is accelerating globally, with real-time reporting and e-invoicing mandates becoming standard, pushing many jurisdictions into a breakthrough phase of adoption.",
   "trends": [
     {
       "id": "global-minimum-corporate-tax-and-pillar-two-implementation",
@@ -8,14 +8,17 @@
       "stage": "Peak Hype",
       "velocity": "Fast",
       "category": "Corporate Tax",
-      "summary": "OECD Pillar Two and BEPS measures continue to redefine international taxation, establishing a 15 percent effective minimum tax floor and requiring extensive compliance tracking from multinational enterprises across approximately 140 adopting jurisdictions.",
+      "summary": "The OECD's Pillar Two framework, establishing a 15% global minimum corporate tax, is in its peak adoption and implementation phase. Approximately 140 countries are integrating these rules, necessitating significant compliance efforts and strategic adjustments for multinational enterprises.",
       "evidence": [
-        "Pillar Two introduces a coordinated global 15 percent minimum tax targeted at intangible income of multinational enterprise groups.",
-        "Approximately 140 countries have adopted the global minimum tax framework, requiring robust compliance strategies."
+        "Pillar Two establishes a global 15% minimum effective tax rate for large multinational enterprises.",
+        "Over 140 countries are in the process of implementing or have already adopted Pillar Two rules.",
+        "Corporate tax statistics publications are continuously being updated to reflect these changes."
       ],
       "source_links": [
         "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
-        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report/corporate-effective-tax-rates_1ef65f9a.html"
+        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report/corporate-effective-tax-rates_1ef65f9a.html",
+        "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+        "https://taxrate.org/corporate-tax-rates"
       ],
       "source_details": [
         {
@@ -29,19 +32,31 @@
           "domain": "oecd.org",
           "type": "primary",
           "published_date": null
+        },
+        {
+          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "domain": "kpmg.com",
+          "type": "secondary",
+          "published_date": "2026-07-01"
+        },
+        {
+          "url": "https://taxrate.org/corporate-tax-rates",
+          "domain": "taxrate.org",
+          "type": "secondary",
+          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 2,
+        "total_sources": 4,
         "primary_source_count": 2,
-        "secondary_source_count": 0,
+        "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": true,
         "source_risk": "low"
       },
       "confidence": 0.99,
-      "reasoning": "Pillar Two remains at Peak Hype as multi-jurisdictional adoption and domestic top-up tax legislation reach critical compliance phases for enterprises.",
+      "reasoning": "The trend remains at Peak Hype as widespread adoption continues and domestic legislation is enacted, forcing complex compliance strategies for MNEs. New intel reinforces the ongoing data collection and reporting related to these statistics.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -49,10 +64,11 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html"
+        "new_sources": [
+          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "https://taxrate.org/corporate-tax-rates"
         ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -62,15 +78,22 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "Tax authorities globally are enforcing automated real-time transaction reporting and structured e-invoicing mandates, linking enterprise billing software directly with tax agencies.",
+      "summary": "Governments worldwide are increasingly mandating real-time digital tax reporting and e-invoicing. This involves direct integration between enterprise systems and tax authorities, streamlining audits and enhancing compliance.",
       "evidence": [
-        "Singapore's phased rollout of the InvoiceNow network powered by Peppol standard mandates structured GST data transmission.",
-        "Major enterprise billing and tax platforms are integrating automated validation to minimize compliance risks and streamline transaction audits."
+        "Singapore's InvoiceNow network, based on Peppol standards, is progressively mandating structured GST data transmission.",
+        "Major tax and billing platforms are incorporating automated validation for compliance.",
+        "E-invoicing is a growing global standard for digital transaction reporting."
       ],
       "source_links": [
         "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
         "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-        "https://en.wikipedia.org/wiki/E-invoicing"
+        "https://e-invoicing.org/singapore",
+        "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+        "https://www.sage.com/en-sg/e-invoicing",
+        "https://en.wikipedia.org/wiki/E-invoicing",
+        "https://en.wikipedia.org/wiki/Electronic_invoicing",
+        "https://www.sap.com/resources/what-is-e-invoicing",
+        "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html"
       ],
       "source_details": [
         {
@@ -86,23 +109,59 @@
           "published_date": null
         },
         {
+          "url": "https://e-invoicing.org/singapore",
+          "domain": "e-invoicing.org",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "domain": "cleartax.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.sage.com/en-sg/e-invoicing",
+          "domain": "sage.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/E-invoicing",
           "domain": "en.wikipedia.org",
           "type": "wikipedia",
           "published_date": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_invoicing",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
+          "published_date": null
+        },
+        {
+          "url": "https://www.sap.com/resources/what-is-e-invoicing",
+          "domain": "sap.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
+          "domain": "avalara.com",
+          "type": "secondary",
+          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 3,
+        "total_sources": 9,
         "primary_source_count": 2,
-        "secondary_source_count": 0,
-        "wikipedia_source_count": 1,
+        "secondary_source_count": 5,
+        "wikipedia_source_count": 2,
         "blog_source_count": 0,
         "has_primary_sources": true,
         "source_risk": "low"
       },
       "confidence": 0.98,
-      "reasoning": "E-invoicing frameworks continue to advance rapidly in breakthrough stages, driven by national mandates and widespread digital integration.",
+      "reasoning": "The rapid rollout and increasing mandates for e-invoicing globally place this trend firmly in the Breakthrough stage, with ongoing acceleration driven by technological integration and government initiatives. New intel provides further details on Singapore's phased implementation and general e-invoicing concepts.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -110,11 +169,16 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://grokipedia.com/page/Invoicing_Software"
+        "new_sources": [
+          "https://e-invoicing.org/singapore",
+          "https://en.wikipedia.org/wiki/Electronic_invoicing",
+          "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
+          "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "https://www.sage.com/en-sg/e-invoicing",
+          "https://www.sap.com/resources/what-is-e-invoicing"
         ],
-        "summary_changed": false
+        "dropped_sources": [],
+        "summary_changed": true
       }
     },
     {
@@ -123,13 +187,18 @@
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Southeast Asian jurisdictions are recalibrating tax incentives and corporate governance frameworks to align with global minimum tax standards while sustaining foreign direct investment competitiveness.",
+      "summary": "Southeast Asian nations are adjusting their corporate tax incentives and governance structures to align with global minimum tax standards while striving to maintain competitiveness for foreign direct investment.",
       "evidence": [
-        "Regional tax guides highlight strategic shifts from broad tax holidays toward targeted allowances for technology and export-oriented sectors.",
-        "Statutory rates across ASEAN members require coordinated governance under evolving international minimum standards."
+        "Regional tax guides indicate a shift from broad tax holidays to targeted allowances for specific sectors.",
+        "Statutory corporate tax rates across ASEAN require careful governance in light of international minimum standards.",
+        "Current guides highlight evolving tax landscapes across key ASEAN jurisdictions."
       ],
       "source_links": [
-        "https://assets.kpmg.com/content/dam/kpmg/pdf/2013/12/asean-tax-guide-v2.pdf"
+        "https://assets.kpmg.com/content/dam/kpmg/pdf/2013/12/asean-tax-guide-v2.pdf",
+        "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026",
+        "https://www.aseanbriefing.com/news/comparing-tax-rates-across-asean",
+        "https://www.aseanbriefing.com/news/taxation-asean-introduction",
+        "https://tradingeconomics.com/country-list/corporate-tax-rate?continent=asia"
       ],
       "source_details": [
         {
@@ -137,34 +206,58 @@
           "domain": "assets.kpmg.com",
           "type": "secondary",
           "published_date": "2013-12-01"
+        },
+        {
+          "url": "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026",
+          "domain": "grantthornton.co.th",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.aseanbriefing.com/news/comparing-tax-rates-across-asean",
+          "domain": "aseanbriefing.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.aseanbriefing.com/news/taxation-asean-introduction",
+          "domain": "aseanbriefing.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://tradingeconomics.com/country-list/corporate-tax-rate?continent=asia",
+          "domain": "tradingeconomics.com",
+          "type": "secondary",
+          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 1,
+        "total_sources": 5,
         "primary_source_count": 0,
-        "secondary_source_count": 1,
+        "secondary_source_count": 5,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
-        "source_risk": "high"
+        "source_risk": "medium"
       },
       "confidence": 0.95,
-      "reasoning": "ASEAN tax authorities are steadily restructuring incentive models to balance revenue protection with investment attraction.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "reasoning": "ASEAN countries are steadily recalibrating their tax policies, reflecting a breakthrough in their approach to balancing global standards with regional economic development. The supporting intel indicates ongoing analysis and guidance for these evolving policies.",
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://en.wikipedia.org/wiki/Corporate_governance",
+        "new_sources": [
+          "https://tradingeconomics.com/country-list/corporate-tax-rate?continent=asia",
+          "https://www.aseanbriefing.com/news/comparing-tax-rates-across-asean",
+          "https://www.aseanbriefing.com/news/taxation-asean-introduction",
           "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026"
         ],
-        "summary_changed": false
+        "dropped_sources": [],
+        "summary_changed": true
       }
     },
     {
@@ -173,10 +266,11 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Tariffs",
-      "summary": "Global trade policy adjustments, new tariff implementations, and trade disputes are requiring multinational enterprises to continuously re-evaluate supply chain economics, compliance rules, and refund mechanisms.",
+      "summary": "Significant shifts in global trade policies, including new tariffs and escalating trade disputes, are compelling multinational enterprises to constantly reassess their supply chain strategies, compliance requirements, and cost structures.",
       "evidence": [
-        "The U.S. government has implemented new tariffs and trade policies significantly impacting the cost of goods.",
-        "Trade disputes and international trade pacts, such as debates involving UK-India trade terms and tariff refund lawsuits, highlight heightened cross-border scrutiny."
+        "New U.S. tariffs and trade policies are substantially impacting the cost of goods.",
+        "Trade disputes and negotiations, such as those involving the UK-India trade corridor, highlight increased cross-border scrutiny.",
+        "Recent news indicates the introduction of new tariff proposals and a general increase in tariff-related activities globally."
       ],
       "source_links": [
         "https://www.reuters.com/business/tariffs",
@@ -220,17 +314,84 @@
         "source_risk": "low"
       },
       "confidence": 0.97,
-      "reasoning": "New intelligence underscores frequent tariff updates and trade disputes, maintaining high momentum and breakthrough status for international supply chain tax planning.",
+      "reasoning": "The influx of new intelligence on tariff proposals, trade disputes, and specific tariff rate changes indicates a rapid and evolving situation, maintaining this trend in the Breakthrough stage with high velocity. The provided links are recent and directly relevant to tariff updates.",
+      "validation_flags": [],
+      "changed_since_previous_run": {
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Breakthrough",
+        "velocity_delta": 0,
+        "previous_velocity": "Fast",
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": true
+      }
+    },
+    {
+      "id": "singapore-corporate-tax-and-e-invoicing-landscape",
+      "name": "Singapore Corporate Tax and E-Invoicing Landscape",
+      "stage": "Breakthrough",
+      "velocity": "Fast",
+      "category": "Corporate Tax",
+      "summary": "Singapore continues to refine its corporate tax framework with a stable 17% rate while simultaneously advancing its e-invoicing mandates, which are progressively being implemented across various business segments.",
+      "evidence": [
+        "Singapore's corporate income tax rate is consistently cited as 17%.",
+        "E-invoicing mandates in Singapore are being rolled out in phases, with specific deadlines for different business categories.",
+        "The InvoiceNow network is actively promoted for digital invoice exchange and IRAS reporting."
+      ],
+      "source_links": [
+        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+        "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+        "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
+        "https://www.sage.com/en-sg/e-invoicing"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+          "domain": "iras.gov.sg",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "domain": "cleartax.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
+          "domain": "imda.gov.sg",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.sage.com/en-sg/e-invoicing",
+          "domain": "sage.com",
+          "type": "secondary",
+          "published_date": null
+        }
+      ],
+      "source_quality": {
+        "total_sources": 4,
+        "primary_source_count": 2,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": true,
+        "source_risk": "low"
+      },
+      "confidence": 0.96,
+      "reasoning": "Singapore's dual focus on maintaining its corporate tax competitiveness while aggressively implementing e-invoicing places it in a Breakthrough stage for digital compliance, with steady progress on tax rates. The new intel reinforces these aspects.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": true,
         "stage_delta": "new",
         "velocity_delta": "new",
         "new_sources": [
-          "https://www.reuters.com/business/tariffs",
-          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
-          "https://www.oiaglobal.com/tariff-updates",
-          "https://usacustomsclearance.com/import-tariffs-updates"
+          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+          "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
+          "https://www.sage.com/en-sg/e-invoicing"
         ],
         "dropped_sources": [],
         "summary_changed": false
@@ -238,32 +399,48 @@
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.5-flash-lite",
+    "agent": "gemini-2.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-07T22:01:41.848598Z",
-    "active_narratives": 4,
+    "timestamp": "2026-12-08T04:01:26.975133Z",
+    "active_narratives": 5,
     "validation": {
-      "accepted": 4,
+      "accepted": 5,
       "rejected": 0,
-      "validation_error_count": 0
+      "validation_error_count": 7
     },
     "run_health": {
-      "status": "success",
-      "model": "gemini-3.5-flash-lite",
+      "status": "warning",
+      "model": "gemini-2.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-07T22:01:41.848598Z",
-      "search_result_count": 25,
-      "validation_error_count": 0,
-      "validation_failures": []
+      "timestamp": "2026-12-08T04:01:26.975133Z",
+      "search_result_count": 35,
+      "validation_error_count": 7,
+      "validation_failures": [
+        "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbcgPlSJ0vsT-HgLtRmzesKYlSqw8YAekULSTwJBrjRYqXX2aeW-7Y2gvo6Gsa6GUxb9vPuhDMruZmiTqlfGWSt12AQhAAfMqeMI2CPlAW3uK_YIZqfcQ2zIAU6Jtj3wqXcu7nCftZoFay4ByDWTeBUkrhJoFAvc0c7yQ8S0onPSwU'",
+        "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbcgW9F3TJLVmSzb54gBcvBHfmGJHi4TTqKFA2VRdnq5JFqILufWAPh873O6-WAM_zZ7TDeVfgsPBeb3RJpyG6Xoo2f-ao_VfcRa9_V3-UBgBDB-ZWXXfO9vSw845e1LqtIv686sIAUMWJveAmV1-CBRjnfAw'",
+        "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbcg7v6YXbgmaeNRcYZO_po-Dwx9k6ObW8h0iT0CXBrbvjP8ncqE-sX6_aNNOGyfewXvKyJ_4RfpJyURnAto5bJobdCKXHgz9kQk5rIbwi4zodO58GUQ0C72JOYHlOWCy6rOb5TsRaTP-XEYLcdII5BYaToBFylGZ7XgEIOpvFvUm1sjAS3CJ0EaSJjk5NNzRitc3YQ7jYLAkN4WhQH'",
+        "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbchIGlcBPYekLeiK_AekL_cV6rYx_x56CKewC9Vgcsk6wEMz0SJKyiXJvUYQCnQjEt22DylypQaZiFXahVBjRU19HF5DMHV_z9hPLrgNp7rgqV1moBXcRIIYfY4O6HINsSqMoDyHlZgQVNiWvlAt_8bklPKRcbVtVFwyYhwkKKkjMn-E6t2N5cAQjybN0bUA3ZLphpYyIG'",
+        "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbchU9smBmrLE6prhRPiVP_U7WEVzBSR4WoFH1uNrHoxfuMmNwpLQ9xXZv_Gz7UeZvxeCDDqCcoA53fOldUqfRBOB5l3P78l5A670TcGZcalEAKY6CwUY2Ir22VuA1rossz8JvPlO-DmY5841yLtakWBzJk2SDQo-e7PJflyl1TNBFaW0RHnuBFuN8em8XLpzcPT004aj_gNDhARog8Zet4weRwLwE'",
+        "Singapore Corporate Tax and E-Invoicing Landscape: dropped invalid source URL '/go/v1/AXouS9-xugocaxeAwAGXe9SV0I-3FRHl-KimRM6zgLNNrXSYP_Mp4UJ7Y9hJ3CAvx4sIzWp_RuqK0a3PBpCAB8jZQ7xUy0Hw3hnbVeNxROdwDgMWhMZHsxif1zoBqwaqIx5eXwSPWznAz1b3dTc984sUcRp58oQ3Aywuc4DSW40CWmI0-ZCkU3uJwhDSblaIhHdwTVl28ZWQDjJfbGmA1ASYjdfFQu6UrupMnEgMHEcfgp6m6iGUNibi4ltRKd9EmXQUYQ9RtA4oPymCMfz4gUbsn5UKtFFQ75pRnKnmQrzryt9pzu9fLSHetrsrA-6OjKh87okC'",
+        "Singapore Corporate Tax and E-Invoicing Landscape: dropped invalid source URL '/go/v1/AXouS9-xugocaxeAwAGXe9SV0I-3FRHl-KimRM6zgSbdTQBaFNjl-_vFvkUGfqPsTCc1HTdieP1UASvEKEMdVfIJDYxZc5xrbgHsmv9vUmgIS9tqKmPMVdq_ZgUjTTbxWXwiprT07rz5s4-Z7HKxo-jQX35CrNcWelPK9T0bDXF_EtdtgUkG4QGYFmvXRW_ImtmAYLUxDKuJx4etAfrBD0zNZxylNsoU8ZN9KOUE'"
+      ]
     }
   },
   "run_health": {
-    "status": "success",
-    "model": "gemini-3.5-flash-lite",
+    "status": "warning",
+    "model": "gemini-2.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-07T22:01:41.848598Z",
-    "search_result_count": 25,
-    "validation_error_count": 0,
-    "validation_failures": []
+    "timestamp": "2026-12-08T04:01:26.975133Z",
+    "search_result_count": 35,
+    "validation_error_count": 7,
+    "validation_failures": [
+      "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbcgPlSJ0vsT-HgLtRmzesKYlSqw8YAekULSTwJBrjRYqXX2aeW-7Y2gvo6Gsa6GUxb9vPuhDMruZmiTqlfGWSt12AQhAAfMqeMI2CPlAW3uK_YIZqfcQ2zIAU6Jtj3wqXcu7nCftZoFay4ByDWTeBUkrhJoFAvc0c7yQ8S0onPSwU'",
+      "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbcgW9F3TJLVmSzb54gBcvBHfmGJHi4TTqKFA2VRdnq5JFqILufWAPh873O6-WAM_zZ7TDeVfgsPBeb3RJpyG6Xoo2f-ao_VfcRa9_V3-UBgBDB-ZWXXfO9vSw845e1LqtIv686sIAUMWJveAmV1-CBRjnfAw'",
+      "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbcg7v6YXbgmaeNRcYZO_po-Dwx9k6ObW8h0iT0CXBrbvjP8ncqE-sX6_aNNOGyfewXvKyJ_4RfpJyURnAto5bJobdCKXHgz9kQk5rIbwi4zodO58GUQ0C72JOYHlOWCy6rOb5TsRaTP-XEYLcdII5BYaToBFylGZ7XgEIOpvFvUm1sjAS3CJ0EaSJjk5NNzRitc3YQ7jYLAkN4WhQH'",
+      "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbchIGlcBPYekLeiK_AekL_cV6rYx_x56CKewC9Vgcsk6wEMz0SJKyiXJvUYQCnQjEt22DylypQaZiFXahVBjRU19HF5DMHV_z9hPLrgNp7rgqV1moBXcRIIYfY4O6HINsSqMoDyHlZgQVNiWvlAt_8bklPKRcbVtVFwyYhwkKKkjMn-E6t2N5cAQjybN0bUA3ZLphpYyIG'",
+      "International Trade Tariffs and Supply Chain Adjustments: dropped invalid source URL '/go/v1/AQMJCX7MkoBcaxeAwAGukof2pn_LUAjiwGUuFpbchU9smBmrLE6prhRPiVP_U7WEVzBSR4WoFH1uNrHoxfuMmNwpLQ9xXZv_Gz7UeZvxeCDDqCcoA53fOldUqfRBOB5l3P78l5A670TcGZcalEAKY6CwUY2Ir22VuA1rossz8JvPlO-DmY5841yLtakWBzJk2SDQo-e7PJflyl1TNBFaW0RHnuBFuN8em8XLpzcPT004aj_gNDhARog8Zet4weRwLwE'",
+      "Singapore Corporate Tax and E-Invoicing Landscape: dropped invalid source URL '/go/v1/AXouS9-xugocaxeAwAGXe9SV0I-3FRHl-KimRM6zgLNNrXSYP_Mp4UJ7Y9hJ3CAvx4sIzWp_RuqK0a3PBpCAB8jZQ7xUy0Hw3hnbVeNxROdwDgMWhMZHsxif1zoBqwaqIx5eXwSPWznAz1b3dTc984sUcRp58oQ3Aywuc4DSW40CWmI0-ZCkU3uJwhDSblaIhHdwTVl28ZWQDjJfbGmA1ASYjdfFQu6UrupMnEgMHEcfgp6m6iGUNibi4ltRKd9EmXQUYQ9RtA4oPymCMfz4gUbsn5UKtFFQ75pRnKnmQrzryt9pzu9fLSHetrsrA-6OjKh87okC'",
+      "Singapore Corporate Tax and E-Invoicing Landscape: dropped invalid source URL '/go/v1/AXouS9-xugocaxeAwAGXe9SV0I-3FRHl-KimRM6zgSbdTQBaFNjl-_vFvkUGfqPsTCc1HTdieP1UASvEKEMdVfIJDYxZc5xrbgHsmv9vUmgIS9tqKmPMVdq_ZgUjTTbxWXwiprT07rz5s4-Z7HKxo-jQX35CrNcWelPK9T0bDXF_EtdtgUkG4QGYFmvXRW_ImtmAYLUxDKuJx4etAfrBD0zNZxylNsoU8ZN9KOUE'"
+    ]
   }
 }
