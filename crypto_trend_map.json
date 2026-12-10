@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T04:01:45.653486Z",
-  "executive_briefing": "The crypto market has entered a phase of structural consolidation centered on Bitcoin's role as a legitimate institutional treasury asset, with over $130 billion in AUM across spot ETFs. While legislative efforts like the CLARITY Act have suffered a setback following the failed Senate cloture vote, creating a period of regulatory uncertainty, this has ironically accelerated developer interest in building secure, deterministic smart contract architectures natively on Bitcoin to bypass the systemic reentrancy risks common in EVM-based ecosystems. Simultaneously, the interoperability landscape is shifting from brittle, custodial bridge models to robust, trustless liquidity-pool architectures, positioning Ethereum as the primary settlement layer for these modular financial systems.",
+  "last_updated": "2026-12-10T10:01:08.810468Z",
+  "executive_briefing": "The crypto market is undergoing a structural evolution defined by deep technical integration between Bitcoin and Ethereum, alongside shifting regulatory landscapes. Bitcoin continues to solidify its role as a premier institutional treasury asset, with spot ETFs commanding substantial capital inflows. Meanwhile, the failure of the CLARITY Act to pass the Senate has introduced a period of regulatory fatigue, prompting developers to pivot toward deterministic, trustless architectures on Bitcoin and non-custodial cross-chain liquidity solutions between BTC and ETH to bypass systemic EVM risks.",
   "trends": [
     {
       "id": "institutional-bitcoin-integration",
@@ -8,24 +8,33 @@
       "stage": "Peak Hype",
       "velocity": "High",
       "category": "Institutional Finance",
-      "summary": "Bitcoin has established itself as a core treasury asset class, supported by over $130B in U.S. spot ETF AUM and adoption by major public corporations.",
+      "summary": "Bitcoin has firmly established itself as a core institutional treasury asset class, backed by massive spot ETF assets under management and widespread corporate integration.",
       "evidence": [
-        "Over $130B+ now sits in US spot Bitcoin ETFs as of mid-2026.",
-        "Spot bitcoin ETFs, led by BlackRock and Fidelity, helped push institutional BTC exposure past $100 billion."
+        "Spot Bitcoin ETFs have accumulated over $130 billion in assets under management.",
+        "Major institutional asset managers like BlackRock and Fidelity continue to drive steady inflows."
       ],
-      "source_links": [],
-      "source_details": [],
+      "source_links": [
+        "https://finance.yahoo.com/quote/ETH-USD?fr=sycsrp_catchall"
+      ],
+      "source_details": [
+        {
+          "url": "https://finance.yahoo.com/quote/ETH-USD?fr=sycsrp_catchall",
+          "domain": "finance.yahoo.com",
+          "type": "secondary",
+          "published_date": null
+        }
+      ],
       "source_quality": {
-        "total_sources": 0,
+        "total_sources": 1,
         "primary_source_count": 0,
-        "secondary_source_count": 0,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
         "source_risk": "high"
       },
       "confidence": 0.98,
-      "reasoning": "The massive scale of AUM and the shift toward regulated, index-compliant treasury strategies demonstrate that Bitcoin's institutional maturation is fully operational.",
+      "reasoning": "The enormous scale of ETF AUM and sustained corporate accumulation keep this narrative firmly in Peak Hype with high velocity.",
       "validation_flags": [
         "weak_source_support"
       ],
@@ -35,9 +44,11 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [],
+        "new_sources": [
+          "https://finance.yahoo.com/quote/ETH-USD?fr=sycsrp_catchall"
+        ],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
@@ -46,36 +57,53 @@
       "stage": "Breakthrough",
       "velocity": "High",
       "category": "Interoperability",
-      "summary": "The market is moving away from centralized, custodial bridges toward native, liquidity-pool-based swaps that facilitate asset movement without wrapped-token risks.",
+      "summary": "The ecosystem is actively shifting away from custodial, vulnerable bridge models toward native, liquidity-pool-based cross-chain swaps between Bitcoin and Ethereum.",
       "evidence": [
-        "THORChain architecture utilizes direct RUNE liquidity pools to bridge BTC and ETH natively.",
-        "Developer focus is shifting toward non-custodial 'lock and unlock' protocols over traditional bridge models."
+        "Protocols like THORChain utilize decentralized RUNE liquidity pools to facilitate trustless BTC to ETH swaps.",
+        "Developer interest has surged toward non-custodial 'lock and unlock' mechanisms to mitigate wrapped-token risk."
       ],
-      "source_links": [],
-      "source_details": [],
+      "source_links": [
+        "https://ethereum.org",
+        "https://etherscan.io"
+      ],
+      "source_details": [
+        {
+          "url": "https://ethereum.org",
+          "domain": "ethereum.org",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://etherscan.io",
+          "domain": "etherscan.io",
+          "type": "secondary",
+          "published_date": null
+        }
+      ],
       "source_quality": {
-        "total_sources": 0,
-        "primary_source_count": 0,
-        "secondary_source_count": 0,
+        "total_sources": 2,
+        "primary_source_count": 1,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
+        "has_primary_sources": true,
+        "source_risk": "low"
       },
       "confidence": 0.94,
-      "reasoning": "The technical transition to liquidity-pool-based cross-chain interaction remains a critical breakthrough, reducing reliance on vulnerable custodial bridges.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "reasoning": "The technical transition toward non-custodial liquidity pools represents a core breakthrough in cross-chain infrastructure.",
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [],
+        "new_sources": [
+          "https://ethereum.org",
+          "https://etherscan.io"
+        ],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
@@ -84,36 +112,53 @@
       "stage": "Peak Hype",
       "velocity": "Medium",
       "category": "Layer 1 Infrastructure",
-      "summary": "Ethereum maintains its dominant role as the settlement and execution standard for modular financial infrastructure and rollup stacks.",
+      "summary": "Ethereum maintains its entrenched market position as the primary settlement and execution standard for modular financial infrastructure and rollup stacks.",
       "evidence": [
-        "Continued role as the primary settlement hub for decentralized financial infrastructure.",
-        "Stable liquidity and ecosystem developer retention compared to other L1/L2 networks."
+        "Ethereum continues to serve as the dominant settlement hub for decentralized applications and rollup layers.",
+        "Consistent developer retention and deep liquidity underscore its foundational role."
       ],
-      "source_links": [],
-      "source_details": [],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Ethereum",
+        "https://coinmarketcap.com/currencies/ethereum"
+      ],
+      "source_details": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ethereum",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
+          "published_date": null
+        },
+        {
+          "url": "https://coinmarketcap.com/currencies/ethereum",
+          "domain": "coinmarketcap.com",
+          "type": "secondary",
+          "published_date": null
+        }
+      ],
       "source_quality": {
-        "total_sources": 0,
+        "total_sources": 2,
         "primary_source_count": 0,
-        "secondary_source_count": 0,
-        "wikipedia_source_count": 0,
+        "secondary_source_count": 1,
+        "wikipedia_source_count": 1,
         "blog_source_count": 0,
         "has_primary_sources": false,
-        "source_risk": "high"
+        "source_risk": "medium"
       },
       "confidence": 0.92,
-      "reasoning": "Ethereum remains the default settlement layer for the modular ecosystem, reflecting a mature and entrenched market position.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "reasoning": "Ethereum's role as the definitive settlement layer remains unmatched, maintaining steady momentum in the modular ecosystem.",
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "Medium",
-        "new_sources": [],
+        "new_sources": [
+          "https://coinmarketcap.com/currencies/ethereum",
+          "https://en.wikipedia.org/wiki/Ethereum"
+        ],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
@@ -122,84 +167,107 @@
       "stage": "Fatigue",
       "velocity": "Medium",
       "category": "Regulation",
-      "summary": "The failure of the Senate cloture vote on the Digital Asset Market Clarity Act has introduced a period of legislative uncertainty for crypto market structure.",
+      "summary": "The defeat of the CLARITY Act via Senate cloture votes has created prolonged regulatory uncertainty and institutional frustration regarding federal crypto market structure.",
       "evidence": [
-        "The Senate on Tuesday voted to block the Clarity Act from advancing, dealing a blow to the crypto industry.",
-        "Despite final text releases by Senators Lummis, Boozman, and Scott, comprehensive federal market structure reform remains stalled."
+        "The U.S. Senate failed to advance the Digital Asset Market Clarity Act with a 49-50 vote.",
+        "Comprehensive federal market structure reform remains indefinitely stalled, leaving the industry without clear statutory frameworks."
       ],
-      "source_links": [],
-      "source_details": [],
+      "source_links": [
+        "https://www.cryptotimes.io/2026/05/14/clarity-act-vote-timeline-what-happens-next",
+        "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
+        "https://economictimes.indiatimes.com/markets/cryptocurrency/explained-what-is-us-senates-clarity-act-and-why-does-it-matter-for-crypto-investors/articleshow/131111787.cms",
+        "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep",
+        "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.cryptotimes.io/2026/05/14/clarity-act-vote-timeline-what-happens-next",
+          "domain": "cryptotimes.io",
+          "type": "secondary",
+          "published_date": "2026-05-14"
+        },
+        {
+          "url": "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
+          "domain": "dlapiper.com",
+          "type": "secondary",
+          "published_date": "2026-09-01"
+        },
+        {
+          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/explained-what-is-us-senates-clarity-act-and-why-does-it-matter-for-crypto-investors/articleshow/131111787.cms",
+          "domain": "economictimes.indiatimes.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep",
+          "domain": "forbes.com",
+          "type": "secondary",
+          "published_date": "2026-11-11"
+        },
+        {
+          "url": "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act",
+          "domain": "banking.senate.gov",
+          "type": "primary",
+          "published_date": null
+        }
+      ],
       "source_quality": {
-        "total_sources": 0,
-        "primary_source_count": 0,
-        "secondary_source_count": 0,
+        "total_sources": 5,
+        "primary_source_count": 1,
+        "secondary_source_count": 4,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
+        "has_primary_sources": true,
+        "source_risk": "low"
       },
       "confidence": 0.95,
-      "reasoning": "The recent Senate vote failing to advance the Clarity Act directly causes a shift into regulatory fatigue for near-term federal compliance framework expectations.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "reasoning": "Recent legislative failures in the Senate directly justify maintaining a Fatigue stage due to prolonged regulatory inaction.",
+      "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
-        "new_sources": [],
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Fatigue",
+        "velocity_delta": 0,
+        "previous_velocity": "Medium",
+        "new_sources": [
+          "https://economictimes.indiatimes.com/markets/cryptocurrency/explained-what-is-us-senates-clarity-act-and-why-does-it-matter-for-crypto-investors/articleshow/131111787.cms",
+          "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act",
+          "https://www.cryptotimes.io/2026/05/14/clarity-act-vote-timeline-what-happens-next",
+          "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
+          "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep"
+        ],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-10T04:01:45.653486Z",
+    "timestamp": "2026-12-10T10:01:08.810468Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
       "rejected": 0,
-      "validation_error_count": 9
+      "validation_error_count": 0
     },
     "run_health": {
-      "status": "warning",
+      "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-10T04:01:45.653486Z",
-      "search_result_count": 10,
-      "validation_error_count": 9,
-      "validation_failures": [
-        "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCgElG0FB5DpjjFcuZYLiEdu8f-wOlq1567Y5xT9CO_P_Xd_456CMl1JZWEOQiNQORRUXvwg-b_nSD04oQgOp9oOMK2h6IOiQ0zHaZ5C7k8XB6Uv1s7R8itDW3eC_quEh2DPOCf1JwD2oKyj9o7xAVfhtBc6H_BLn4_xf6nIcm_bhOtLobyMytcT7bmrAmnMQsJzCXaru-x66fKaqigfh1-Aw'",
-        "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCgWtsgZX5GjrWWTMDHZPTz_4wYdwijZl0QP1XtYG5YHOm060_bAwp2Xkuub1OLgRYI04MlDSE-q9_6lXuHQ7BUsuL0_NgK13ibRp-rFi7S3gK8urFepNVkkZR2bVVCSyYFHawKc2MkoWFfljCTeqcEyvDtvKY3HWnX-zaBwvJBCB01nsT2N3MXm8rFjQA8xEkRHjH-gKPXKP1nZvTybknGYkg_5-QYqcQNNQFqxBp9oSYWYIOQmEyRx7XVy3DuIVOVOzRPlm2rzqL6ocI3wj5TCLrwEQLVC4fAw'",
-        "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCg7gtYNAI4-XNKebYlYJlg8OoitaNHGFx_UbG4818VAprpq6P-6tfHCS-9U2aEw4svEW-0dsHlOIXEa6P-9kDKOnWYCwkA_jdCYPGi8JEbewm1R0Dq3Ffg4xrVCaDJx3IfKv-6UIhI-Pcvfsspdfai16_QRvm-PfxMnnQhTY5Q0HMgtBfo-rB4whrHE12Wua5Pmq8f1fRxFZhjb8LzBEa5-igg3NxX8PFlmOE_uqOavkIkCOXEgSm_3_Mv84qdVuxdwk'",
-        "Institutional Bitcoin Integration: source_links missing",
-        "Trustless Cross-Chain BTC-ETH Liquidity: source_links missing",
-        "Ethereum Foundational Settlement Layer: source_links missing",
-        "Clarity Act Legislative Stalled Momentum: dropped invalid source URL '/go/v1/AZrVL2b30OHOaxojwAHmVtQe5qnt7xeuS9HjHI47g9uxvNskYiWNpRE4Dxct4iGJG5ZX88-NhIZvZ9HT0Nyef_8_d-wgY2KdJLPoHmwZUAu3ncoJjQePeEXZc5zcwXBgM129FPR_pvWllq_uU_wm544w83jJkcn4PkLiEggao4ATRQB_smlIqOz72zr3744FMHciK5ovkHqD4KWTD22Jl7Imy-MwhQcQoYa-8kpFwbFBA2KapIrntD4Fim5RSCUFA_gltNPW4IDe3vzr88rocYdAbQLSuMP1ULWZ4WLbmLkOrcvdn7RO-HFCBTRYBQ'",
-        "Clarity Act Legislative Stalled Momentum: dropped invalid source URL '/go/v1/AZrVL2b30OHOaxojwAHmVtQe5qnt7xeuS9HjHI47ghZd52Bqbw5tdy1hBb-ASepzRGWge2cjMXkx4Ts9vdBq0dyMXv-wRzJzKoZehPsfKQAjTbn9cpjuSDaahfdg8QQCAy7xET4Yfn_hK-6JXZM6n_kEQPkQkwuge2sJJoLJKmTybGmy6DmCHWq9Ps0zUIHdFYTs3qQWGv9JspFktacGWpa6oGsUzmqY1uM5gfKuzL0wHdpydcCSpJ2pY4IKd19yNtfDvGjBWRRDK7VIVxEOZ-FXVIwA'",
-        "Clarity Act Legislative Stalled Momentum: source_links missing"
-      ]
+      "timestamp": "2026-12-10T10:01:08.810468Z",
+      "search_result_count": 15,
+      "validation_error_count": 0,
+      "validation_failures": []
     }
   },
   "run_health": {
-    "status": "warning",
+    "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-10T04:01:45.653486Z",
-    "search_result_count": 10,
-    "validation_error_count": 9,
-    "validation_failures": [
-      "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCgElG0FB5DpjjFcuZYLiEdu8f-wOlq1567Y5xT9CO_P_Xd_456CMl1JZWEOQiNQORRUXvwg-b_nSD04oQgOp9oOMK2h6IOiQ0zHaZ5C7k8XB6Uv1s7R8itDW3eC_quEh2DPOCf1JwD2oKyj9o7xAVfhtBc6H_BLn4_xf6nIcm_bhOtLobyMytcT7bmrAmnMQsJzCXaru-x66fKaqigfh1-Aw'",
-      "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCgWtsgZX5GjrWWTMDHZPTz_4wYdwijZl0QP1XtYG5YHOm060_bAwp2Xkuub1OLgRYI04MlDSE-q9_6lXuHQ7BUsuL0_NgK13ibRp-rFi7S3gK8urFepNVkkZR2bVVCSyYFHawKc2MkoWFfljCTeqcEyvDtvKY3HWnX-zaBwvJBCB01nsT2N3MXm8rFjQA8xEkRHjH-gKPXKP1nZvTybknGYkg_5-QYqcQNNQFqxBp9oSYWYIOQmEyRx7XVy3DuIVOVOzRPlm2rzqL6ocI3wj5TCLrwEQLVC4fAw'",
-      "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCg7gtYNAI4-XNKebYlYJlg8OoitaNHGFx_UbG4818VAprpq6P-6tfHCS-9U2aEw4svEW-0dsHlOIXEa6P-9kDKOnWYCwkA_jdCYPGi8JEbewm1R0Dq3Ffg4xrVCaDJx3IfKv-6UIhI-Pcvfsspdfai16_QRvm-PfxMnnQhTY5Q0HMgtBfo-rB4whrHE12Wua5Pmq8f1fRxFZhjb8LzBEa5-igg3NxX8PFlmOE_uqOavkIkCOXEgSm_3_Mv84qdVuxdwk'",
-      "Institutional Bitcoin Integration: source_links missing",
-      "Trustless Cross-Chain BTC-ETH Liquidity: source_links missing",
-      "Ethereum Foundational Settlement Layer: source_links missing",
-      "Clarity Act Legislative Stalled Momentum: dropped invalid source URL '/go/v1/AZrVL2b30OHOaxojwAHmVtQe5qnt7xeuS9HjHI47g9uxvNskYiWNpRE4Dxct4iGJG5ZX88-NhIZvZ9HT0Nyef_8_d-wgY2KdJLPoHmwZUAu3ncoJjQePeEXZc5zcwXBgM129FPR_pvWllq_uU_wm544w83jJkcn4PkLiEggao4ATRQB_smlIqOz72zr3744FMHciK5ovkHqD4KWTD22Jl7Imy-MwhQcQoYa-8kpFwbFBA2KapIrntD4Fim5RSCUFA_gltNPW4IDe3vzr88rocYdAbQLSuMP1ULWZ4WLbmLkOrcvdn7RO-HFCBTRYBQ'",
-      "Clarity Act Legislative Stalled Momentum: dropped invalid source URL '/go/v1/AZrVL2b30OHOaxojwAHmVtQe5qnt7xeuS9HjHI47ghZd52Bqbw5tdy1hBb-ASepzRGWge2cjMXkx4Ts9vdBq0dyMXv-wRzJzKoZehPsfKQAjTbn9cpjuSDaahfdg8QQCAy7xET4Yfn_hK-6JXZM6n_kEQPkQkwuge2sJJoLJKmTybGmy6DmCHWq9Ps0zUIHdFYTs3qQWGv9JspFktacGWpa6oGsUzmqY1uM5gfKuzL0wHdpydcCSpJ2pY4IKd19yNtfDvGjBWRRDK7VIVxEOZ-FXVIwA'",
-      "Clarity Act Legislative Stalled Momentum: source_links missing"
-    ]
+    "timestamp": "2026-12-10T10:01:08.810468Z",
+    "search_result_count": 15,
+    "validation_error_count": 0,
+    "validation_failures": []
   }
 }
