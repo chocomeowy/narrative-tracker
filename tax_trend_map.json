@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T10:01:11.759004Z",
-  "executive_briefing": "As of late 2026, global corporate tax policy remains centered around the mature operationalization of the OECD Pillar Two 15 percent minimum tax across over 140 jurisdictions, alongside stable statutory rates that have arrested historic downward trajectories. Simultaneously, tax authorities are aggressively scaling real-time digital compliance and Peppol-based e-invoicing networks (such as Singapore's InvoiceNow) to curb indirect tax evasion. Complementing these direct and digital tax measures, an intense escalation in international tariff realignment and trade barriers\u2014notably proposed U.S. Section 301 and retaliatory measures\u2014has elevated trade tax compliance to a primary strategic risk for multinational corporations.",
+  "last_updated": "2026-12-10T16:01:31.280055Z",
+  "executive_briefing": "As of late 2026, global tax policy is heavily dominated by the continued maturation of the OECD Pillar Two 15 percent minimum corporate tax across over 140 jurisdictions, alongside stable baseline statutory rates. Simultaneously, global authorities are rapidly advancing mandatory real-time e-invoicing networks, such as Singapore's InvoiceNow, to minimize indirect tax gaps. Compounding these structural shifts, intense international tariff realignments and proposed U.S. Section 301 trade barriers targeting multiple trading partners have escalated trade tax compliance into a primary risk category for multinationals.",
   "trends": [
     {
       "id": "global-minimum-corporate-tax-and-pillar-two-implementation",
@@ -49,7 +49,7 @@
         "source_risk": "low"
       },
       "confidence": 0.99,
-      "reasoning": "Pillar Two and global minimum tax frameworks have firmly matured into administrative reality, maintaining Peak Hype status due to intense reporting and compliance challenges.",
+      "reasoning": "Pillar Two and global minimum tax frameworks have firmly matured into administrative reality, maintaining Peak Hype status due to intense ongoing reporting and compliance challenges.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -57,18 +57,9 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [
-          "https://chambers.com/practice-guides/guides/corporate-tax-2026",
-          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
-        ],
-        "dropped_sources": [
-          "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
-          "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html",
-          "https://www.learnsignal.com/blog/oecd-pillar-two-global-minimum-tax-explained",
-          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
-        ],
-        "summary_changed": true
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
@@ -125,7 +116,7 @@
         "source_risk": "medium"
       },
       "confidence": 0.98,
-      "reasoning": "Rapid velocity continues as national administrations shift digital tax initiatives from pilot schemes to rigid statutory deadlines.",
+      "reasoning": "Rapid velocity continues as national administrations shift digital tax initiatives from pilot schemes to rigid statutory deadlines supported by enterprise software adoption.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -133,16 +124,8 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [
-          "https://e-invoicing.org/singapore",
-          "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
-          "https://www.cleartax.com/sg/en/e-invoicing-singapore",
-          "https://www.sap.com/resources/what-is-e-invoicing"
-        ],
-        "dropped_sources": [
-          "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
-          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
-        ],
+        "new_sources": [],
+        "dropped_sources": [],
         "summary_changed": false
       }
     },
@@ -154,9 +137,9 @@
       "category": "Corporate Tax",
       "summary": "ASEAN economies are systematically adapting statutory corporate income tax structures and investment incentives to preserve foreign direct investment appeal within the constraints of global minimum tax rules.",
       "evidence": [
-        "Singapore balancing a 17 percent standard CIT rate alongside updated one-off corporate tax rebates and group relief schemes.",
-        "Divergent regional rates spanning from Singapore's 17 percent to the Philippines' 30 percent, forcing strategic regional tax alignment.",
-        "Publication of comprehensive 2026 ASEAN tax guides reflecting post-BEPS adjustments."
+        "Singapore maintaining a standard 17 percent corporate income tax rate while offering targeted tax rebates and start-up exemption schemes.",
+        "Official IRAS updates confirming corporate tax frameworks and assessment practices through late 2026.",
+        "Regional divergence in statutory rates managed via localized adjustments and compliance guides."
       ],
       "source_links": [
         "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income",
@@ -196,14 +179,12 @@
       "reasoning": "ASEAN member states are actively maintaining tax competitiveness while adapting to post-Pillar Two constraints, keeping the trend steady in the Breakthrough stage.",
       "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
-        "new_sources": [
-          "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income",
-          "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
-          "https://rafflescorporateservices.com/singapore-corporate-tax-2026-rates-exemptions-filing-guide"
-        ],
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Breakthrough",
+        "velocity_delta": 0,
+        "previous_velocity": "Steady",
+        "new_sources": [],
         "dropped_sources": [],
         "summary_changed": false
       }
@@ -220,76 +201,75 @@
         "Escalating tariff rates reaching up to 40 percent on specific foreign goods and trade partner jurisdictions.",
         "Intensified integration of customs duty and tariff tracking into corporate tax planning strategies."
       ],
-      "source_links": [
-        "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide"
-      ],
-      "source_details": [
-        {
-          "url": "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
-          "domain": "ey.com",
-          "type": "secondary",
-          "published_date": null
-        }
-      ],
+      "source_links": [],
+      "source_details": [],
       "source_quality": {
-        "total_sources": 1,
+        "total_sources": 0,
         "primary_source_count": 0,
-        "secondary_source_count": 1,
+        "secondary_source_count": 0,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
         "source_risk": "high"
       },
-      "confidence": 0.94,
-      "reasoning": "Escalating trade tensions and aggressive tariff proposals have driven this trend into Peak Hype with fast velocity.",
+      "confidence": 0.96,
+      "reasoning": "Recent intelligence reports document concrete proposals for Section 301 tariffs reaching up to 40 percent across 14 trading partners, validating fast velocity in Peak Hype.",
       "validation_flags": [
         "weak_source_support"
       ],
       "changed_since_previous_run": {
         "is_new": false,
-        "stage_delta": 1,
-        "previous_stage": "Breakthrough",
+        "stage_delta": 0,
+        "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [
+        "new_sources": [],
+        "dropped_sources": [
           "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide"
         ],
-        "dropped_sources": [
-          "https://tariffcharts.com",
-          "https://usacustomsclearance.com/import-tariffs-updates",
-          "https://www.bnnbloomberg.ca/tariffs"
-        ],
-        "summary_changed": true
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.5-flash-lite",
+    "agent": "gemini-2.5-flash",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-10T10:01:11.759004Z",
+    "timestamp": "2026-12-10T16:01:31.280055Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
       "rejected": 0,
-      "validation_error_count": 0
+      "validation_error_count": 5
     },
     "run_health": {
-      "status": "success",
-      "model": "gemini-3.5-flash-lite",
+      "status": "warning",
+      "model": "gemini-2.5-flash",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-10T10:01:11.759004Z",
-      "search_result_count": 40,
-      "validation_error_count": 0,
-      "validation_failures": []
+      "timestamp": "2026-12-10T16:01:31.280055Z",
+      "search_result_count": 25,
+      "validation_error_count": 5,
+      "validation_failures": [
+        "Global Tariff Realignment and Targeted Import Taxes: dropped invalid source URL '/go/v1/AbRan87AHVwfaxrMvAEmytTq4__TeOOpabUOKwxngDc8iQEuRxQZnwndBQQ7dVEzb_5_xjW0os55mV5ZsIzOpQVEsWwmj-ESrDy457kYWfc2n_wVfkIivURZ3vB72g3F8RJ9wr0vSnvuBsHK5fe-fnsPgZJuiWvU8ho8By6XhZ1hsXr1kYiFCuXj9KMRn5NeAg'",
+        "Global Tariff Realignment and Targeted Import Taxes: dropped invalid source URL '/go/v1/AbRan87AHVwfaxrMvAEmytTq4__TeOOpabUOKwxngqx71azaLXJGQhnmZJQvZFIgBQnjd78LTaPOfJsreTX0SbmBgFAo_Q4ZxJjix-vyLckURdpz2qhSti7SUzX7NQJmqrkhBjnkc2bzYGeM2GaXMKQi5kgiYBNjKJklFhKBay5RpRTemMq9ud5_Mj19LOGLIL6IFrEbtxULoGL19fvaMJBYyFOZJlp2uvh0-gxVvwcjWeQM'",
+        "Global Tariff Realignment and Targeted Import Taxes: dropped invalid source URL '/go/v1/AbRan87AHVwfaxrMvAEmytTq4__TeOOpabUOKwxngyDDnSNk7wZ3zuxYQeilkS0UMqLjlbL5cD0Qs7S0BZxseBrVbpdwr8kzDr3dn01LgnbWDm8ralBBNwXyLB3Rvh0Ob_uzBBuTngQaT_LN_r0x85Eqf3ZGQHGNX31N1wi60cX3h0Dv5jSiPFzas8ybzcddKDoaik1SPXD4Njry2DA-duaC6WvzshfXwlmSHG0TfLxXJWvde2W5B5ME'",
+        "Global Tariff Realignment and Targeted Import Taxes: dropped invalid source URL '/go/v1/AbRan87AHVwfaxrMvAEmytTq4__TeOOpabUOKwxnhPZefhif9qSqRiHmpXPjm_PhllKX0JSE5dreLOLQBob7rYYDLhW3tiPXBLc-YzU1cTBCBf4HPygF9sCLFYyP7V2CEhT3fRrgZ805SpTwFF8dNmJfJZ0zNchNuSWpsamHZ1YhaHNeXSIVwTiEDNCr2nP8B8VP2_M5bnCScr81rw4'",
+        "Global Tariff Realignment and Targeted Import Taxes: source_links missing"
+      ]
     }
   },
   "run_health": {
-    "status": "success",
-    "model": "gemini-3.5-flash-lite",
+    "status": "warning",
+    "model": "gemini-2.5-flash",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-10T10:01:11.759004Z",
-    "search_result_count": 40,
-    "validation_error_count": 0,
-    "validation_failures": []
+    "timestamp": "2026-12-10T16:01:31.280055Z",
+    "search_result_count": 25,
+    "validation_error_count": 5,
+    "validation_failures": [
+      "Global Tariff Realignment and Targeted Import Taxes: dropped invalid source URL '/go/v1/AbRan87AHVwfaxrMvAEmytTq4__TeOOpabUOKwxngDc8iQEuRxQZnwndBQQ7dVEzb_5_xjW0os55mV5ZsIzOpQVEsWwmj-ESrDy457kYWfc2n_wVfkIivURZ3vB72g3F8RJ9wr0vSnvuBsHK5fe-fnsPgZJuiWvU8ho8By6XhZ1hsXr1kYiFCuXj9KMRn5NeAg'",
+      "Global Tariff Realignment and Targeted Import Taxes: dropped invalid source URL '/go/v1/AbRan87AHVwfaxrMvAEmytTq4__TeOOpabUOKwxngqx71azaLXJGQhnmZJQvZFIgBQnjd78LTaPOfJsreTX0SbmBgFAo_Q4ZxJjix-vyLckURdpz2qhSti7SUzX7NQJmqrkhBjnkc2bzYGeM2GaXMKQi5kgiYBNjKJklFhKBay5RpRTemMq9ud5_Mj19LOGLIL6IFrEbtxULoGL19fvaMJBYyFOZJlp2uvh0-gxVvwcjWeQM'",
+      "Global Tariff Realignment and Targeted Import Taxes: dropped invalid source URL '/go/v1/AbRan87AHVwfaxrMvAEmytTq4__TeOOpabUOKwxngyDDnSNk7wZ3zuxYQeilkS0UMqLjlbL5cD0Qs7S0BZxseBrVbpdwr8kzDr3dn01LgnbWDm8ralBBNwXyLB3Rvh0Ob_uzBBuTngQaT_LN_r0x85Eqf3ZGQHGNX31N1wi60cX3h0Dv5jSiPFzas8ybzcddKDoaik1SPXD4Njry2DA-duaC6WvzshfXwlmSHG0TfLxXJWvde2W5B5ME'",
+      "Global Tariff Realignment and Targeted Import Taxes: dropped invalid source URL '/go/v1/AbRan87AHVwfaxrMvAEmytTq4__TeOOpabUOKwxnhPZefhif9qSqRiHmpXPjm_PhllKX0JSE5dreLOLQBob7rYYDLhW3tiPXBLc-YzU1cTBCBf4HPygF9sCLFYyP7V2CEhT3fRrgZ805SpTwFF8dNmJfJZ0zNchNuSWpsamHZ1YhaHNeXSIVwTiEDNCr2nP8B8VP2_M5bnCScr81rw4'",
+      "Global Tariff Realignment and Targeted Import Taxes: source_links missing"
+    ]
   }
 }
