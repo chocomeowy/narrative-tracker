@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T22:01:28.644247Z",
-  "executive_briefing": "The crypto market has entered a phase of structural consolidation centered on Bitcoin's role as a legitimate institutional treasury asset, with over $130 billion in AUM across spot ETFs. While legislative efforts like the CLARITY Act have stalled, creating a period of regulatory uncertainty, this has ironically accelerated developer interest in building secure, deterministic smart contract architectures natively on Bitcoin to bypass the systemic reentrancy risks common in EVM-based ecosystems. Simultaneously, the interoperability landscape is shifting from brittle, custodial bridge models to robust, trustless liquidity-pool architectures, positioning Ethereum as the primary settlement layer for these modular financial systems.",
+  "last_updated": "2026-12-10T04:01:45.653486Z",
+  "executive_briefing": "The crypto market has entered a phase of structural consolidation centered on Bitcoin's role as a legitimate institutional treasury asset, with over $130 billion in AUM across spot ETFs. While legislative efforts like the CLARITY Act have suffered a setback following the failed Senate cloture vote, creating a period of regulatory uncertainty, this has ironically accelerated developer interest in building secure, deterministic smart contract architectures natively on Bitcoin to bypass the systemic reentrancy risks common in EVM-based ecosystems. Simultaneously, the interoperability landscape is shifting from brittle, custodial bridge models to robust, trustless liquidity-pool architectures, positioning Ethereum as the primary settlement layer for these modular financial systems.",
   "trends": [
     {
       "id": "institutional-bitcoin-integration",
@@ -10,8 +10,8 @@
       "category": "Institutional Finance",
       "summary": "Bitcoin has established itself as a core treasury asset class, supported by over $130B in U.S. spot ETF AUM and adoption by major public corporations.",
       "evidence": [
-        "Over $130B in AUM identified in U.S. spot Bitcoin ETFs as of mid-2026.",
-        "Approximately 3.5% of total Bitcoin supply is held on public-company balance sheets."
+        "Over $130B+ now sits in US spot Bitcoin ETFs as of mid-2026.",
+        "Spot bitcoin ETFs, led by BlackRock and Fidelity, helped push institutional BTC exposure past $100 billion."
       ],
       "source_links": [],
       "source_details": [],
@@ -25,7 +25,7 @@
         "source_risk": "high"
       },
       "confidence": 0.98,
-      "reasoning": "The massive scale of AUM and the shift toward regulated, index-compliant treasury strategies demonstrate that Bitcoin's institutional maturation is no longer speculative but operational.",
+      "reasoning": "The massive scale of AUM and the shift toward regulated, index-compliant treasury strategies demonstrate that Bitcoin's institutional maturation is fully operational.",
       "validation_flags": [
         "weak_source_support"
       ],
@@ -37,7 +37,7 @@
         "previous_velocity": "High",
         "new_sources": [],
         "dropped_sources": [],
-        "summary_changed": true
+        "summary_changed": false
       }
     },
     {
@@ -63,7 +63,7 @@
         "source_risk": "high"
       },
       "confidence": 0.94,
-      "reasoning": "The technical transition to liquidity-pool-based cross-chain interaction is a critical breakthrough, reducing reliance on vulnerable custodial bridges.",
+      "reasoning": "The technical transition to liquidity-pool-based cross-chain interaction remains a critical breakthrough, reducing reliance on vulnerable custodial bridges.",
       "validation_flags": [
         "weak_source_support"
       ],
@@ -74,10 +74,8 @@
         "velocity_delta": 0,
         "previous_velocity": "High",
         "new_sources": [],
-        "dropped_sources": [
-          "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps"
-        ],
-        "summary_changed": true
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
@@ -103,7 +101,7 @@
         "source_risk": "high"
       },
       "confidence": 0.92,
-      "reasoning": "Ethereum remains the default settlement layer for the modular ecosystem, reflecting a mature and entrenched position.",
+      "reasoning": "Ethereum remains the default settlement layer for the modular ecosystem, reflecting a mature and entrenched market position.",
       "validation_flags": [
         "weak_source_support"
       ],
@@ -115,55 +113,93 @@
         "previous_velocity": "Medium",
         "new_sources": [],
         "dropped_sources": [],
-        "summary_changed": true
+        "summary_changed": false
+      }
+    },
+    {
+      "id": "clarity-act-legislative-stalled-momentum",
+      "name": "Clarity Act Legislative Stalled Momentum",
+      "stage": "Fatigue",
+      "velocity": "Medium",
+      "category": "Regulation",
+      "summary": "The failure of the Senate cloture vote on the Digital Asset Market Clarity Act has introduced a period of legislative uncertainty for crypto market structure.",
+      "evidence": [
+        "The Senate on Tuesday voted to block the Clarity Act from advancing, dealing a blow to the crypto industry.",
+        "Despite final text releases by Senators Lummis, Boozman, and Scott, comprehensive federal market structure reform remains stalled."
+      ],
+      "source_links": [],
+      "source_details": [],
+      "source_quality": {
+        "total_sources": 0,
+        "primary_source_count": 0,
+        "secondary_source_count": 0,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": false,
+        "source_risk": "high"
+      },
+      "confidence": 0.95,
+      "reasoning": "The recent Senate vote failing to advance the Clarity Act directly causes a shift into regulatory fatigue for near-term federal compliance framework expectations.",
+      "validation_flags": [
+        "weak_source_support"
+      ],
+      "changed_since_previous_run": {
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.1-flash-lite",
+    "agent": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-09T22:01:28.644247Z",
-    "active_narratives": 3,
+    "timestamp": "2026-12-10T04:01:45.653486Z",
+    "active_narratives": 4,
     "validation": {
-      "accepted": 3,
+      "accepted": 4,
       "rejected": 0,
-      "validation_error_count": 8
+      "validation_error_count": 9
     },
     "run_health": {
       "status": "warning",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-09T22:01:28.644247Z",
-      "search_result_count": 20,
-      "validation_error_count": 8,
+      "timestamp": "2026-12-10T04:01:45.653486Z",
+      "search_result_count": 10,
+      "validation_error_count": 9,
       "validation_failures": [
-        "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AZBqNy_YbgUDaxnPYAE1EQZWhAwnbFEmjMrgeKGSg5PyqPDFAZ1zwpDwg7gof6Dgi3GIUZ1xcXoWPOJ4Xds2yqhKZzaTVjxxzuVS3C-0h65YseNFt8lXw2popQf3YiyamwuUppVVpjt8TNOfwkbihh8e6TApNq-8ZK-GpqDRWstcV7ARYejqjZz4FGSG_ypOs9l-9vp9BiX7RYlwMYG0yu6uhnJXAmHalwg7G3z08K94UDHBJ9QMAzZJWZeRYMFByPwMY0kd-JQNSHjlz3A7wjFgT6R0M5UW860LfVApWwQ'",
-        "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AZBqNy_YbgUDaxnPYAE1EQZWhAwnbFEmjMrgeKGSgXVTVrCgTnYQS05WycA6hf07RZZBUaiqKTJqBro86VuAuEgrcHgkiCUzTReEUhPYlFnJXDoo0llVbVgCegbq-WH2PSY5QT9M6c3tGdju1SjdQnG6RJDghV6rrMVRj1oZ0jgKvjTzSscNjO1xVdCsyCRC7WUnK7Zh-nbuLDNHYOtiU5xygcuVhqQiuc3fvb2bBERJl6cSlKCEYbDhQ-p2FxgKkJc6oYauF7YW2G0u2hsXVKzBj0XHw09t1k-0Ged2GYnJr-3yDKEshDJ8KPaBFx9U-FryYRFJDg'",
+        "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCgElG0FB5DpjjFcuZYLiEdu8f-wOlq1567Y5xT9CO_P_Xd_456CMl1JZWEOQiNQORRUXvwg-b_nSD04oQgOp9oOMK2h6IOiQ0zHaZ5C7k8XB6Uv1s7R8itDW3eC_quEh2DPOCf1JwD2oKyj9o7xAVfhtBc6H_BLn4_xf6nIcm_bhOtLobyMytcT7bmrAmnMQsJzCXaru-x66fKaqigfh1-Aw'",
+        "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCgWtsgZX5GjrWWTMDHZPTz_4wYdwijZl0QP1XtYG5YHOm060_bAwp2Xkuub1OLgRYI04MlDSE-q9_6lXuHQ7BUsuL0_NgK13ibRp-rFi7S3gK8urFepNVkkZR2bVVCSyYFHawKc2MkoWFfljCTeqcEyvDtvKY3HWnX-zaBwvJBCB01nsT2N3MXm8rFjQA8xEkRHjH-gKPXKP1nZvTybknGYkg_5-QYqcQNNQFqxBp9oSYWYIOQmEyRx7XVy3DuIVOVOzRPlm2rzqL6ocI3wj5TCLrwEQLVC4fAw'",
+        "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCg7gtYNAI4-XNKebYlYJlg8OoitaNHGFx_UbG4818VAprpq6P-6tfHCS-9U2aEw4svEW-0dsHlOIXEa6P-9kDKOnWYCwkA_jdCYPGi8JEbewm1R0Dq3Ffg4xrVCaDJx3IfKv-6UIhI-Pcvfsspdfai16_QRvm-PfxMnnQhTY5Q0HMgtBfo-rB4whrHE12Wua5Pmq8f1fRxFZhjb8LzBEa5-igg3NxX8PFlmOE_uqOavkIkCOXEgSm_3_Mv84qdVuxdwk'",
         "Institutional Bitcoin Integration: source_links missing",
-        "Trustless Cross-Chain BTC-ETH Liquidity: dropped invalid source URL '/go/v1/Ac11Et4I14I6axnPYAEb4FWCi-__bWBl0JjxTHTThNQ0ae0DSEnvQzI_qpT7rOrzZgafqVEL07BEE2jZi2Q_HfnLI130qFiIcKUSqeOcOKGlY-jL6j-8EP78MkGqAT0kppO9ycibd-LYOq7UXEm0ZA5yXu7FyPrzPVYs3dNRNTZ2k2-NsAd-AkCkj9szMJnoQHfUy3Ys3l_QwqN9eWwHbC5-133CT71CVRUBt6_lghjNJ66x_B1wP4cE-uyeYS17hErSu_wPk5sO'",
-        "Trustless Cross-Chain BTC-ETH Liquidity: dropped invalid source URL '/go/v1/Ac11Et4I14I6axnPYAEb4FWCi-__bWBl0JjxTHTTgk2I_77UUcbCwuispzgst7Nov1zLI7Q0yrJHb0Y5sJlW8VB5LdX84xTnNinOxj2YjmB-aK51FlaMwqlqkk-GpxMUgDGkzD6U-Y_STbwxcED_67A7qk7C_HKxOwVcVeqS5vhdnMc432qaylF7YWImm0cYqBuYbDjoHfTqrvIA37A3S85iesSECw'",
         "Trustless Cross-Chain BTC-ETH Liquidity: source_links missing",
-        "Ethereum Foundational Settlement Layer: dropped invalid source URL '/go/v1/Ad7MhwuakiojaxnPYAFcdzws5RlsPiUFUvgiYe-IgMN5lHSJWASo61gA_7LvEdct9UUIKINFVigcpzSv_vl8oJMXVxnCjmgmyiPE2gGvePj__bcSpv5YgF9b5j37HtpZh4FGQG4Nz-S2c_KSK_VbpX9Ie5pnB0e6l-s7s49VMH5H84Qx_4Qhj0fntD_uRyHiTUD3PU93cBBSdgEVK8VflA0'",
-        "Ethereum Foundational Settlement Layer: source_links missing"
+        "Ethereum Foundational Settlement Layer: source_links missing",
+        "Clarity Act Legislative Stalled Momentum: dropped invalid source URL '/go/v1/AZrVL2b30OHOaxojwAHmVtQe5qnt7xeuS9HjHI47g9uxvNskYiWNpRE4Dxct4iGJG5ZX88-NhIZvZ9HT0Nyef_8_d-wgY2KdJLPoHmwZUAu3ncoJjQePeEXZc5zcwXBgM129FPR_pvWllq_uU_wm544w83jJkcn4PkLiEggao4ATRQB_smlIqOz72zr3744FMHciK5ovkHqD4KWTD22Jl7Imy-MwhQcQoYa-8kpFwbFBA2KapIrntD4Fim5RSCUFA_gltNPW4IDe3vzr88rocYdAbQLSuMP1ULWZ4WLbmLkOrcvdn7RO-HFCBTRYBQ'",
+        "Clarity Act Legislative Stalled Momentum: dropped invalid source URL '/go/v1/AZrVL2b30OHOaxojwAHmVtQe5qnt7xeuS9HjHI47ghZd52Bqbw5tdy1hBb-ASepzRGWge2cjMXkx4Ts9vdBq0dyMXv-wRzJzKoZehPsfKQAjTbn9cpjuSDaahfdg8QQCAy7xET4Yfn_hK-6JXZM6n_kEQPkQkwuge2sJJoLJKmTybGmy6DmCHWq9Ps0zUIHdFYTs3qQWGv9JspFktacGWpa6oGsUzmqY1uM5gfKuzL0wHdpydcCSpJ2pY4IKd19yNtfDvGjBWRRDK7VIVxEOZ-FXVIwA'",
+        "Clarity Act Legislative Stalled Momentum: source_links missing"
       ]
     }
   },
   "run_health": {
     "status": "warning",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-09T22:01:28.644247Z",
-    "search_result_count": 20,
-    "validation_error_count": 8,
+    "timestamp": "2026-12-10T04:01:45.653486Z",
+    "search_result_count": 10,
+    "validation_error_count": 9,
     "validation_failures": [
-      "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AZBqNy_YbgUDaxnPYAE1EQZWhAwnbFEmjMrgeKGSg5PyqPDFAZ1zwpDwg7gof6Dgi3GIUZ1xcXoWPOJ4Xds2yqhKZzaTVjxxzuVS3C-0h65YseNFt8lXw2popQf3YiyamwuUppVVpjt8TNOfwkbihh8e6TApNq-8ZK-GpqDRWstcV7ARYejqjZz4FGSG_ypOs9l-9vp9BiX7RYlwMYG0yu6uhnJXAmHalwg7G3z08K94UDHBJ9QMAzZJWZeRYMFByPwMY0kd-JQNSHjlz3A7wjFgT6R0M5UW860LfVApWwQ'",
-      "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AZBqNy_YbgUDaxnPYAE1EQZWhAwnbFEmjMrgeKGSgXVTVrCgTnYQS05WycA6hf07RZZBUaiqKTJqBro86VuAuEgrcHgkiCUzTReEUhPYlFnJXDoo0llVbVgCegbq-WH2PSY5QT9M6c3tGdju1SjdQnG6RJDghV6rrMVRj1oZ0jgKvjTzSscNjO1xVdCsyCRC7WUnK7Zh-nbuLDNHYOtiU5xygcuVhqQiuc3fvb2bBERJl6cSlKCEYbDhQ-p2FxgKkJc6oYauF7YW2G0u2hsXVKzBj0XHw09t1k-0Ged2GYnJr-3yDKEshDJ8KPaBFx9U-FryYRFJDg'",
+      "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCgElG0FB5DpjjFcuZYLiEdu8f-wOlq1567Y5xT9CO_P_Xd_456CMl1JZWEOQiNQORRUXvwg-b_nSD04oQgOp9oOMK2h6IOiQ0zHaZ5C7k8XB6Uv1s7R8itDW3eC_quEh2DPOCf1JwD2oKyj9o7xAVfhtBc6H_BLn4_xf6nIcm_bhOtLobyMytcT7bmrAmnMQsJzCXaru-x66fKaqigfh1-Aw'",
+      "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCgWtsgZX5GjrWWTMDHZPTz_4wYdwijZl0QP1XtYG5YHOm060_bAwp2Xkuub1OLgRYI04MlDSE-q9_6lXuHQ7BUsuL0_NgK13ibRp-rFi7S3gK8urFepNVkkZR2bVVCSyYFHawKc2MkoWFfljCTeqcEyvDtvKY3HWnX-zaBwvJBCB01nsT2N3MXm8rFjQA8xEkRHjH-gKPXKP1nZvTybknGYkg_5-QYqcQNNQFqxBp9oSYWYIOQmEyRx7XVy3DuIVOVOzRPlm2rzqL6ocI3wj5TCLrwEQLVC4fAw'",
+      "Institutional Bitcoin Integration: dropped invalid source URL '/go/v1/AUEkUpw4GUv4axojwAE9aN24KEL62E-rOMZSEzMCg7gtYNAI4-XNKebYlYJlg8OoitaNHGFx_UbG4818VAprpq6P-6tfHCS-9U2aEw4svEW-0dsHlOIXEa6P-9kDKOnWYCwkA_jdCYPGi8JEbewm1R0Dq3Ffg4xrVCaDJx3IfKv-6UIhI-Pcvfsspdfai16_QRvm-PfxMnnQhTY5Q0HMgtBfo-rB4whrHE12Wua5Pmq8f1fRxFZhjb8LzBEa5-igg3NxX8PFlmOE_uqOavkIkCOXEgSm_3_Mv84qdVuxdwk'",
       "Institutional Bitcoin Integration: source_links missing",
-      "Trustless Cross-Chain BTC-ETH Liquidity: dropped invalid source URL '/go/v1/Ac11Et4I14I6axnPYAEb4FWCi-__bWBl0JjxTHTThNQ0ae0DSEnvQzI_qpT7rOrzZgafqVEL07BEE2jZi2Q_HfnLI130qFiIcKUSqeOcOKGlY-jL6j-8EP78MkGqAT0kppO9ycibd-LYOq7UXEm0ZA5yXu7FyPrzPVYs3dNRNTZ2k2-NsAd-AkCkj9szMJnoQHfUy3Ys3l_QwqN9eWwHbC5-133CT71CVRUBt6_lghjNJ66x_B1wP4cE-uyeYS17hErSu_wPk5sO'",
-      "Trustless Cross-Chain BTC-ETH Liquidity: dropped invalid source URL '/go/v1/Ac11Et4I14I6axnPYAEb4FWCi-__bWBl0JjxTHTTgk2I_77UUcbCwuispzgst7Nov1zLI7Q0yrJHb0Y5sJlW8VB5LdX84xTnNinOxj2YjmB-aK51FlaMwqlqkk-GpxMUgDGkzD6U-Y_STbwxcED_67A7qk7C_HKxOwVcVeqS5vhdnMc432qaylF7YWImm0cYqBuYbDjoHfTqrvIA37A3S85iesSECw'",
       "Trustless Cross-Chain BTC-ETH Liquidity: source_links missing",
-      "Ethereum Foundational Settlement Layer: dropped invalid source URL '/go/v1/Ad7MhwuakiojaxnPYAFcdzws5RlsPiUFUvgiYe-IgMN5lHSJWASo61gA_7LvEdct9UUIKINFVigcpzSv_vl8oJMXVxnCjmgmyiPE2gGvePj__bcSpv5YgF9b5j37HtpZh4FGQG4Nz-S2c_KSK_VbpX9Ie5pnB0e6l-s7s49VMH5H84Qx_4Qhj0fntD_uRyHiTUD3PU93cBBSdgEVK8VflA0'",
-      "Ethereum Foundational Settlement Layer: source_links missing"
+      "Ethereum Foundational Settlement Layer: source_links missing",
+      "Clarity Act Legislative Stalled Momentum: dropped invalid source URL '/go/v1/AZrVL2b30OHOaxojwAHmVtQe5qnt7xeuS9HjHI47g9uxvNskYiWNpRE4Dxct4iGJG5ZX88-NhIZvZ9HT0Nyef_8_d-wgY2KdJLPoHmwZUAu3ncoJjQePeEXZc5zcwXBgM129FPR_pvWllq_uU_wm544w83jJkcn4PkLiEggao4ATRQB_smlIqOz72zr3744FMHciK5ovkHqD4KWTD22Jl7Imy-MwhQcQoYa-8kpFwbFBA2KapIrntD4Fim5RSCUFA_gltNPW4IDe3vzr88rocYdAbQLSuMP1ULWZ4WLbmLkOrcvdn7RO-HFCBTRYBQ'",
+      "Clarity Act Legislative Stalled Momentum: dropped invalid source URL '/go/v1/AZrVL2b30OHOaxojwAHmVtQe5qnt7xeuS9HjHI47ghZd52Bqbw5tdy1hBb-ASepzRGWge2cjMXkx4Ts9vdBq0dyMXv-wRzJzKoZehPsfKQAjTbn9cpjuSDaahfdg8QQCAy7xET4Yfn_hK-6JXZM6n_kEQPkQkwuge2sJJoLJKmTybGmy6DmCHWq9Ps0zUIHdFYTs3qQWGv9JspFktacGWpa6oGsUzmqY1uM5gfKuzL0wHdpydcCSpJ2pY4IKd19yNtfDvGjBWRRDK7VIVxEOZ-FXVIwA'",
+      "Clarity Act Legislative Stalled Momentum: source_links missing"
     ]
   }
 }
