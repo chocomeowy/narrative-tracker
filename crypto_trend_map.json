@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T04:01:09.958218Z",
-  "executive_briefing": "The cryptocurrency landscape is defined by the dual dynamics of expanding Bitcoin institutional integration and an emerging battle between Ethereum's EVM and Bitcoin-native smart contract environments. Institutional spot Bitcoin ETFs and corporate treasuries command over $130 billion in assets, establishing BTC as a core institutional treasury reserve asset. Concurrently, non-custodial cross-chain liquidity networks like THORChain, Symbiosis, and LiquidChain are eliminating legacy bridge vulnerabilities by enabling trustless BTC-ETH swaps. On the infrastructure front, while Ethereum retains its role as the dominant DeFi settlement layer, Bitcoin smart contract development using the Clarity language is challenging EVM supremacy by offering predictable, reentrancy-free execution. Simultaneously, US legislative momentum around the Digital Asset Market Clarity Act (H.R. 3633) seeks to establish formal market structure standards, driving structural clarity across institutional finance and decentralized protocols.",
+  "last_updated": "2026-12-11T10:01:08.038347Z",
+  "executive_briefing": "The cryptocurrency landscape continues to undergo structural evolution with institutional Bitcoin adoption solidifying around spot ETFs and corporate treasuries approaching the $100 billion to $130 billion range. Interoperability is maturing past legacy bridge risks as non-custodial cross-chain liquidity mechanisms like THORChain enable native BTC-to-ETH swaps. Meanwhile, smart contract execution is witnessing a paradigm debate as Bitcoin-native execution layers utilizing the Clarity language challenge EVM dominance by mitigating reentrancy vulnerabilities. On the regulatory front, federal market structure efforts such as the Digital Asset Market Clarity Act face distinct hurdles in the Senate regarding stablecoin yield provisions and jurisdiction divisions, placing comprehensive policy implementation under rigorous scrutiny.",
   "trends": [
     {
       "id": "institutional-bitcoin-adoption-and-etfs",
@@ -8,15 +8,18 @@
       "stage": "Peak Hype",
       "velocity": "High",
       "category": "Institutional Finance",
-      "summary": "Institutional Bitcoin adoption has reached record highs with spot ETFs and corporate treasuries holding over $130 billion in assets, structurally changing market dynamics.",
+      "summary": "Institutional Bitcoin adoption is anchored by spot ETFs and corporate balance sheet allocations acting as primary gateways linking traditional finance with digital asset markets.",
       "evidence": [
-        "US spot Bitcoin ETFs hold over $130 billion in AUM as of late 2026.",
-        "Over 3.5% of total Bitcoin supply is held on public company balance sheets.",
-        "Major asset managers like BlackRock and Fidelity lead institutional exposure through regulated wrappers."
+        "Spot Bitcoin ETFs and corporate treasuries push institutional exposure past $100 billion.",
+        "Regulated derivatives, custody solutions, and prime services serve as main institutional conduits.",
+        "Major traditional asset managers continue to anchor multi-billion-dollar inflows into regulated wrappers."
       ],
       "source_links": [
         "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
-        "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111"
+        "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
+        "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
+        "https://www.blockchain-council.org/cryptocurrency/bitcoin-institutional-adoption",
+        "https://bitcoincompleteguide.com/guide/bitcoin-institutional-adoption"
       ],
       "source_details": [
         {
@@ -26,23 +29,41 @@
           "published_date": null
         },
         {
+          "url": "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
+          "domain": "cryptothreads.io",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
           "url": "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
           "domain": "theblock.co",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.blockchain-council.org/cryptocurrency/bitcoin-institutional-adoption",
+          "domain": "blockchain-council.org",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://bitcoincompleteguide.com/guide/bitcoin-institutional-adoption",
+          "domain": "bitcoincompleteguide.com",
           "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 2,
+        "total_sources": 5,
         "primary_source_count": 0,
-        "secondary_source_count": 2,
+        "secondary_source_count": 5,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
         "source_risk": "medium"
       },
       "confidence": 0.98,
-      "reasoning": "ETF assets exceeding $130B and sustained corporate treasury expansion maintain Peak Hype stage and High velocity.",
+      "reasoning": "Consistent inflows into spot ETFs and robust corporate treasury integration uphold the Peak Hype stage and High velocity.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -50,9 +71,13 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [],
+        "new_sources": [
+          "https://bitcoincompleteguide.com/guide/bitcoin-institutional-adoption",
+          "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
+          "https://www.blockchain-council.org/cryptocurrency/bitcoin-institutional-adoption"
+        ],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
@@ -61,15 +86,16 @@
       "stage": "Breakthrough",
       "velocity": "High",
       "category": "Interoperability",
-      "summary": "Protocols enabling non-custodial cross-chain swaps and unified liquidity pools between Bitcoin, Ethereum, and other ecosystems are replacing vulnerable bridge architectures.",
+      "summary": "Non-custodial cross-chain liquidity protocols like THORChain facilitate native BTC-to-ETH swaps via decentralized liquidity pools, eliminating legacy wrapped-asset vulnerabilities.",
       "evidence": [
-        "THORChain facilitates native BTC to ETH swaps using RUNE pools without wrapped assets.",
-        "Unified settlement layers like LiquidChain and multi-chain protocols like Symbiosis connect BTC and ETH ecosystems natively.",
-        "Non-custodial cross-chain routing tools are replacing centralized bridge mechanisms for cross-ecosystem liquidity."
+        "THORChain enables native cross-chain swaps between BTC and ETH using RUNE liquidity pools.",
+        "Decentralized cross-chain routing bypasses centralized bridges and traditional wrapped token risks.",
+        "Unified multi-chain protocols connect foundational Bitcoin assets with Ethereum smart contract ecosystems directly."
       ],
       "source_links": [
         "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps",
-        "https://trustwallet.com/blog/academy/cross-chain-swaps-explained"
+        "https://trustwallet.com/blog/academy/cross-chain-swaps-explained",
+        "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi"
       ],
       "source_details": [
         {
@@ -83,19 +109,25 @@
           "domain": "trustwallet.com",
           "type": "secondary",
           "published_date": null
+        },
+        {
+          "url": "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi",
+          "domain": "bitunix.com",
+          "type": "secondary",
+          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 2,
+        "total_sources": 3,
         "primary_source_count": 0,
-        "secondary_source_count": 2,
+        "secondary_source_count": 3,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
         "source_risk": "medium"
       },
       "confidence": 0.95,
-      "reasoning": "Sustained development of non-custodial cross-chain routing and unified liquidity protocols supports the Breakthrough stage with High velocity.",
+      "reasoning": "Active developer adoption and operational deployment of trustless, non-custodial swaps keep this trend firmly in the Breakthrough stage.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -103,9 +135,11 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [],
+        "new_sources": [
+          "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi"
+        ],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
@@ -114,11 +148,11 @@
       "stage": "Breakthrough",
       "velocity": "High",
       "category": "Smart Contract Platforms",
-      "summary": "While Ethereum maintains leadership in DeFi settlement, Bitcoin smart contract capabilities powered by Clarity and L2 execution layers are emerging as a competitive alternative to the EVM.",
+      "summary": "While Ethereum preserves its status as the primary decentralized settlement layer, Bitcoin native smart contract initiatives utilizing Clarity provide decidable execution that challenges EVM paradigms.",
       "evidence": [
-        "Ethereum remains the foundational smart contract settlement layer by TVL and app ecosystem.",
-        "Clarity language enables decidable, non-Turing-complete smart contracts on Bitcoin L2s, preventing EVM-style reentrancy exploits.",
-        "Developer interest in Bitcoin native smart contracts creates structural execution competition with EVM-based networks."
+        "Ethereum remains a foundational network for decentralized finance apps and multi-billion-dollar market capitalization.",
+        "Clarity language provides decidable, non-Turing-complete logic on Bitcoin L2s to eliminate reentrancy exploits.",
+        "Developer interest in leveraging native Bitcoin security for complex smart contracts expands structural competition."
       ],
       "source_links": [
         "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance"
@@ -141,73 +175,101 @@
         "source_risk": "high"
       },
       "confidence": 0.91,
-      "reasoning": "Evolution from standard Ethereum settlement dominance into direct smart contract execution competition between Clarity on Bitcoin and EVM advances this trend to Breakthrough stage.",
+      "reasoning": "Advancements in Bitcoin-native execution layers create direct architectural competition with EVM environments, sustaining Breakthrough velocity.",
       "validation_flags": [
         "weak_source_support",
         "wikipedia_only"
       ],
       "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
-        "new_sources": [
-          "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance"
-        ],
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Breakthrough",
+        "velocity_delta": 0,
+        "previous_velocity": "High",
+        "new_sources": [],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
       "id": "digital-asset-market-clarity-act",
       "name": "Digital Asset Market CLARITY Act",
       "stage": "Incubation",
-      "velocity": "High",
+      "velocity": "Moderate",
       "category": "Regulation",
-      "summary": "US Senate legislative efforts surrounding the Digital Asset Market Clarity Act (H.R. 3633) aim to establish a comprehensive market structure framework defining SEC and CFTC jurisdiction.",
+      "summary": "Senate deliberations on the Digital Asset Market Clarity Act face critical policy debate and sticking points regarding stablecoin yield provisions and regulatory boundaries.",
       "evidence": [
-        "Updated bill text for the Digital Asset Market Clarity Act (H.R. 3633) was released by Senate Banking Committee leaders.",
-        "Legislation seeks to provide formal statutory definitions for digital commodities and federal exchange registration.",
-        "Senate procedural votes and committee markups signal advancing market structure policy debate."
+        "The Digital Asset Market Clarity Act outlines jurisdiction parameters between the SEC and CFTC.",
+        "Senate negotiations encounter friction primarily over whether platforms may distribute yield on stablecoin balances.",
+        "Procedural votes demonstrate active legislative positioning for a comprehensive market structure framework."
       ],
       "source_links": [
-        "https://www.congress.gov/bill/119th-congress/house-bill/3633"
+        "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
+        "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text",
+        "https://www.banking.senate.gov/newsroom/majority/myth-vs-fact-the-clarity-act",
+        "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026"
       ],
       "source_details": [
         {
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/3633",
-          "domain": "congress.gov",
+          "url": "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
+          "domain": "dlapiper.com",
+          "type": "secondary",
+          "published_date": "2026-09-01"
+        },
+        {
+          "url": "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text",
+          "domain": "lummis.senate.gov",
           "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.banking.senate.gov/newsroom/majority/myth-vs-fact-the-clarity-act",
+          "domain": "banking.senate.gov",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026",
+          "domain": "tech-insider.org",
+          "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 1,
-        "primary_source_count": 1,
-        "secondary_source_count": 0,
+        "total_sources": 4,
+        "primary_source_count": 2,
+        "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": true,
         "source_risk": "low"
       },
       "confidence": 0.89,
-      "reasoning": "Active legislative drafts and Senate consideration place market structure regulation in the Incubation stage with High momentum.",
+      "reasoning": "Legislative hurdles and Senate floor debate maintain the Clarity Act in the Incubation stage with active policy momentum.",
       "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Incubation",
+        "velocity_delta": -2,
+        "previous_velocity": "High",
         "new_sources": [
+          "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026",
+          "https://www.banking.senate.gov/newsroom/majority/myth-vs-fact-the-clarity-act",
+          "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
+          "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text"
+        ],
+        "dropped_sources": [
           "https://www.congress.gov/bill/119th-congress/house-bill/3633"
         ],
-        "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.6-flash",
+    "agent": "gemini-2.5-flash",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-11T04:01:09.958218Z",
+    "timestamp": "2026-12-11T10:01:08.038347Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -216,20 +278,20 @@
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-3.6-flash",
+      "model": "gemini-2.5-flash",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-11T04:01:09.958218Z",
-      "search_result_count": 10,
+      "timestamp": "2026-12-11T10:01:08.038347Z",
+      "search_result_count": 20,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-2.5-flash",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-11T04:01:09.958218Z",
-    "search_result_count": 10,
+    "timestamp": "2026-12-11T10:01:08.038347Z",
+    "search_result_count": 20,
     "validation_error_count": 0,
     "validation_failures": []
   }
