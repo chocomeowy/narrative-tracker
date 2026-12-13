@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-13 16:01
+# Tax Intelligence Briefing - 2026-12-13 22:01
 
-As of late 2026, the international tax and trade architecture is experiencing aggressive structural shifts, anchored by the rapid maturation of the OECD Pillar Two global minimum tax framework and intensified trade protectionism via multi-jurisdictional tariff proposals. Major economies are aggressively reforming tax codes, while trade partners face escalating Section 301 and reciprocal tariff frameworks. Simultaneously, regional blocs like ASEAN continue balancing competitive corporate rates with compliance digitalization, exemplified by Singapore's phased GST InvoiceNow mandates.
+As of late 2026, the international tax landscape is marked by the operational maturity of the OECD Pillar Two 15% global minimum tax alongside strategic statutory tax recalibrations across major markets. Jurisdictions are continuously fine-tuning corporate tax rates—ranging from high-rate regimes above 30% to competitive hubs like Singapore at 17%—while aggressively expanding real-time digital tax mandates and navigating high-friction international trade tariffs.
