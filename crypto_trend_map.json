@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T10:01:43.850998Z",
-  "executive_briefing": "Institutional Bitcoin adoption has solidified into a mature macro-asset strategy, with AUM surpassing $130 billion in U.S. spot ETFs and significant corporate treasury integration. The competitive landscape for smart contract execution has bifurcated; Ethereum remains the dominant general-purpose ecosystem, while Bitcoin is increasingly positioned as a high-assurance layer through Clarity smart contracts, which prioritize deterministic safety over Turing-complete flexibility. Cross-chain interoperability is shifting away from centralized wrapped bridges toward trust-minimized, native-asset liquidity pools like THORChain and LiquidChain. Legislative progress for the Digital Asset Market CLARITY Act remains stalled in the Senate, perpetuating regulatory uncertainty regarding the jurisdictional divide between the SEC and CFTC.",
+  "last_updated": "2026-12-13T16:01:15.731682Z",
+  "executive_briefing": "Institutional Bitcoin adoption has matured into a cornerstone of financial strategy, with ETF AUM now exceeding $130 billion and substantial corporate treasury integration. The smart contract landscape is bifurcating; while Ethereum remains the incumbent for general-purpose DeFi, Bitcoin is increasingly establishing a high-assurance, deterministic smart contract paradigm through its layered evolution. Meanwhile, regulatory progress for the Digital Asset Market CLARITY Act faces significant headwinds in the Senate, with legislative impasse driven by debates over yield-bearing stablecoins and agency jurisdiction, keeping the sector in a state of regulatory purgatory.",
   "trends": [
     {
       "id": "institutional-bitcoin-adoption-and-etfs",
@@ -8,11 +8,11 @@
       "stage": "Peak Hype",
       "velocity": "High",
       "category": "Institutional Finance",
-      "summary": "Bitcoin ETFs have secured institutional permanence, with over $130 billion in AUM and substantial integration into corporate balance sheets.",
+      "summary": "Bitcoin ETFs have reached a state of institutional permanence, securing over $130 billion in AUM and establishing Bitcoin as a standard treasury asset for public corporations.",
       "evidence": [
         "U.S. spot Bitcoin ETFs now manage over $130 billion in assets.",
-        "Over 3.5% of the total 21 million Bitcoin supply is currently held on public company balance sheets.",
-        "Major institutions have integrated Bitcoin into standard equity indices and treasury operations."
+        "Over 3.5% of the total 21 million Bitcoin supply is held on public-company balance sheets.",
+        "Major institutional players like BlackRock and Fidelity have integrated Bitcoin into standard retirement and treasury vehicles."
       ],
       "source_links": [],
       "source_details": [],
@@ -26,7 +26,7 @@
         "source_risk": "high"
       },
       "confidence": 0.99,
-      "reasoning": "The trend has reached market maturity; institutional ETF participation and balance sheet holding statistics provide stable, quantitative backing.",
+      "reasoning": "The trend has reached market maturity, supported by consistent quantitative data on ETF AUM and corporate treasury holdings.",
       "validation_flags": [
         "weak_source_support"
       ],
@@ -37,28 +37,26 @@
         "velocity_delta": 0,
         "previous_velocity": "High",
         "new_sources": [],
-        "dropped_sources": [
-          "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
-          "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111"
-        ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
     {
-      "id": "ethereum-evm-vs-bitcoin-clarity-smart-contracts",
-      "name": "Ethereum EVM vs. Bitcoin Clarity Smart Contracts",
+      "id": "ethereum-smart-contract-evolution",
+      "name": "Ethereum Smart Contract Evolution",
       "stage": "Breakthrough",
-      "velocity": "High",
+      "velocity": "Moderate",
       "category": "Smart Contract Platforms",
-      "summary": "Technical competition is emerging between Ethereum's vast DeFi ecosystem and Bitcoin's security-first approach via Clarity.",
+      "summary": "Ethereum maintains its lead in DApp utility and DeFi, evolving post-Merge into a matured ecosystem that faces long-term competition from security-focused Bitcoin layers.",
       "evidence": [
-        "Ethereum maintains dominance in DeFi and DApp utility while transitioning to PoS.",
-        "Clarity smart contracts offer deterministic, reentrancy-safe execution on Bitcoin layers.",
-        "Security-focused developers are increasingly exploring Bitcoin-anchored smart contract environments."
+        "Ethereum remains the primary hub for decentralized finance and institutional-grade smart contract deployment.",
+        "Transition to Proof-of-Stake has established a stable, low-energy operational baseline.",
+        "Ecosystem growth continues to prioritize interoperable, complex DeFi primitives."
       ],
       "source_links": [
         "https://ethereum.org",
-        "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance"
+        "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance",
+        "https://www.coingecko.com/en/coins/ethereum"
       ],
       "source_details": [
         {
@@ -72,111 +70,100 @@
           "domain": "en.wikipedia.org",
           "type": "wikipedia",
           "published_date": null
+        },
+        {
+          "url": "https://www.coingecko.com/en/coins/ethereum",
+          "domain": "coingecko.com",
+          "type": "secondary",
+          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 2,
+        "total_sources": 3,
         "primary_source_count": 1,
-        "secondary_source_count": 0,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 1,
         "blog_source_count": 0,
         "has_primary_sources": true,
         "source_risk": "low"
       },
       "confidence": 0.95,
-      "reasoning": "The distinction between EVM flexibility and Clarity's deterministic security provides a clear, high-growth technical narrative.",
+      "reasoning": "Ethereum is established as the primary general-purpose blockchain; the breakthrough phase is defined by its operational stability post-Merge.",
       "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "High",
-        "new_sources": [],
-        "dropped_sources": [],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "trustless-cross-chain-btc-eth-liquidity",
-      "name": "Trustless Cross-Chain BTC-ETH Liquidity",
-      "stage": "Breakthrough",
-      "velocity": "High",
-      "category": "Interoperability",
-      "summary": "The industry is moving toward non-custodial interoperability, replacing vulnerable wrapped bridges with native asset liquidity protocols.",
-      "evidence": [
-        "THORChain utilizes native asset pools (BTC/RUNE/ETH) to facilitate trust-minimized swaps.",
-        "LiquidChain proposes unified settlement layers to bridge ecosystems without centralized custody.",
-        "Increased focus on non-custodial, decentralized cross-chain liquidity architecture."
-      ],
-      "source_links": [],
-      "source_details": [],
-      "source_quality": {
-        "total_sources": 0,
-        "primary_source_count": 0,
-        "secondary_source_count": 0,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
-      },
-      "confidence": 0.93,
-      "reasoning": "Protocols are successfully shifting the narrative from custodial bridges to trust-minimized interoperability.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "High",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps"
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [
+          "https://ethereum.org",
+          "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance",
+          "https://www.coingecko.com/en/coins/ethereum"
         ],
-        "summary_changed": true
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
       "id": "digital-asset-market-clarity-act",
       "name": "Digital Asset Market CLARITY Act",
-      "stage": "Incubation",
-      "velocity": "Moderate",
+      "stage": "Fatigue",
+      "velocity": "Low",
       "category": "Regulation",
-      "summary": "U.S. legislative efforts to define market structure are currently stalled, with ongoing negotiations regarding SEC-CFTC jurisdiction.",
+      "summary": "Legislative efforts to define crypto market structure in the U.S. have stalled in the Senate, hampered by mid-term election outcomes and unresolved disputes over stablecoin regulation.",
       "evidence": [
-        "Multiple failed Senate cloture votes have stalled the bill's advancement.",
-        "Legislative text continues to be revised by committee chairs to address jurisdictional concerns.",
-        "The current status remains in active legislative deliberation without immediate breakthrough."
+        "Recent Senate defeat has effectively tabled the bill until the next session.",
+        "Primary deadlock remains the disagreement over the permissibility of yield on stablecoin balances.",
+        "Jurisdictional disputes between SEC and CFTC remain unresolved, perpetuating regulatory uncertainty."
       ],
-      "source_links": [],
-      "source_details": [],
+      "source_links": [
+        "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep",
+        "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026",
+        "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep",
+          "domain": "forbes.com",
+          "type": "secondary",
+          "published_date": "2026-11-11"
+        },
+        {
+          "url": "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026",
+          "domain": "tech-insider.org",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text",
+          "domain": "lummis.senate.gov",
+          "type": "primary",
+          "published_date": null
+        }
+      ],
       "source_quality": {
-        "total_sources": 0,
-        "primary_source_count": 0,
-        "secondary_source_count": 0,
+        "total_sources": 3,
+        "primary_source_count": 1,
+        "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
+        "has_primary_sources": true,
+        "source_risk": "low"
       },
       "confidence": 0.96,
-      "reasoning": "High degree of legislative transparency confirms the stalled progress and ongoing procedural hurdles.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "reasoning": "Transitioned to 'Fatigue' due to repeated failed votes and the significant political setback following the midterms.",
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
-        "stage_delta": 0,
+        "stage_delta": 3,
         "previous_stage": "Incubation",
-        "velocity_delta": 0,
+        "velocity_delta": -1,
         "previous_velocity": "Moderate",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act",
-          "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act"
+        "new_sources": [
+          "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026",
+          "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep",
+          "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text"
         ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     }
@@ -184,31 +171,25 @@
   "intelligence_metadata": {
     "agent": "gemini-3.1-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-13T10:01:43.850998Z",
-    "active_narratives": 4,
+    "timestamp": "2026-12-13T16:01:15.731682Z",
+    "active_narratives": 3,
     "validation": {
-      "accepted": 4,
+      "accepted": 3,
       "rejected": 0,
-      "validation_error_count": 10
+      "validation_error_count": 4
     },
     "run_health": {
       "status": "warning",
       "model": "gemini-3.1-flash-lite",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-13T10:01:43.850998Z",
-      "search_result_count": 20,
-      "validation_error_count": 10,
+      "timestamp": "2026-12-13T16:01:15.731682Z",
+      "search_result_count": 15,
+      "validation_error_count": 4,
       "validation_failures": [
-        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AUmDa8eShI8eax5soAGXrvJc6S8ViwFDNsqzkYk4gPdkhKdB9XywZ2TaRlgN02n83fR4T9s8twHd2FiXgsdj9tCO9SNEsSdcI5cw1tc2wu1vvCIojEQbfjJgmdfeW5HtJd9wxuF74KrR-zRQ38mwZYpvCD6NgnFliQ7HVi9xesQAOX5KiOA-VrwseKJ8GJGYk3_3b9eNHniZNmUl_Eshs6AzsMNaYTV8wV-m5zNDn3gCPlG-pz5A7ZOhQz-dYQw'",
-        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AUmDa8eShI8eax5soAGXrvJc6S8ViwFDNsqzkYk4gfJRcQ6AusXa4DgOAr1WKW_mnXapa4u1_GRvQsx9kcsNfB4jA1Ipam8Su-dDLFMS-F3kVZH4EzK5_591Gp3-NWrkzUtMzsyHf5pGFz0GvH_up1JWTRcmVSdY_OtvUnMs6gsy2vVp86JryjDG8U8h8HJLCrGVP3jCN3AcW54hX9pq5oL8Lr1bq-2GKBNAPAxjJx3nazLK4SecwinwcgxR_qxMp_-1tbOh5KQa2SpgizcVzOKaR7Kl_Hee0Giyj9FliPjr0vUV6ua7E2nj0tLI5equ-T0HvA4'",
-        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AUmDa8eShI8eax5soAGXrvJc6S8ViwFDNsqzkYk4gxcdAyHtesehpadDdhNrayrafxii21mLAU8x-yFWkWD-ST1AlNVLC3mKbePiTTKBjplUW0Jhup9Lw4XRLmRdsNnwXq37SjPQ6-V4VPdj0V7ZUz6w_JEhn5gbxrk9uN1y5CwuPE86AUnlPJDNLNuVoqb0obyb3uc-4q4SFTOAH5lwoP645ORezRK79uWAKpKVzf82pKIM1gdCldp1FF375yS7wzL5QgKXFmVblKTBAAPabv1HBwExPu-0WV8ZlSKR7gA'",
-        "Institutional Bitcoin Adoption and ETFs: source_links missing",
-        "Trustless Cross-Chain BTC-ETH Liquidity: dropped invalid source URL '/go/v1/Aahp7eU0ofBqax5soAEQnEHgnH6OsGz48VXY20Ayg3OzyBZd9EjfvxSobmAYBPZMOxJtP0sXDGtbKV8Hp9eePRpxpGOp9AzlHCcyIBU0WJxTCJ_KTVkvJBm2HhTTIBZ07OwHWltNcPpbr6gFReKXDQG0BZir9j2ruk42J5WDXjfuQM4XGDR-ZM-I-CnBoYpqWHsxrRVd4hB4ashKd6ymYKTZoVbOM3gDYEt8qty1wSsxX_sSEWThgUavZiua6Ktec5TOqNM-IRIP'",
-        "Trustless Cross-Chain BTC-ETH Liquidity: dropped invalid source URL '/go/v1/Aahp7eU0ofBqax5soAEQnEHgnH6OsGz48VXY20Ayggusp14LohCSpWKblVJNPrxq4TXTxmPeIs97c-Ev-ZU3GIk-ScpffUkdBFr3SoDz3h6jodjtmmEJ6u_LmS9wL7WyO7lTChihudbeWAgK7njZcJFrkQBgLS5AJWaY-3PNo6ICCrOR1P9ncaUBZiDjV-4LmrcAcsVUt7InHcXE9XgnBgyqSbFijEZ3fMmEslX8vblWWKpZgAMCydCJ7QP5jeH31GcosQzApb9PxLcrMAW7QIWaPGdkIweXTp35euWkQiXGtMYCgK18nbue7As6SMggY8AqcaqDdVv9Imj1UUrd4avjuHJQ_JvYygw'",
-        "Trustless Cross-Chain BTC-ETH Liquidity: source_links missing",
-        "Digital Asset Market CLARITY Act: dropped invalid source URL '/go/v1/AZbwm7rNFuNYax5soAHRaTKZ1CpWeZ6APP5jNh8TgThEUwWjYkku13sS8aXfu53g4E9ygTjgwwsHFz0xQnjjeG4xuCHPR04__i4BlVKR9nmjhtQcAC-9vAKDAg_aOjCzgMDBO-ii18cRdWUXs1Edug5YnFlNitX9qV2JIGNVd7L8MqOZ-RW9PDoU6QM-SXEbZEh_oj4a6P6HwF'",
-        "Digital Asset Market CLARITY Act: dropped invalid source URL '/go/v1/AZbwm7rNFuNYax5soAHRaTKZ1CpWeZ6APP5jNh8ThZ5uuM3PnbSMH4U-nQrM2-gdPScKES1E-i9PHrgZKUOP9K4gqDqPmD3Yu_cWIS0JlkR0KAx6j-kLqtgJAcwhuuzHGdGaJrYGVIY6rWeTNmbzMSqK1ZBbEgsafAGbanUAjtTy_G5NjqNBTeo0QBHyj855i1OERyZlohBsKdFTfs0ByXOam3GjDdb5ge4EGJstJkGHAv3qI2dfuspH4DWJts26YRXco2eITCJEdd-g11I4Z4fwZgk'",
-        "Digital Asset Market CLARITY Act: source_links missing"
+        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AeZjBItgaujhax7BPAGAyxVDnUhqRhY0oiSz7kg6gM1y7S0pMuc98Yz78lCkRQwurT-f1QYzXo1x8lJdNGHNnHPGn24QxyqGwBi1PoOrkIYX9NG4eDiNKJomHbE7cPiuzgp_UE__ohS3R07dw8Uqhmx4PvSGjegYQiucMjJeJlGkUvrj5sHRafkyKHCGYQ0OGOKw3uZfPRsFPI34XEqQKnXa0nkRFs_8ryNk47uytAn5CBb2rF5gbEiBpnneNQk'",
+        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AeZjBItgaujhax7BPAGAyxVDnUhqRhY0oiSz7kg6gXI_vVjR_Cghifgt9Vnw8BW5PCPpjLKsaYDGWHwC71LLOaQpsId0JBbXM1UScwp-cJafanyKIZnP9Lwk1VXEFf62YJDB3Grsn_t2ZYau63eggtVYTjGZbBpszqVGywcdETwngqkQjclxng_ihiFmbjAgVaLNniR-Ty1hsBZL93t17FQnSA1cj2zPoW0n_3qLejCKMlfaWj6Kakbq9KnzB9PQDkVZs_U7Avig8L_l_BV9L454hEoLy1z8KzXBClpQoJjxUP_7lFjgpb1mDUW_rPDzooQXDfS-Bw'",
+        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AeZjBItgaujhax7BPAGAyxVDnUhqRhY0oiSz7kg6g498XISIakgEqakIzyIm9LTRIGKt-G7OLpPvyKZe2rowqfn-qSPYPVb8btL5BJxYeP4J4-Zn8CBoIzoSnW805BZx6nUO44dqmS3h8B9sc_TJBbeQJ3uVZ7QfTuuKcNKkEMKRZr-p1DRbJEQaH9A7ivyZ0c2-TYlet-_loRE2S-lVEvw7nuXl5jPnMzvY_jrWaKu_b7o-kfuh_vIWy9nWgehpKLg2g1xU3dJ9Wv-rqbZOm0G0aVF1wSp7QC-KnNWr0AM'",
+        "Institutional Bitcoin Adoption and ETFs: source_links missing"
       ]
     }
   },
@@ -216,20 +197,14 @@
     "status": "warning",
     "model": "gemini-3.1-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-13T10:01:43.850998Z",
-    "search_result_count": 20,
-    "validation_error_count": 10,
+    "timestamp": "2026-12-13T16:01:15.731682Z",
+    "search_result_count": 15,
+    "validation_error_count": 4,
     "validation_failures": [
-      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AUmDa8eShI8eax5soAGXrvJc6S8ViwFDNsqzkYk4gPdkhKdB9XywZ2TaRlgN02n83fR4T9s8twHd2FiXgsdj9tCO9SNEsSdcI5cw1tc2wu1vvCIojEQbfjJgmdfeW5HtJd9wxuF74KrR-zRQ38mwZYpvCD6NgnFliQ7HVi9xesQAOX5KiOA-VrwseKJ8GJGYk3_3b9eNHniZNmUl_Eshs6AzsMNaYTV8wV-m5zNDn3gCPlG-pz5A7ZOhQz-dYQw'",
-      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AUmDa8eShI8eax5soAGXrvJc6S8ViwFDNsqzkYk4gfJRcQ6AusXa4DgOAr1WKW_mnXapa4u1_GRvQsx9kcsNfB4jA1Ipam8Su-dDLFMS-F3kVZH4EzK5_591Gp3-NWrkzUtMzsyHf5pGFz0GvH_up1JWTRcmVSdY_OtvUnMs6gsy2vVp86JryjDG8U8h8HJLCrGVP3jCN3AcW54hX9pq5oL8Lr1bq-2GKBNAPAxjJx3nazLK4SecwinwcgxR_qxMp_-1tbOh5KQa2SpgizcVzOKaR7Kl_Hee0Giyj9FliPjr0vUV6ua7E2nj0tLI5equ-T0HvA4'",
-      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AUmDa8eShI8eax5soAGXrvJc6S8ViwFDNsqzkYk4gxcdAyHtesehpadDdhNrayrafxii21mLAU8x-yFWkWD-ST1AlNVLC3mKbePiTTKBjplUW0Jhup9Lw4XRLmRdsNnwXq37SjPQ6-V4VPdj0V7ZUz6w_JEhn5gbxrk9uN1y5CwuPE86AUnlPJDNLNuVoqb0obyb3uc-4q4SFTOAH5lwoP645ORezRK79uWAKpKVzf82pKIM1gdCldp1FF375yS7wzL5QgKXFmVblKTBAAPabv1HBwExPu-0WV8ZlSKR7gA'",
-      "Institutional Bitcoin Adoption and ETFs: source_links missing",
-      "Trustless Cross-Chain BTC-ETH Liquidity: dropped invalid source URL '/go/v1/Aahp7eU0ofBqax5soAEQnEHgnH6OsGz48VXY20Ayg3OzyBZd9EjfvxSobmAYBPZMOxJtP0sXDGtbKV8Hp9eePRpxpGOp9AzlHCcyIBU0WJxTCJ_KTVkvJBm2HhTTIBZ07OwHWltNcPpbr6gFReKXDQG0BZir9j2ruk42J5WDXjfuQM4XGDR-ZM-I-CnBoYpqWHsxrRVd4hB4ashKd6ymYKTZoVbOM3gDYEt8qty1wSsxX_sSEWThgUavZiua6Ktec5TOqNM-IRIP'",
-      "Trustless Cross-Chain BTC-ETH Liquidity: dropped invalid source URL '/go/v1/Aahp7eU0ofBqax5soAEQnEHgnH6OsGz48VXY20Ayggusp14LohCSpWKblVJNPrxq4TXTxmPeIs97c-Ev-ZU3GIk-ScpffUkdBFr3SoDz3h6jodjtmmEJ6u_LmS9wL7WyO7lTChihudbeWAgK7njZcJFrkQBgLS5AJWaY-3PNo6ICCrOR1P9ncaUBZiDjV-4LmrcAcsVUt7InHcXE9XgnBgyqSbFijEZ3fMmEslX8vblWWKpZgAMCydCJ7QP5jeH31GcosQzApb9PxLcrMAW7QIWaPGdkIweXTp35euWkQiXGtMYCgK18nbue7As6SMggY8AqcaqDdVv9Imj1UUrd4avjuHJQ_JvYygw'",
-      "Trustless Cross-Chain BTC-ETH Liquidity: source_links missing",
-      "Digital Asset Market CLARITY Act: dropped invalid source URL '/go/v1/AZbwm7rNFuNYax5soAHRaTKZ1CpWeZ6APP5jNh8TgThEUwWjYkku13sS8aXfu53g4E9ygTjgwwsHFz0xQnjjeG4xuCHPR04__i4BlVKR9nmjhtQcAC-9vAKDAg_aOjCzgMDBO-ii18cRdWUXs1Edug5YnFlNitX9qV2JIGNVd7L8MqOZ-RW9PDoU6QM-SXEbZEh_oj4a6P6HwF'",
-      "Digital Asset Market CLARITY Act: dropped invalid source URL '/go/v1/AZbwm7rNFuNYax5soAHRaTKZ1CpWeZ6APP5jNh8ThZ5uuM3PnbSMH4U-nQrM2-gdPScKES1E-i9PHrgZKUOP9K4gqDqPmD3Yu_cWIS0JlkR0KAx6j-kLqtgJAcwhuuzHGdGaJrYGVIY6rWeTNmbzMSqK1ZBbEgsafAGbanUAjtTy_G5NjqNBTeo0QBHyj855i1OERyZlohBsKdFTfs0ByXOam3GjDdb5ge4EGJstJkGHAv3qI2dfuspH4DWJts26YRXco2eITCJEdd-g11I4Z4fwZgk'",
-      "Digital Asset Market CLARITY Act: source_links missing"
+      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AeZjBItgaujhax7BPAGAyxVDnUhqRhY0oiSz7kg6gM1y7S0pMuc98Yz78lCkRQwurT-f1QYzXo1x8lJdNGHNnHPGn24QxyqGwBi1PoOrkIYX9NG4eDiNKJomHbE7cPiuzgp_UE__ohS3R07dw8Uqhmx4PvSGjegYQiucMjJeJlGkUvrj5sHRafkyKHCGYQ0OGOKw3uZfPRsFPI34XEqQKnXa0nkRFs_8ryNk47uytAn5CBb2rF5gbEiBpnneNQk'",
+      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AeZjBItgaujhax7BPAGAyxVDnUhqRhY0oiSz7kg6gXI_vVjR_Cghifgt9Vnw8BW5PCPpjLKsaYDGWHwC71LLOaQpsId0JBbXM1UScwp-cJafanyKIZnP9Lwk1VXEFf62YJDB3Grsn_t2ZYau63eggtVYTjGZbBpszqVGywcdETwngqkQjclxng_ihiFmbjAgVaLNniR-Ty1hsBZL93t17FQnSA1cj2zPoW0n_3qLejCKMlfaWj6Kakbq9KnzB9PQDkVZs_U7Avig8L_l_BV9L454hEoLy1z8KzXBClpQoJjxUP_7lFjgpb1mDUW_rPDzooQXDfS-Bw'",
+      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AeZjBItgaujhax7BPAGAyxVDnUhqRhY0oiSz7kg6g498XISIakgEqakIzyIm9LTRIGKt-G7OLpPvyKZe2rowqfn-qSPYPVb8btL5BJxYeP4J4-Zn8CBoIzoSnW805BZx6nUO44dqmS3h8B9sc_TJBbeQJ3uVZ7QfTuuKcNKkEMKRZr-p1DRbJEQaH9A7ivyZ0c2-TYlet-_loRE2S-lVEvw7nuXl5jPnMzvY_jrWaKu_b7o-kfuh_vIWy9nWgehpKLg2g1xU3dJ9Wv-rqbZOm0G0aVF1wSp7QC-KnNWr0AM'",
+      "Institutional Bitcoin Adoption and ETFs: source_links missing"
     ]
   }
 }
