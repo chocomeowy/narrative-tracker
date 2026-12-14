@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-14 10:01
+# Tax Intelligence Briefing - 2026-12-14 16:01
 
 As of late 2026, the international tax landscape remains defined by the systemic integration of the OECD Pillar Two 15% global minimum tax. Governments are simultaneously aggressively deploying digital tax administration tools, such as mandatory Peppol-based e-invoicing, to close revenue gaps. Concurrently, global trade policy is experiencing a shift toward protective measures, characterized by intensifying Section 301-style tariff proposals across major economic blocs, forcing multinational enterprises to re-evaluate their supply chain and tax residency strategies.
