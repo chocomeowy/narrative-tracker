@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-14 04:01
+# Tax Intelligence Briefing - 2026-12-14 10:01
 
-As of late 2026, the international tax landscape is shaped by the operational maturation of the OECD Pillar Two global minimum tax and widespread corporate tax code reforms. Jurisdictions globally are balancing statutory rate adjustments with rigorous digital compliance frameworks like Singapore's InvoiceNow initiative, while cross-border trade economics continue to face volatility driven by intensifying international tariffs.
+As of late 2026, the international tax landscape remains defined by the systemic integration of the OECD Pillar Two 15% global minimum tax. Governments are simultaneously aggressively deploying digital tax administration tools, such as mandatory Peppol-based e-invoicing, to close revenue gaps. Concurrently, global trade policy is experiencing a shift toward protective measures, characterized by intensifying Section 301-style tariff proposals across major economic blocs, forcing multinational enterprises to re-evaluate their supply chain and tax residency strategies.

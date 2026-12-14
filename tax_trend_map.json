@@ -1,86 +1,59 @@
 {
-  "last_updated": "2026-12-14T04:01:27.255986Z",
-  "executive_briefing": "As of late 2026, the international tax landscape is shaped by the operational maturation of the OECD Pillar Two global minimum tax and widespread corporate tax code reforms. Jurisdictions globally are balancing statutory rate adjustments with rigorous digital compliance frameworks like Singapore's InvoiceNow initiative, while cross-border trade economics continue to face volatility driven by intensifying international tariffs.",
+  "last_updated": "2026-12-14T10:01:39.690568Z",
+  "executive_briefing": "As of late 2026, the international tax landscape remains defined by the systemic integration of the OECD Pillar Two 15% global minimum tax. Governments are simultaneously aggressively deploying digital tax administration tools, such as mandatory Peppol-based e-invoicing, to close revenue gaps. Concurrently, global trade policy is experiencing a shift toward protective measures, characterized by intensifying Section 301-style tariff proposals across major economic blocs, forcing multinational enterprises to re-evaluate their supply chain and tax residency strategies.",
   "trends": [
     {
-      "id": "global-minimum-corporate-tax-and-pillar-two-implementation",
-      "name": "Global Minimum Corporate Tax and Pillar Two Implementation",
+      "id": "global-minimum-corporate-tax-and-pillar-two-codification",
+      "name": "Global Minimum Corporate Tax and Pillar Two Codification",
       "stage": "Peak Hype",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Pillar Two has fully matured into statutory codification, with the 15% effective minimum tax dictating multinational operational strategies, compliance reporting, and the containment of tax competition.",
+      "summary": "Pillar Two has reached a stage of widespread statutory codification, with nearly 140 jurisdictions implementing frameworks to ensure a 15% effective minimum tax on MNE profits.",
       "evidence": [
-        "OECD Corporate Tax Statistics 2026 analyzing CbCR data across MNEs in over 60 jurisdictions.",
-        "Widespread global adoption of GloBE rules, IIR, UTPR, and QDMTT frameworks."
+        "OECD Corporate Tax Statistics 2026 data covering 60+ jurisdictions.",
+        "Congress.gov and Deloitte reports confirm the 15% minimum tax as a standard for MNE intangible income."
       ],
-      "source_links": [
-        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
-        "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf",
-        "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
-      ],
-      "source_details": [
-        {
-          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
-          "domain": "oecd.org",
-          "type": "primary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf",
-          "domain": "ey.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
-          "domain": "pwc.com",
-          "type": "secondary",
-          "published_date": null
-        }
-      ],
+      "source_links": [],
+      "source_details": [],
       "source_quality": {
-        "total_sources": 3,
-        "primary_source_count": 1,
-        "secondary_source_count": 2,
+        "total_sources": 0,
+        "primary_source_count": 0,
+        "secondary_source_count": 0,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
+        "has_primary_sources": false,
+        "source_risk": "high"
       },
       "confidence": 0.98,
-      "reasoning": "Pillar Two implementation is firmly established across key international tax jurisdictions with active administrative compliance monitoring and continuous country-by-country updates.",
-      "validation_flags": [],
+      "reasoning": "Global adoption is nearly universal among OECD members, with standardized reporting requirements now fully operational.",
+      "validation_flags": [
+        "weak_source_support"
+      ],
       "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Peak Hype",
-        "velocity_delta": 0,
-        "previous_velocity": "Steady",
-        "new_sources": [
-          "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf",
-          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
-        ],
-        "dropped_sources": [
-          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide"
-        ],
-        "summary_changed": true
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
-      "id": "mandated-digital-tax-compliance-and-real-time-e-invoicing",
-      "name": "Mandated Digital Tax Compliance and Real-Time E-Invoicing",
+      "id": "mandated-digital-tax-compliance-and-e-invoicing",
+      "name": "Mandated Digital Tax Compliance and E-Invoicing",
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "Governments globally are enforcing mandatory structured e-invoicing frameworks and digital audit systems, such as Singapore's GST InvoiceNow, to reduce tax gaps and provide real-time transaction visibility.",
+      "summary": "National tax authorities are rapidly mandating Peppol-standardized e-invoicing (e.g., Singapore's InvoiceNow) to automate transaction monitoring and reduce tax leakage.",
       "evidence": [
-        "Phased implementation of Singapore's InvoiceNow requirement scaling across enterprise networks via Peppol standards.",
-        "Global integration of digital invoicing with core ERP platforms to meet administrative e-reporting deadlines."
+        "IRAS and IMDA mandates regarding InvoiceNow.",
+        "Widespread adoption of structured e-invoicing mandates as primary tax enforcement tools globally."
       ],
       "source_links": [
         "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-        "https://www.sap.com/resources/what-is-e-invoicing",
-        "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html"
+        "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+        "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+        "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework"
       ],
       "source_details": [
         {
@@ -90,21 +63,27 @@
           "published_date": null
         },
         {
-          "url": "https://www.sap.com/resources/what-is-e-invoicing",
-          "domain": "sap.com",
+          "url": "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "domain": "cleartax.com",
           "type": "secondary",
           "published_date": null
         },
         {
-          "url": "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
+          "url": "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
           "domain": "avalara.com",
           "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
+          "domain": "imda.gov.sg",
+          "type": "primary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 3,
-        "primary_source_count": 1,
+        "total_sources": 4,
+        "primary_source_count": 2,
         "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
@@ -112,183 +91,154 @@
         "source_risk": "low"
       },
       "confidence": 0.96,
-      "reasoning": "Active regulatory deadlines and broad integration with international ERP platforms maintain the fast implementation velocity of structured digital invoicing.",
+      "reasoning": "High enforcement activity and phased roll-outs across multiple jurisdictions demonstrate a clear, fast-moving trend in tax administration technology.",
       "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
         "new_sources": [
-          "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
-          "https://www.sap.com/resources/what-is-e-invoicing"
+          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+          "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+          "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework"
         ],
-        "dropped_sources": [
-          "https://en.wikipedia.org/wiki/E-invoicing"
-        ],
-        "summary_changed": true
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
-      "id": "statutory-corporate-income-tax-rate-adjustments-and-strategic-incentives",
-      "name": "Statutory Corporate Income Tax Rate Adjustments and Strategic Incentives",
+      "id": "statutory-corporate-tax-recalibration-and-incentives",
+      "name": "Statutory Corporate Tax Recalibration and Incentives",
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Nations are recalibrating headline corporate income tax rates and targeted sector incentives to balance local revenue generation needs with global investment competitiveness under Pillar Two constraints.",
+      "summary": "Jurisdictions are actively adjusting statutory rates and incentive schemes in response to the Pillar Two floor and regional competitiveness pressures, as evidenced by 2026 OECD tax statistics.",
       "evidence": [
-        "OECD 2026 data indicating numerous jurisdictions maintaining high statutory rates while hubs like Singapore retain baseline competitive rates.",
-        "Continuous worldwide tax code reforms documented in global corporate tax guides."
+        "OECD 2026 Corporate Tax Statistics showing wide variance in statutory rates.",
+        "Specific tax rate increases in jurisdictions like Ukraine and regional updates in the ASEAN bloc."
       ],
-      "source_links": [
-        "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
-        "https://www.iras.gov.sg/taxes/corporate-income-tax",
-        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report/corporate-effective-tax-rates_1ef65f9a.html"
-      ],
-      "source_details": [
-        {
-          "url": "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
-          "domain": "ey.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.iras.gov.sg/taxes/corporate-income-tax",
-          "domain": "iras.gov.sg",
-          "type": "primary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report/corporate-effective-tax-rates_1ef65f9a.html",
-          "domain": "oecd.org",
-          "type": "primary",
-          "published_date": null
-        }
-      ],
+      "source_links": [],
+      "source_details": [],
       "source_quality": {
-        "total_sources": 3,
-        "primary_source_count": 2,
-        "secondary_source_count": 1,
+        "total_sources": 0,
+        "primary_source_count": 0,
+        "secondary_source_count": 0,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
+        "has_primary_sources": false,
+        "source_risk": "high"
       },
       "confidence": 0.94,
-      "reasoning": "Baseline statutory rates and incentive frameworks remain crucial policy instruments as tax authorities adapt to minimum tax standards.",
-      "validation_flags": [],
+      "reasoning": "Governments are in a continuous loop of updating tax codes to remain competitive while satisfying global minimum tax baseline requirements.",
+      "validation_flags": [
+        "weak_source_support"
+      ],
       "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "Steady",
-        "new_sources": [
-          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
-          "https://www.iras.gov.sg/taxes/corporate-income-tax",
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report/corporate-effective-tax-rates_1ef65f9a.html"
-        ],
-        "dropped_sources": [
-          "https://www.iras.gov.sg/taxes/corporate-tax",
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
-        ],
-        "summary_changed": true
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
-      "id": "intensified-international-trade-tariffs-and-tariff-policy-realignment",
-      "name": "Intensified International Trade Tariffs and Tariff Policy Realignment",
+      "id": "intensified-international-trade-tariffs",
+      "name": "Intensified International Trade Tariffs",
       "stage": "Peak Hype",
       "velocity": "Fast",
       "category": "Tariffs",
-      "summary": "Escalating unilateral and reciprocal tariff proposals continue to alter cross-border trade economics, supply chain configurations, and corporate tax exposure.",
+      "summary": "A significant increase in unilateral and reciprocal tariff proposals\u2014particularly by the US targeting major trading partners\u2014is creating high volatility in cross-border trade costs.",
       "evidence": [
-        "Ongoing updates to U.S. import tariffs and international trade tracker data reflecting shifting effective rates.",
-        "Multinational supply chain realignments driven by trade policy changes across major markets."
+        "Recent announcements of Section 301 tariffs on 14 trading partners including China and the EU.",
+        "Escalating trade policy friction impacting supply chain and tax exposure."
       ],
-      "source_links": [
-        "https://usacustomsclearance.com/import-tariffs-updates",
-        "https://www.oiaglobal.com/tariff-updates",
-        "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
-      ],
-      "source_details": [
-        {
-          "url": "https://usacustomsclearance.com/import-tariffs-updates",
-          "domain": "usacustomsclearance.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.oiaglobal.com/tariff-updates",
-          "domain": "oiaglobal.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
-          "domain": "usitc.gov",
-          "type": "primary",
-          "published_date": null
-        }
-      ],
+      "source_links": [],
+      "source_details": [],
       "source_quality": {
-        "total_sources": 3,
-        "primary_source_count": 1,
-        "secondary_source_count": 2,
+        "total_sources": 0,
+        "primary_source_count": 0,
+        "secondary_source_count": 0,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
+        "has_primary_sources": false,
+        "source_risk": "high"
       },
       "confidence": 0.92,
-      "reasoning": "Active administrative updates and volatile trade policy announcements maintain fast velocity and high policy friction across global supply chains.",
-      "validation_flags": [],
+      "reasoning": "Recent aggressive trade policy announcements have created immediate, high-impact changes to global trade economics.",
+      "validation_flags": [
+        "weak_source_support"
+      ],
       "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Peak Hype",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
-        "new_sources": [
-          "https://usacustomsclearance.com/import-tariffs-updates",
-          "https://www.oiaglobal.com/tariff-updates",
-          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
-        ],
-        "dropped_sources": [
-          "https://www.bbc.com/news/articles/c369z4v59gzo"
-        ],
-        "summary_changed": true
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.5-flash-lite",
+    "agent": "gemini-3.1-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-14T04:01:27.255986Z",
+    "timestamp": "2026-12-14T10:01:39.690568Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
       "rejected": 0,
-      "validation_error_count": 0
+      "validation_error_count": 15
     },
     "run_health": {
-      "status": "success",
-      "model": "gemini-3.5-flash-lite",
+      "status": "warning",
+      "model": "gemini-3.1-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-14T04:01:27.255986Z",
-      "search_result_count": 30,
-      "validation_error_count": 0,
-      "validation_failures": []
+      "timestamp": "2026-12-14T10:01:39.690568Z",
+      "search_result_count": 40,
+      "validation_error_count": 15,
+      "validation_failures": [
+        "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHgFxVGyhPo_z2xDPfz_Qw3OdXibMbXy_PMNoDyc2gXEWLtpGMmCvrkA6KkUIjxx6Bdim3ckKwxH-yl1WCoiHTaYaKh5k923gRJ7C4gD2DXYr2Oy1kZTgcTu9I-KUQQdS1-OAAYfPRXcGbm9csqvxYZ0z4DLLrsRwUu7KegWGCKQg'",
+        "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHgUlTOx8cpiJiH0BGEaKyJn9g_pWxk9L5CYuQeQAUA0HrnEunicjRwuCL173JdGlHSqJFLK_W1xVeS6DscYvz5aYE-Eq70sO4Y0rDOTnYtfYT18gUMusmF3Q0NLxehMejV1aQjZNnuHyv2Wy38hGSYSbQw2Sxj0iwqaKYiRp9g2E_0aRmqcCM-pGV58vLLKjAKweYlEksZIlyPi0pe44BDw'",
+        "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHgsNpwzH4D8p5zoqdTxVmyrCYMcnV_5o1avG9lFFdt4kfamxoJBxioyZl3xa2mqCkfQFdmgnuQbnX7_DDHdh8fnNfG0dzmnlnQmn80878ubXqZTsace3hGeC2IEgdbt5pqN2X54AjFvzeoZ7Luvgvt9XMQTniBAD5n43-4qC4UV1SzzpOXgn_JPYcNysTutex5z98DA'",
+        "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHg_Yh0bcx-LpTHkPdUBfhT8TGWwHu0lBRIcAIDYIsfeUD2XrfUYEZ9U-rMBlQ2B5VUFzu8M1GqmP1d_l0Jrbjd3bNZfex1s6grmPzhWRQZ4c5AOCVQsaFYUidHH-ZTyhxseJ1WQ0gmMpAp_4zII9i5-ri9uowr3o7MiS24RKcGbHRyn_gsrBzPd2k2k6IqoRXvvOVyh1oruPvswLTMRbzjHIH'",
+        "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHhFn0y-MMv2pWuT0b8l5HV8ga-bUA7bUcnylmm7Ehz0TFpa_c4ng7XA5Rr-L6QzNZcuqtV40UkzbBOcAkEaNJ2r_7rpMRn7_bgtQaue_0oBzT00ChadZ7z-IskWHGKkyUmWgVw-_GmXH1O1YzW0OGeYSj4ESEy27QIw0KaUPhNPO3fwCeu01febKTkeqLab0Gv9uEd8iaB4u4XHmg4mQHwe8ktQw7vOR_A3G41JCU7Wi7aYYC4J7Z2qc034OFyH-FUwZl6RaesA8'",
+        "Global Minimum Corporate Tax and Pillar Two Codification: source_links missing",
+        "Statutory Corporate Tax Recalibration and Incentives: dropped invalid source URL '/go/v1/AbjhBM1H06WGax--IAGhvwsKgtNtXKeUj1Nq0KC8gCkJiHlf68otrUcsop_p6zCd3uGZ8GVUPybLS9vnpPgZeJo3-oScaIiqvCSPG23xrKWiQQDwYDG687P00gEthMrZrNm1fvjz49JmXJsU07u4xDyO_tghrRX0TIWi0JrW0t_ipGAnmnyAd-lHh6-rafl164-qys9NA0Lp9HdKVyTpv9CDUV1OJlEt3oV_pCaPbG9dY5G4tbfaMxm2gtZQMaY704cMBY8ryVAGSnhBpKBCFZNzRVK1UnTP-LSqv4I1XwphbwqIvBXmtmyW-Rq-MT3OYR93_WMt0Xmxpvv0zTt3Cg'",
+        "Statutory Corporate Tax Recalibration and Incentives: dropped invalid source URL '/go/v1/AbjhBM1H06WGax--IAGhvwsKgtNtXKeUj1Nq0KC8gl_tyPe_N63OmfCU0PBQQqPpZbzWbVupuhzmPQdscGY1VJmG6hhdrUL1zCTUcTMPjAO2ZLQu4nKS3v4nuPh5TRVvBNUpxRRoD-5aIc5xI4lons1trr8SFSwau8-fqLdhp3Cavpzy7n0zeWPWni4hgDdyl_PvGGHYc6n15A_InWcnZ9AVmEA5GJIZ5O3Rk2zHzqJBS3DOxK8gdIb8BNrFL8odLECS72C2vg3wORwH32xVzF4jiXTs1Pza0eiSoLJVlxxU43Kjc9AwCw'",
+        "Statutory Corporate Tax Recalibration and Incentives: dropped invalid source URL '/go/v1/AbjhBM1H06WGax--IAGhvwsKgtNtXKeUj1Nq0KC8g40pghh-BpfefA6CnPw1hSg7JeXmlssMc65QXpf2ageMXi8CaUCDzhSZdC5UQLMT0q1zm5VuWqEpxMjQ-VgFYnezgwSE7YjQRQj2cvHXTywelVz6vEsj3EPl46Tn5TnR1obhXuLS_Kg9iVc8fokgYpQhbwv7ZWyZxypNERuWYxZVyJa5E4luBng4zt6PHptQQy9Aaxp4051n2KjdzpvlBA'",
+        "Statutory Corporate Tax Recalibration and Incentives: source_links missing",
+        "Intensified International Trade Tariffs: dropped invalid source URL '/go/v1/AYC0a9Xd-mvNax--IAHD2AZJ8luuTPBvRWy8jAddgNHZahLVw9EZ7bhUmVnN9a_xzjFqC9QXa--P_OxRAOlCLKILhZVLiMLM0aD8E3pOug5PDd37iDRHv6Z2MkLkrNNPir1n69nTCFPO89vGnxCjg8KmurD20HbjdRhA0NENoM_WI9_zSZhQKey0hi8ZZotqCQ'",
+        "Intensified International Trade Tariffs: dropped invalid source URL '/go/v1/AYC0a9Xd-mvNax--IAHD2AZJ8luuTPBvRWy8jAddgsUuamE0lZMu9Mel7GQ5Z4CbjHv5gd6rhtplsjZ6qmP3-95aT6G18hbWocCJjcoXOBLgmIyw9w3tLL_YDxFhRL3yCQkARZaJq1LGlTl4ZtfL6vDkPKsrEUh6Nad4G2GORFecCANJlGQF0xbMkciBab10TvWMEQmO4LNuxyST_qkT4trI5_WYmIzchJh26p40ls4ZfysH'",
+        "Intensified International Trade Tariffs: dropped invalid source URL '/go/v1/AYC0a9Xd-mvNax--IAHD2AZJ8luuTPBvRWy8jAddg8Jj5rSV_AB4QgmfqLMtXzeJNTuKgDak_L04DUVBz1ilz2lTVYPamAH8KiwwmQSnElLMTZqgmSagsTHSH98XCLA2Je5BSAayyns7ZOt5-27Dq0T3xXz5iVv8JfJtMS0epp6Do1Z4UXz3_yW460OpiEGjwzxvSPE4deIazC0lBQs'",
+        "Intensified International Trade Tariffs: dropped invalid source URL '/go/v1/AYC0a9Xd-mvNax--IAHD2AZJ8luuTPBvRWy8jAddhbMlMXPAMKGSD6uc5-aXnUa6ZdPLleDEZHE5LdYznOhTothik9BlMQTWNZ4zYUlIhKtdEdUQwkrd4jd19FhC1egPMEu7jcA7EMtmKjne4B7bZC_EHmOh1OJWGlIQXeQ4cF76VLCaeNBLrsEelcU5kLt2abes46-PQj8eXt44oC6iDjfUwcJUAWeaJLDGODT5YWdd7gnxqutHG5IG'",
+        "Intensified International Trade Tariffs: source_links missing"
+      ]
     }
   },
   "run_health": {
-    "status": "success",
-    "model": "gemini-3.5-flash-lite",
+    "status": "warning",
+    "model": "gemini-3.1-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-14T04:01:27.255986Z",
-    "search_result_count": 30,
-    "validation_error_count": 0,
-    "validation_failures": []
+    "timestamp": "2026-12-14T10:01:39.690568Z",
+    "search_result_count": 40,
+    "validation_error_count": 15,
+    "validation_failures": [
+      "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHgFxVGyhPo_z2xDPfz_Qw3OdXibMbXy_PMNoDyc2gXEWLtpGMmCvrkA6KkUIjxx6Bdim3ckKwxH-yl1WCoiHTaYaKh5k923gRJ7C4gD2DXYr2Oy1kZTgcTu9I-KUQQdS1-OAAYfPRXcGbm9csqvxYZ0z4DLLrsRwUu7KegWGCKQg'",
+      "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHgUlTOx8cpiJiH0BGEaKyJn9g_pWxk9L5CYuQeQAUA0HrnEunicjRwuCL173JdGlHSqJFLK_W1xVeS6DscYvz5aYE-Eq70sO4Y0rDOTnYtfYT18gUMusmF3Q0NLxehMejV1aQjZNnuHyv2Wy38hGSYSbQw2Sxj0iwqaKYiRp9g2E_0aRmqcCM-pGV58vLLKjAKweYlEksZIlyPi0pe44BDw'",
+      "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHgsNpwzH4D8p5zoqdTxVmyrCYMcnV_5o1avG9lFFdt4kfamxoJBxioyZl3xa2mqCkfQFdmgnuQbnX7_DDHdh8fnNfG0dzmnlnQmn80878ubXqZTsace3hGeC2IEgdbt5pqN2X54AjFvzeoZ7Luvgvt9XMQTniBAD5n43-4qC4UV1SzzpOXgn_JPYcNysTutex5z98DA'",
+      "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHg_Yh0bcx-LpTHkPdUBfhT8TGWwHu0lBRIcAIDYIsfeUD2XrfUYEZ9U-rMBlQ2B5VUFzu8M1GqmP1d_l0Jrbjd3bNZfex1s6grmPzhWRQZ4c5AOCVQsaFYUidHH-ZTyhxseJ1WQ0gmMpAp_4zII9i5-ri9uowr3o7MiS24RKcGbHRyn_gsrBzPd2k2k6IqoRXvvOVyh1oruPvswLTMRbzjHIH'",
+      "Global Minimum Corporate Tax and Pillar Two Codification: dropped invalid source URL '/go/v1/ARIcMnMkmfkbax--IAHlNCu1IGxgtCZACsoOtsnHhFn0y-MMv2pWuT0b8l5HV8ga-bUA7bUcnylmm7Ehz0TFpa_c4ng7XA5Rr-L6QzNZcuqtV40UkzbBOcAkEaNJ2r_7rpMRn7_bgtQaue_0oBzT00ChadZ7z-IskWHGKkyUmWgVw-_GmXH1O1YzW0OGeYSj4ESEy27QIw0KaUPhNPO3fwCeu01febKTkeqLab0Gv9uEd8iaB4u4XHmg4mQHwe8ktQw7vOR_A3G41JCU7Wi7aYYC4J7Z2qc034OFyH-FUwZl6RaesA8'",
+      "Global Minimum Corporate Tax and Pillar Two Codification: source_links missing",
+      "Statutory Corporate Tax Recalibration and Incentives: dropped invalid source URL '/go/v1/AbjhBM1H06WGax--IAGhvwsKgtNtXKeUj1Nq0KC8gCkJiHlf68otrUcsop_p6zCd3uGZ8GVUPybLS9vnpPgZeJo3-oScaIiqvCSPG23xrKWiQQDwYDG687P00gEthMrZrNm1fvjz49JmXJsU07u4xDyO_tghrRX0TIWi0JrW0t_ipGAnmnyAd-lHh6-rafl164-qys9NA0Lp9HdKVyTpv9CDUV1OJlEt3oV_pCaPbG9dY5G4tbfaMxm2gtZQMaY704cMBY8ryVAGSnhBpKBCFZNzRVK1UnTP-LSqv4I1XwphbwqIvBXmtmyW-Rq-MT3OYR93_WMt0Xmxpvv0zTt3Cg'",
+      "Statutory Corporate Tax Recalibration and Incentives: dropped invalid source URL '/go/v1/AbjhBM1H06WGax--IAGhvwsKgtNtXKeUj1Nq0KC8gl_tyPe_N63OmfCU0PBQQqPpZbzWbVupuhzmPQdscGY1VJmG6hhdrUL1zCTUcTMPjAO2ZLQu4nKS3v4nuPh5TRVvBNUpxRRoD-5aIc5xI4lons1trr8SFSwau8-fqLdhp3Cavpzy7n0zeWPWni4hgDdyl_PvGGHYc6n15A_InWcnZ9AVmEA5GJIZ5O3Rk2zHzqJBS3DOxK8gdIb8BNrFL8odLECS72C2vg3wORwH32xVzF4jiXTs1Pza0eiSoLJVlxxU43Kjc9AwCw'",
+      "Statutory Corporate Tax Recalibration and Incentives: dropped invalid source URL '/go/v1/AbjhBM1H06WGax--IAGhvwsKgtNtXKeUj1Nq0KC8g40pghh-BpfefA6CnPw1hSg7JeXmlssMc65QXpf2ageMXi8CaUCDzhSZdC5UQLMT0q1zm5VuWqEpxMjQ-VgFYnezgwSE7YjQRQj2cvHXTywelVz6vEsj3EPl46Tn5TnR1obhXuLS_Kg9iVc8fokgYpQhbwv7ZWyZxypNERuWYxZVyJa5E4luBng4zt6PHptQQy9Aaxp4051n2KjdzpvlBA'",
+      "Statutory Corporate Tax Recalibration and Incentives: source_links missing",
+      "Intensified International Trade Tariffs: dropped invalid source URL '/go/v1/AYC0a9Xd-mvNax--IAHD2AZJ8luuTPBvRWy8jAddgNHZahLVw9EZ7bhUmVnN9a_xzjFqC9QXa--P_OxRAOlCLKILhZVLiMLM0aD8E3pOug5PDd37iDRHv6Z2MkLkrNNPir1n69nTCFPO89vGnxCjg8KmurD20HbjdRhA0NENoM_WI9_zSZhQKey0hi8ZZotqCQ'",
+      "Intensified International Trade Tariffs: dropped invalid source URL '/go/v1/AYC0a9Xd-mvNax--IAHD2AZJ8luuTPBvRWy8jAddgsUuamE0lZMu9Mel7GQ5Z4CbjHv5gd6rhtplsjZ6qmP3-95aT6G18hbWocCJjcoXOBLgmIyw9w3tLL_YDxFhRL3yCQkARZaJq1LGlTl4ZtfL6vDkPKsrEUh6Nad4G2GORFecCANJlGQF0xbMkciBab10TvWMEQmO4LNuxyST_qkT4trI5_WYmIzchJh26p40ls4ZfysH'",
+      "Intensified International Trade Tariffs: dropped invalid source URL '/go/v1/AYC0a9Xd-mvNax--IAHD2AZJ8luuTPBvRWy8jAddg8Jj5rSV_AB4QgmfqLMtXzeJNTuKgDak_L04DUVBz1ilz2lTVYPamAH8KiwwmQSnElLMTZqgmSagsTHSH98XCLA2Je5BSAayyns7ZOt5-27Dq0T3xXz5iVv8JfJtMS0epp6Do1Z4UXz3_yW460OpiEGjwzxvSPE4deIazC0lBQs'",
+      "Intensified International Trade Tariffs: dropped invalid source URL '/go/v1/AYC0a9Xd-mvNax--IAHD2AZJ8luuTPBvRWy8jAddhbMlMXPAMKGSD6uc5-aXnUa6ZdPLleDEZHE5LdYznOhTothik9BlMQTWNZ4zYUlIhKtdEdUQwkrd4jd19FhC1egPMEu7jcA7EMtmKjne4B7bZC_EHmOh1OJWGlIQXeQ4cF76VLCaeNBLrsEelcU5kLt2abes46-PQj8eXt44oC6iDjfUwcJUAWeaJLDGODT5YWdd7gnxqutHG5IG'",
+      "Intensified International Trade Tariffs: source_links missing"
+    ]
   }
 }
