@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-13 22:01
+# Tax Intelligence Briefing - 2026-12-14 04:01
 
-As of late 2026, the international tax landscape is marked by the operational maturity of the OECD Pillar Two 15% global minimum tax alongside strategic statutory tax recalibrations across major markets. Jurisdictions are continuously fine-tuning corporate tax rates—ranging from high-rate regimes above 30% to competitive hubs like Singapore at 17%—while aggressively expanding real-time digital tax mandates and navigating high-friction international trade tariffs.
+As of late 2026, the international tax landscape is shaped by the operational maturation of the OECD Pillar Two global minimum tax and widespread corporate tax code reforms. Jurisdictions globally are balancing statutory rate adjustments with rigorous digital compliance frameworks like Singapore's InvoiceNow initiative, while cross-border trade economics continue to face volatility driven by intensifying international tariffs.
