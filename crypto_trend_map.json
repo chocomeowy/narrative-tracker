@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T22:01:32.351317Z",
-  "executive_briefing": "The late 2026 digital asset landscape is characterized by deep structural maturation across institutional adoption and cross-chain interoperability, juxtaposed with ongoing legislative friction. Spot Bitcoin ETFs have cemented their role as the primary conduit for institutional capital, now safeguarding over $100 billion in assets and driving the inclusion of digital assets into corporate treasuries and retirement portfolios. Meanwhile, the U.S. Senate remains deadlocked over the Digital Asset Market CLARITY Act, primarily due to contentious debates surrounding stablecoin yield provisions and SEC-CFTC jurisdictions, despite prior momentum from the Senate Banking Committee. In response to regulatory stagnation and the limitations of traditional centralized wrapping, developers are aggressively scaling trust-minimized cross-chain liquidity infrastructure. Protocols utilizing native RUNE-based liquidity pools and decentralized messaging are bypassing traditional bridge risks, directly connecting Bitcoin's unmatched liquidity with EVM smart contract ecosystems.",
+  "last_updated": "2026-12-15T04:01:19.649374Z",
+  "executive_briefing": "Late 2026 digital asset trends highlight structural maturation across institutional adoption and cross-chain liquidity networks, set against ongoing U.S. legislative friction. Spot Bitcoin ETFs remain the primary avenue for institutional capital, maintaining nearly $100 billion in total assets under management and embedding Bitcoin into corporate treasuries and retirement funds. Meanwhile, legislative efforts surrounding the Digital Asset Market CLARITY Act have entered a period of fatigue following a procedural defeat in the Senate and midterm shifts. On the infrastructure front, trust-minimized cross-chain liquidity mechanisms and native Bitcoin smart contract paradigms are advancing rapidly. Protocols enabling direct BTC-to-ETH execution without centralized wrapped assets are expanding, allowing Bitcoin liquidity to interface seamlessly with EVM DeFi ecosystems while demonstrating alternative smart contract execution models.",
   "trends": [
     {
       "id": "institutional-bitcoin-adoption-and-etfs",
@@ -8,42 +8,77 @@
       "stage": "Peak Hype",
       "velocity": "High",
       "category": "Institutional Finance",
-      "summary": "Spot Bitcoin ETFs have successfully integrated Bitcoin into the traditional financial stack, maintaining massive AUM and serving as the primary bridge for institutional and retirement account liquidity.",
+      "summary": "Spot Bitcoin ETFs have embedded Bitcoin into core financial infrastructure, holding around $100 billion in assets and cementing BTC as a key institutional portfolio asset.",
       "evidence": [
-        "U.S. spot Bitcoin ETFs hold over $100 billion in total assets under management.",
-        "Corporate treasury holdings of Bitcoin continue to scale across public companies.",
-        "Fidelity and other major financial institutions have expanded Bitcoin access into 401(k) and retirement offerings."
+        "U.S. spot Bitcoin ETFs hold nearly $100 billion in total assets under management.",
+        "Corporate treasury holdings of Bitcoin continue to expand across public firms.",
+        "Major asset managers like BlackRock and Fidelity drive institutional exposure into pensions and retirement accounts."
       ],
-      "source_links": [],
-      "source_details": [],
+      "source_links": [
+        "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
+        "https://valueaddvc.com/blog/bitcoin-etf-approval-and-institutional-adoption-what-actually-changed",
+        "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
+        "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
+        "https://www.livebitcoinnews.com/bitcoin-etf-institutional"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
+          "domain": "analyticsinsight.net",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://valueaddvc.com/blog/bitcoin-etf-approval-and-institutional-adoption-what-actually-changed",
+          "domain": "valueaddvc.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
+          "domain": "cryptothreads.io",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
+          "domain": "theblock.co",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.livebitcoinnews.com/bitcoin-etf-institutional",
+          "domain": "livebitcoinnews.com",
+          "type": "secondary",
+          "published_date": null
+        }
+      ],
       "source_quality": {
-        "total_sources": 0,
+        "total_sources": 5,
         "primary_source_count": 0,
-        "secondary_source_count": 0,
+        "secondary_source_count": 5,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
-        "source_risk": "high"
+        "source_risk": "medium"
       },
       "confidence": 0.98,
-      "reasoning": "The trend remains locked in Peak Hype as multi-billion dollar inflows and institutional integration continue to stabilize Bitcoin as a foundational macro asset.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "reasoning": "Massive ETF assets under management and persistent corporate treasury adoption keep this trend firmly in Peak Hype with high velocity.",
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [],
-        "dropped_sources": [
+        "new_sources": [
           "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
           "https://valueaddvc.com/blog/bitcoin-etf-approval-and-institutional-adoption-what-actually-changed",
           "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
           "https://www.livebitcoinnews.com/bitcoin-etf-institutional",
           "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111"
         ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -53,39 +88,54 @@
       "stage": "Fatigue",
       "velocity": "Low",
       "category": "Regulation",
-      "summary": "Legislative progress for the CLARITY Act has hit severe friction in the U.S. Senate over stablecoin yield rules and jurisdictional boundaries, extending regulatory uncertainty.",
+      "summary": "U.S. Senate progress on the CLARITY Act has stalled following procedural votes and midterm election shifts, extending regulatory ambiguity.",
       "evidence": [
-        "Senate deliberations have stalled past committee advancement primarily due to partisan debate over stablecoin platform yields.",
-        "Industry stakeholders continue to operate within fragmented state-level frameworks and agency enforcement actions."
+        "The Senate failed to advance the motion to proceed on the CLARITY Act following a 49-50 vote.",
+        "Legislative activity on comprehensive crypto market structure is effectively tabled into the next Congress.",
+        "Partisan divisions remain pronounced over stablecoin platform yield rules and regulatory jurisdiction."
       ],
       "source_links": [
-        "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026",
-        "https://economictimes.indiatimes.com/markets/cryptocurrency/explained-what-is-us-senates-clarity-act-and-why-does-it-matter-for-crypto-investors/articleshow/131111787.cms",
-        "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text"
+        "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text",
+        "https://www.banking.senate.gov/newsroom/majority/myth-vs-fact-the-clarity-act",
+        "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act",
+        "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
+        "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep"
       ],
       "source_details": [
-        {
-          "url": "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026",
-          "domain": "tech-insider.org",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/explained-what-is-us-senates-clarity-act-and-why-does-it-matter-for-crypto-investors/articleshow/131111787.cms",
-          "domain": "economictimes.indiatimes.com",
-          "type": "secondary",
-          "published_date": null
-        },
         {
           "url": "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text",
           "domain": "lummis.senate.gov",
           "type": "primary",
           "published_date": null
+        },
+        {
+          "url": "https://www.banking.senate.gov/newsroom/majority/myth-vs-fact-the-clarity-act",
+          "domain": "banking.senate.gov",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act",
+          "domain": "banking.senate.gov",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
+          "domain": "dlapiper.com",
+          "type": "secondary",
+          "published_date": "2026-09-01"
+        },
+        {
+          "url": "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep",
+          "domain": "forbes.com",
+          "type": "secondary",
+          "published_date": "2026-11-11"
         }
       ],
       "source_quality": {
-        "total_sources": 3,
-        "primary_source_count": 1,
+        "total_sources": 5,
+        "primary_source_count": 3,
         "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
@@ -93,7 +143,7 @@
         "source_risk": "low"
       },
       "confidence": 0.95,
-      "reasoning": "Repeated legislative roadblocks and failure to clear procedural Senate hurdles place this firmly in the Fatigue stage.",
+      "reasoning": "Procedural defeat in the Senate and tablement until the next legislative session lock this trend into Fatigue.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -102,11 +152,15 @@
         "velocity_delta": 0,
         "previous_velocity": "Low",
         "new_sources": [
-          "https://economictimes.indiatimes.com/markets/cryptocurrency/explained-what-is-us-senates-clarity-act-and-why-does-it-matter-for-crypto-investors/articleshow/131111787.cms",
-          "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026",
-          "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text"
+          "https://www.banking.senate.gov/newsroom/majority/myth-vs-fact-the-clarity-act",
+          "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act",
+          "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act",
+          "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep"
         ],
-        "dropped_sources": [],
+        "dropped_sources": [
+          "https://economictimes.indiatimes.com/markets/cryptocurrency/explained-what-is-us-senates-clarity-act-and-why-does-it-matter-for-crypto-investors/articleshow/131111787.cms",
+          "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026"
+        ],
         "summary_changed": true
       }
     },
@@ -116,25 +170,20 @@
       "stage": "Breakthrough",
       "velocity": "High",
       "category": "DeFi Infrastructure",
-      "summary": "Native cross-chain swaps between Bitcoin and EVM ecosystems are maturing rapidly, removing traditional counterparty and wrapped-asset risks to increase systemic capital efficiency.",
+      "summary": "Native cross-chain swaps connecting Bitcoin liquidity directly to EVM ecosystems are maturing rapidly, replacing vulnerable wrapped-asset models.",
       "evidence": [
-        "The proliferation of non-custodial decentralized cross-chain architectures like THORChain enabling native BTC-to-ETH trades.",
-        "Increased developer focus on bridge security and direct multi-chain messaging protocols."
+        "Decentralized liquidity protocols like THORChain facilitate native BTC to native ETH swaps without wrapped ERC-20 tokens.",
+        "Interoperability solutions such as Zeus Network bridge native BTC liquidity into high-performance EVM environments.",
+        "Developer focus has pivoted toward trust-minimized multi-chain messaging over centralized custodial bridges."
       ],
       "source_links": [
-        "https://trustwallet.com/blog/academy/cross-chain-swaps-explained",
         "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi",
-        "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange",
+        "https://trustwallet.com/blog/academy/cross-chain-swaps-explained",
         "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps",
-        "https://ethereum.org/developers/docs/bridges"
+        "https://getblock.io/marketplace/best/cross-chain-bridges",
+        "https://ethereum.org/bridges"
       ],
       "source_details": [
-        {
-          "url": "https://trustwallet.com/blog/academy/cross-chain-swaps-explained",
-          "domain": "trustwallet.com",
-          "type": "secondary",
-          "published_date": null
-        },
         {
           "url": "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi",
           "domain": "bitunix.com",
@@ -142,8 +191,8 @@
           "published_date": null
         },
         {
-          "url": "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange",
-          "domain": "hackread.com",
+          "url": "https://trustwallet.com/blog/academy/cross-chain-swaps-explained",
+          "domain": "trustwallet.com",
           "type": "secondary",
           "published_date": null
         },
@@ -154,7 +203,13 @@
           "published_date": null
         },
         {
-          "url": "https://ethereum.org/developers/docs/bridges",
+          "url": "https://getblock.io/marketplace/best/cross-chain-bridges",
+          "domain": "getblock.io",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://ethereum.org/bridges",
           "domain": "ethereum.org",
           "type": "primary",
           "published_date": null
@@ -169,65 +224,54 @@
         "has_primary_sources": true,
         "source_risk": "low"
       },
-      "confidence": 0.92,
-      "reasoning": "Transitioning from early incubation to breakthrough status as trust-minimized cross-chain protocols secure meaningful transaction volume and developer backing.",
+      "confidence": 0.93,
+      "reasoning": "Strong technical adoption and growing volume across trust-minimized BTC-to-ETH liquidity networks validate Breakthrough stage progress.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
-        "stage_delta": 1,
-        "previous_stage": "Incubation",
+        "stage_delta": 0,
+        "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "High",
         "new_sources": [
-          "https://ethereum.org/developers/docs/bridges",
-          "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange"
+          "https://ethereum.org/bridges",
+          "https://getblock.io/marketplace/best/cross-chain-bridges"
         ],
         "dropped_sources": [
-          "https://ethereum.org/bridges"
+          "https://ethereum.org/developers/docs/bridges",
+          "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange"
         ],
         "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.5-flash-lite",
+    "agent": "gemini-3.6-flash",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-14T22:01:32.351317Z",
+    "timestamp": "2026-12-15T04:01:19.649374Z",
     "active_narratives": 3,
     "validation": {
       "accepted": 3,
       "rejected": 0,
-      "validation_error_count": 5
+      "validation_error_count": 0
     },
     "run_health": {
-      "status": "warning",
-      "model": "gemini-3.5-flash-lite",
+      "status": "success",
+      "model": "gemini-3.6-flash",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-14T22:01:32.351317Z",
-      "search_result_count": 15,
-      "validation_error_count": 5,
-      "validation_failures": [
-        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AZ7JsKkjIARUayBm4AEfKrO0NMPpc5k9cpNopT9kgKPNLvlOp7Su6-ekjCmjVc9VIx3PTOAXpgpGxCjUkWHp4m9x7L1p7aek4kRpcVPBTj_rH_YVulgIfm53NOS_CqhGni1TrbFvL6HpOqa75D5CIAS1HCck0ybDuk1XQccR7KS87sGBwD4Jx_vTFjKlz5Ao0e3qGtwyjvFOZZc-5IrTtCMzu6o0_ub92f81CLUtvTq8iF9uzx8sTEamqNL_ewY'",
-        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AZ7JsKkjIARUayBm4AEfKrO0NMPpc5k9cpNopT9kgQtQ5pTciA0gQBqdDHetT0jLBURZ1R9JzJuoK6JIbuUqeYFq6bLrFmF5VZOB1750OQJM5tW7_Tns10w66HZeUjRAFuLw19p7ikgtCo1rSFDstk9LUern_d5pyxdQTI4KFjiHidQ_-WLZc-yNHStArlkn5H1-KlxYMteF5u5sxVQtmqbjEDzrM2M3GqTDROe4nGsahvnkv1wwDAwaOyNkGIVcKD87A_XwjAeNc_255wWr3AEFEVGjafpaSePbg_8ZpovV5N4ZQ4emd4pgWM7YNgVQU2JQujI4AQ'",
-        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AZ7JsKkjIARUayBm4AEfKrO0NMPpc5k9cpNopT9kg9KcHDrCXApGdGjMA9-wDDgjgv_kSIUP6apawMOxU_3FSNfNM1leLwHs9pIBceT2TwQtFPjDNkri06SE0iQPCIdKtUOc7940U0mjHGnoCPaOyYLholJQVxW3e7PqEJih0_3CqhAG9DX9wNLD_-Tm6EwDtZPRMb53Jm61mm_MY0LxpmjZjTZLx1RZgw5-tRp-79uqc-qDsYffz6E9uvY4Vmopb7bxBdkrR9vBMlmFj6gz8r0AZ_gPhtSeH9kYg8Vj8wY'",
-        "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AZ7JsKkjIARUayBm4AEfKrO0NMPpc5k9cpNopT9khGwmha9T9ir5pWJX3cF9G8d8Ya3ZnzIgEtX1OaUbzoSRrmanhB09ldbfN2Z1slAwvLPW-MebggeEDEMWXSUnX5IK-ZW29YojERcf36hMFnbtgWG6Ep6ieAUM0zRm3QaZGvexS5x1ckQBgNle5zM0GZ_em7vwugvL_LKvov2_ISu7rBJCXaVByAUZPgC8eUOYeYe--t-SYg0'",
-        "Institutional Bitcoin Adoption and ETFs: source_links missing"
-      ]
+      "timestamp": "2026-12-15T04:01:19.649374Z",
+      "search_result_count": 20,
+      "validation_error_count": 0,
+      "validation_failures": []
     }
   },
   "run_health": {
-    "status": "warning",
-    "model": "gemini-3.5-flash-lite",
+    "status": "success",
+    "model": "gemini-3.6-flash",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-14T22:01:32.351317Z",
-    "search_result_count": 15,
-    "validation_error_count": 5,
-    "validation_failures": [
-      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AZ7JsKkjIARUayBm4AEfKrO0NMPpc5k9cpNopT9kgKPNLvlOp7Su6-ekjCmjVc9VIx3PTOAXpgpGxCjUkWHp4m9x7L1p7aek4kRpcVPBTj_rH_YVulgIfm53NOS_CqhGni1TrbFvL6HpOqa75D5CIAS1HCck0ybDuk1XQccR7KS87sGBwD4Jx_vTFjKlz5Ao0e3qGtwyjvFOZZc-5IrTtCMzu6o0_ub92f81CLUtvTq8iF9uzx8sTEamqNL_ewY'",
-      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AZ7JsKkjIARUayBm4AEfKrO0NMPpc5k9cpNopT9kgQtQ5pTciA0gQBqdDHetT0jLBURZ1R9JzJuoK6JIbuUqeYFq6bLrFmF5VZOB1750OQJM5tW7_Tns10w66HZeUjRAFuLw19p7ikgtCo1rSFDstk9LUern_d5pyxdQTI4KFjiHidQ_-WLZc-yNHStArlkn5H1-KlxYMteF5u5sxVQtmqbjEDzrM2M3GqTDROe4nGsahvnkv1wwDAwaOyNkGIVcKD87A_XwjAeNc_255wWr3AEFEVGjafpaSePbg_8ZpovV5N4ZQ4emd4pgWM7YNgVQU2JQujI4AQ'",
-      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AZ7JsKkjIARUayBm4AEfKrO0NMPpc5k9cpNopT9kg9KcHDrCXApGdGjMA9-wDDgjgv_kSIUP6apawMOxU_3FSNfNM1leLwHs9pIBceT2TwQtFPjDNkri06SE0iQPCIdKtUOc7940U0mjHGnoCPaOyYLholJQVxW3e7PqEJih0_3CqhAG9DX9wNLD_-Tm6EwDtZPRMb53Jm61mm_MY0LxpmjZjTZLx1RZgw5-tRp-79uqc-qDsYffz6E9uvY4Vmopb7bxBdkrR9vBMlmFj6gz8r0AZ_gPhtSeH9kYg8Vj8wY'",
-      "Institutional Bitcoin Adoption and ETFs: dropped invalid source URL '/go/v1/AZ7JsKkjIARUayBm4AEfKrO0NMPpc5k9cpNopT9khGwmha9T9ir5pWJX3cF9G8d8Ya3ZnzIgEtX1OaUbzoSRrmanhB09ldbfN2Z1slAwvLPW-MebggeEDEMWXSUnX5IK-ZW29YojERcf36hMFnbtgWG6Ep6ieAUM0zRm3QaZGvexS5x1ckQBgNle5zM0GZ_em7vwugvL_LKvov2_ISu7rBJCXaVByAUZPgC8eUOYeYe--t-SYg0'",
-      "Institutional Bitcoin Adoption and ETFs: source_links missing"
-    ]
+    "timestamp": "2026-12-15T04:01:19.649374Z",
+    "search_result_count": 20,
+    "validation_error_count": 0,
+    "validation_failures": []
   }
 }
