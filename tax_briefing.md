@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-16 04:01
+# Tax Intelligence Briefing - 2026-12-16 10:01
 
-International tax policy throughout late 2026 continues to experience significant transformation driven by the ongoing operational rollout of the OECD's Pillar Two global minimum tax, escalating international trade tariffs and protectionist trade measures, and the fast-paced adoption of real-time e-invoicing mandates by revenue authorities worldwide. Governments across major economies and regional hubs like ASEAN are actively recalibrating statutory tax rates, exemptions, and compliance frameworks to protect foreign direct investment and manage global supply chain pressures.
+International tax policy throughout late 2026 continues to experience profound transformation driven by the operational rollout of the OECD's Pillar Two global minimum tax, active statutory rate recalibrations by major economies and trade blocs like ASEAN, escalating international trade tariffs, and the accelerated adoption of mandatory real-time e-invoicing networks.
