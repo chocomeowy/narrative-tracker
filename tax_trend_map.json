@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T22:01:58.294663Z",
-  "executive_briefing": "The 2026 global tax landscape remains defined by the maturation of the Pillar Two framework, which has effectively reached steady-state operationalization across major economies. While systemic corporate tax rate volatility has largely subsided, we are observing localized, sector-specific rate adjustments that challenge the narrative of total stabilization. Protectionist fiscal policy remains highly active, with international trade tariffs emerging as a primary, high-velocity tool for national economic management. Simultaneously, governments are shifting focus toward high-efficiency administrative enforcement, with mandatory e-invoicing and digital tracking systems evolving from technological pilots to essential pillars of modern revenue collection.",
+  "last_updated": "2026-12-18T04:01:57.009624Z",
+  "executive_briefing": "The 2026 global tax landscape remains defined by the maturation of the Pillar Two framework, which has effectively reached steady-state operationalization across major economies. While systemic corporate tax rate volatility has largely subsided, statutory rates have stabilized after a long-term decline. Protectionist fiscal policy remains highly active, with international trade tariffs continuing as a primary, high-velocity tool for national economic management. Simultaneously, governments are shifting focus toward high-efficiency administrative enforcement, with mandatory e-invoicing and digital tracking systems evolving into essential pillars of modern revenue collection.",
   "trends": [
     {
       "id": "global-minimum-corporate-tax-pillar-two-consolidation",
@@ -8,7 +8,7 @@
       "stage": "Peak Hype",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "The 15% global minimum tax is now an entrenched international standard, with widespread adoption providing a predictable compliance baseline for large MNEs.",
+      "summary": "The 15% global minimum tax is now an entrenched international standard, with widespread adoption across approximately 140 countries providing a predictable compliance baseline for large MNEs.",
       "evidence": [
         "OECD 2026 reports confirm the widespread legislative integration of the Pillar Two framework.",
         "Comprehensive documentation of MNE compliance requirements confirms the shift to operational reality."
@@ -34,7 +34,7 @@
         "source_risk": "low"
       },
       "confidence": 0.99,
-      "reasoning": "Pillar Two has transitioned from a high-stakes policy debate to a standardized administrative process with clear, consistent global adoption.",
+      "reasoning": "Pillar Two has successfully transitioned from a high-stakes policy debate to a standardized administrative process with clear, consistent global adoption.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -43,9 +43,7 @@
         "velocity_delta": 0,
         "previous_velocity": "Steady",
         "new_sources": [],
-        "dropped_sources": [
-          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide"
-        ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -55,92 +53,60 @@
       "stage": "Fatigue",
       "velocity": "Slow",
       "category": "Corporate Tax",
-      "summary": "While general stability prevails, targeted fiscal pressures have led a small subset of countries to initiate idiosyncratic rate hikes in 2026, though the broader trend toward aggressive global rate competition has stalled.",
+      "summary": "Statutory corporate income tax rates have remained stable between 2020 and 2026, arresting the long-term downward trend of the previous two decades, though general global rate competition has stalled.",
       "evidence": [
-        "OECD Corporate Tax Statistics 2026 show general rate stability, contrasting with isolated hikes in countries like Cyprus and Lithuania.",
-        "BDO reports highlight sector-specific increases, such as bank-specific rate hikes in Ukraine, confirming a move away from across-the-board changes."
+        "OECD Corporate Tax Statistics 2026 show general rate stability, arresting the long-term decline over the last two decades.",
+        "EY and KPMG guides confirm rates remain at levels well below historic averages without major volatile downward shifts."
       ],
-      "source_links": [],
-      "source_details": [],
+      "source_links": [
+        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+        "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+        "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+          "domain": "oecd.org",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+          "domain": "ey.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "domain": "kpmg.com",
+          "type": "secondary",
+          "published_date": "2026-07-01"
+        }
+      ],
       "source_quality": {
-        "total_sources": 0,
-        "primary_source_count": 0,
-        "secondary_source_count": 0,
+        "total_sources": 3,
+        "primary_source_count": 1,
+        "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
+        "has_primary_sources": true,
+        "source_risk": "low"
       },
-      "confidence": 0.92,
-      "reasoning": "The trend remains in the Fatigue stage as aggressive, broad-based rate adjustments have stopped, despite isolated fiscal policy tweaks.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "confidence": 0.93,
+      "reasoning": "The trend remains in the Fatigue stage as broad-based aggressive rate reductions have stopped, marking an era of structural stabilization.",
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Fatigue",
         "velocity_delta": 0,
         "previous_velocity": "Slow",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://goldsteinco.net/corporate-tax-rates-by-country-2026",
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report/statutory-corporate-income-tax-rates_ce84abb9.html"
+        "new_sources": [
+          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
         ],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "escalation-of-international-trade-tariffs",
-      "name": "Escalation of International Trade Tariffs",
-      "stage": "Peak Hype",
-      "velocity": "Fast",
-      "category": "Tariffs",
-      "summary": "Protectionist trade policy remains the primary lever for fiscal and industrial strategy, with continuous adjustments to tariff schedules impacting cross-border supply chain predictability.",
-      "evidence": [
-        "Near-daily updates to tariff schedules in the U.S. and globally underscore high regulatory friction.",
-        "Ongoing trade negotiations and dispute adjudications continue to drive market volatility."
-      ],
-      "source_links": [
-        "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
-        "https://www.reuters.com/business/tariffs"
-      ],
-      "source_details": [
-        {
-          "url": "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
-          "domain": "usitc.gov",
-          "type": "primary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.reuters.com/business/tariffs",
-          "domain": "reuters.com",
-          "type": "secondary",
-          "published_date": null
-        }
-      ],
-      "source_quality": {
-        "total_sources": 2,
-        "primary_source_count": 1,
-        "secondary_source_count": 1,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
-      },
-      "confidence": 0.97,
-      "reasoning": "Tariffs remain a high-velocity, dominant policy tool driven by ongoing geopolitical and economic protectionist strategies.",
-      "validation_flags": [],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Peak Hype",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://usacustomsclearance.com/import-tariffs-updates"
-        ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -150,40 +116,47 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "Governments are rapidly scaling mandatory, real-time structured e-invoicing systems (e.g., Peppol standards) to modernize indirect tax collection and minimize the VAT/GST gap.",
+      "summary": "Governments are rapidly scaling mandatory, real-time structured e-invoicing systems (such as Singapore's InvoiceNow and international Peppol standards) to modernize indirect tax collection.",
       "evidence": [
-        "Singapore\u2019s continued rollout of InvoiceNow mandates through 2031 sets a regional precedent.",
-        "Growing adoption of digital auditing tools by tax authorities to profile compliance risk automatically."
+        "Singapore's continued rollout of InvoiceNow mandates through 2031 sets a regional precedent for GST-registered businesses.",
+        "Global software integrations from SAP, Stripe, and Avalara highlight the mainstreaming of compliance-linked digital invoicing infrastructure."
       ],
       "source_links": [
-        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-        "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing"
+        "https://en.wikipedia.org/wiki/Electronic_invoicing",
+        "https://www.sap.com/resources/what-is-e-invoicing",
+        "https://stripe.com/resources/more/electronic-invoicing-101-a-quick-guide-for-businesses"
       ],
       "source_details": [
         {
-          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-          "domain": "iras.gov.sg",
-          "type": "primary",
+          "url": "https://en.wikipedia.org/wiki/Electronic_invoicing",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
           "published_date": null
         },
         {
-          "url": "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing",
-          "domain": "salesforce.com",
+          "url": "https://www.sap.com/resources/what-is-e-invoicing",
+          "domain": "sap.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://stripe.com/resources/more/electronic-invoicing-101-a-quick-guide-for-businesses",
+          "domain": "stripe.com",
           "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 2,
-        "primary_source_count": 1,
-        "secondary_source_count": 1,
-        "wikipedia_source_count": 0,
+        "total_sources": 3,
+        "primary_source_count": 0,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 1,
         "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
+        "has_primary_sources": false,
+        "source_risk": "medium"
       },
       "confidence": 0.98,
-      "reasoning": "This is a structural shift in tax administration. Rapid technological adoption and legislative mandates indicate this is firmly in the breakthrough phase.",
+      "reasoning": "Rapid technological adoption, clear legislative deadlines, and software standardizations prove this trend is firmly in the breakthrough phase.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -192,53 +165,45 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [
-          "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing"
+          "https://en.wikipedia.org/wiki/Electronic_invoicing",
+          "https://stripe.com/resources/more/electronic-invoicing-101-a-quick-guide-for-businesses",
+          "https://www.sap.com/resources/what-is-e-invoicing"
         ],
         "dropped_sources": [
-          "https://e-invoicing.org/singapore",
-          "https://www.cleartax.com/sg/en/e-invoicing-singapore"
+          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+          "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing"
         ],
         "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.1-flash-lite",
+    "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-17T22:01:58.294663Z",
-    "active_narratives": 4,
+    "timestamp": "2026-12-18T04:01:57.009624Z",
+    "active_narratives": 3,
     "validation": {
-      "accepted": 4,
+      "accepted": 3,
       "rejected": 0,
-      "validation_error_count": 4
+      "validation_error_count": 0
     },
     "run_health": {
-      "status": "warning",
-      "model": "gemini-3.1-flash-lite",
+      "status": "success",
+      "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-17T22:01:58.294663Z",
-      "search_result_count": 26,
-      "validation_error_count": 4,
-      "validation_failures": [
-        "Global Minimum Corporate Tax (Pillar Two) Consolidation: dropped invalid source URL '/go/v1/AWcXhHQR5agbayRbnAHHYjPNW50T0uXICT7CNHlig1t2gVDFNaUVq3e3vqzBpUMfPa-_wHCXMgs6QRonbPMVyiQYB8Bjes-SjwQDvyUABL-QnRCnVZfeRGJRNiDg5LZ89PjvpbbncnkuqaqW1oS9gRFHURplBSd92SO2yDnUp7cU5-AjR4pugXccG4OMxH59z-kblB1jonCCXSFYNJQj4mwy7ruJyKHGlN2RX7DUU2w2VooXIErL5jkgh_J1NWhEPUU51nMomzqcdwAi8zxMj99SAgQ75440ySBvCv67HLtqCSClXw4'",
-        "Corporate Statutory Tax Rate Stabilization: dropped invalid source URL '/go/v1/AQPwVtTSyo94ayRbYAEzYKU8DAH3rZ742Pu9SrklgJEto2Ma9cuFF04v9ipIBZ_Wa4A7IpNFPwTHJF1y-or8Z5UoXDey8d3OKrclQujYdq7_DP9lVfHBUdoPblQ9Zt40j5B12E7phPSGo38Kp2Ib73BM7LfPMSgPYP7VUhRAdL2rnfko7XCetW13T_LEG8F259GTUGO9bxIcOkpO8ur2uf73w1w3_IoAYnMKEITUGXGAVoUko3NdBrWv6XWzhr-DAA'",
-        "Corporate Statutory Tax Rate Stabilization: dropped invalid source URL '/go/v1/AQPwVtTSyo94ayRbYAEzYKU8DAH3rZ742Pu9Srklg_CEw6nPh0pFI4HCI4xRMS8rHdMeSj88_ZJjQ6SjAKYN7BU1Q3hkp3JTUpg-BqCSvYvrtO8XO2UNJaUguogux_n77M7H3v6BRgpl0QYvQnJKwBuQv3-VjO0FGank8_jiYD94uw-b-N-i3RhkD_8kIFH9QuRznaRMtxm7tobErWWbCdgaWk4Yy9RBzo6USj3jpjG-FGQpow0ZyxnlejyDeeF4Gnz5manvm18VDjVfbKH9IPYxra5prLOzld88eA4pgsRjpLt1mq3aCA'",
-        "Corporate Statutory Tax Rate Stabilization: source_links missing"
-      ]
+      "timestamp": "2026-12-18T04:01:57.009624Z",
+      "search_result_count": 30,
+      "validation_error_count": 0,
+      "validation_failures": []
     }
   },
   "run_health": {
-    "status": "warning",
-    "model": "gemini-3.1-flash-lite",
+    "status": "success",
+    "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-17T22:01:58.294663Z",
-    "search_result_count": 26,
-    "validation_error_count": 4,
-    "validation_failures": [
-      "Global Minimum Corporate Tax (Pillar Two) Consolidation: dropped invalid source URL '/go/v1/AWcXhHQR5agbayRbnAHHYjPNW50T0uXICT7CNHlig1t2gVDFNaUVq3e3vqzBpUMfPa-_wHCXMgs6QRonbPMVyiQYB8Bjes-SjwQDvyUABL-QnRCnVZfeRGJRNiDg5LZ89PjvpbbncnkuqaqW1oS9gRFHURplBSd92SO2yDnUp7cU5-AjR4pugXccG4OMxH59z-kblB1jonCCXSFYNJQj4mwy7ruJyKHGlN2RX7DUU2w2VooXIErL5jkgh_J1NWhEPUU51nMomzqcdwAi8zxMj99SAgQ75440ySBvCv67HLtqCSClXw4'",
-      "Corporate Statutory Tax Rate Stabilization: dropped invalid source URL '/go/v1/AQPwVtTSyo94ayRbYAEzYKU8DAH3rZ742Pu9SrklgJEto2Ma9cuFF04v9ipIBZ_Wa4A7IpNFPwTHJF1y-or8Z5UoXDey8d3OKrclQujYdq7_DP9lVfHBUdoPblQ9Zt40j5B12E7phPSGo38Kp2Ib73BM7LfPMSgPYP7VUhRAdL2rnfko7XCetW13T_LEG8F259GTUGO9bxIcOkpO8ur2uf73w1w3_IoAYnMKEITUGXGAVoUko3NdBrWv6XWzhr-DAA'",
-      "Corporate Statutory Tax Rate Stabilization: dropped invalid source URL '/go/v1/AQPwVtTSyo94ayRbYAEzYKU8DAH3rZ742Pu9Srklg_CEw6nPh0pFI4HCI4xRMS8rHdMeSj88_ZJjQ6SjAKYN7BU1Q3hkp3JTUpg-BqCSvYvrtO8XO2UNJaUguogux_n77M7H3v6BRgpl0QYvQnJKwBuQv3-VjO0FGank8_jiYD94uw-b-N-i3RhkD_8kIFH9QuRznaRMtxm7tobErWWbCdgaWk4Yy9RBzo6USj3jpjG-FGQpow0ZyxnlejyDeeF4Gnz5manvm18VDjVfbKH9IPYxra5prLOzld88eA4pgsRjpLt1mq3aCA'",
-      "Corporate Statutory Tax Rate Stabilization: source_links missing"
-    ]
+    "timestamp": "2026-12-18T04:01:57.009624Z",
+    "search_result_count": 30,
+    "validation_error_count": 0,
+    "validation_failures": []
   }
 }
