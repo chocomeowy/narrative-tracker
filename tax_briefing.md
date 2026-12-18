@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-18 16:01
+# Tax Intelligence Briefing - 2026-12-18 22:01
 
-The 2026 global tax landscape remains anchored by the systemic integration of the Pillar Two global minimum tax, alongside stable corporate statutory rates in key hubs like Singapore. Concurrently, national administrations continue aggressive digital enforcement through phased mandatory e-invoicing mandates, while protectionist fiscal measures and international trade tariffs escalate globally.
+The 2026 global tax environment continues to be shaped by the widespread consolidation of the Pillar Two global minimum tax and accelerated national digital enforcement via e-invoicing. Simultaneously, major economies are aggressively deploying import tariffs as strategic instruments of trade policy and industrial protectionism, heavily impacting cross-border corporate supply chains.
