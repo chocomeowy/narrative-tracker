@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-19 04:01
+# Tax Intelligence Briefing - 2026-12-19 10:01
 
-The 2026 global tax landscape is defined by the ongoing entrenchment of the Pillar Two global minimum tax, paired with aggressive tariff escalations by major economic powers. Concurrently, tax authorities worldwide continue to mandate real-time digital reporting and e-invoicing, while statutory corporate tax rates show signs of stabilization with localized upward adjustments in specific jurisdictions.
+The 2026 global tax landscape continues to be shaped by the entrenchment of the Pillar Two global minimum tax, ongoing aggressive tariff escalations, and the rapid worldwide deployment of mandatory e-invoicing and digital compliance frameworks.

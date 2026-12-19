@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T04:01:56.429101Z",
-  "executive_briefing": "The 2026 global tax landscape is defined by the ongoing entrenchment of the Pillar Two global minimum tax, paired with aggressive tariff escalations by major economic powers. Concurrently, tax authorities worldwide continue to mandate real-time digital reporting and e-invoicing, while statutory corporate tax rates show signs of stabilization with localized upward adjustments in specific jurisdictions.",
+  "last_updated": "2026-12-19T10:01:30.420246Z",
+  "executive_briefing": "The 2026 global tax landscape continues to be shaped by the entrenchment of the Pillar Two global minimum tax, ongoing aggressive tariff escalations, and the rapid worldwide deployment of mandatory e-invoicing and digital compliance frameworks.",
   "trends": [
     {
       "id": "global-minimum-corporate-tax-pillar-two-consolidation",
@@ -8,16 +8,24 @@
       "stage": "Peak Hype",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "The 15% global minimum tax framework is firmly established across approximately 140 jurisdictions, shifting multinational compliance focus to operational reporting readiness.",
+      "summary": "The 15% global minimum tax framework is firmly established across approximately 140 jurisdictions, shifting multinational compliance focus to operational reporting readiness and GloBE rules implementation.",
       "evidence": [
         "Pillar Two minimum effective tax rate legislation of 15% is codified globally across approximately 140 jurisdictions.",
-        "OECD and international advisory networks confirm continued cross-border compliance enforcement."
+        "OECD and international advisory networks confirm continued cross-border compliance enforcement and GloBE rules adoption."
       ],
       "source_links": [
+        "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
         "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
-        "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html"
+        "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
+        "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html"
       ],
       "source_details": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
+          "published_date": null
+        },
         {
           "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
           "domain": "pwc.com",
@@ -29,19 +37,25 @@
           "domain": "moodys.com",
           "type": "secondary",
           "published_date": null
+        },
+        {
+          "url": "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html",
+          "domain": "deloitte.com",
+          "type": "secondary",
+          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 2,
+        "total_sources": 4,
         "primary_source_count": 0,
-        "secondary_source_count": 2,
-        "wikipedia_source_count": 0,
+        "secondary_source_count": 3,
+        "wikipedia_source_count": 1,
         "blog_source_count": 0,
         "has_primary_sources": false,
         "source_risk": "medium"
       },
       "confidence": 0.99,
-      "reasoning": "Pillar Two remains fully institutionalized globally, holding steady in the Peak Hype stage.",
+      "reasoning": "Pillar Two remains fully institutionalized globally, holding steady in the Peak Hype stage as compliance operations scale.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -49,7 +63,10 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [],
+        "new_sources": [
+          "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+          "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html"
+        ],
         "dropped_sources": [],
         "summary_changed": true
       }
@@ -60,10 +77,10 @@
       "stage": "Fatigue",
       "velocity": "Slow",
       "category": "Corporate Tax",
-      "summary": "Statutory rates remain globally stable with minor localized adjustments, such as select nations raising rates or maintaining competitive plateaus like Singapore at 17%.",
+      "summary": "Statutory rates remain globally stable with minor localized adjustments, as select nations make targeted increases while overall global competition plateaus.",
       "evidence": [
-        "OECD Corporate Tax Statistics confirm statutory rates remain broadly stable.",
-        "Tax Foundation data indicates selective rate increases in 2026 across several jurisdictions."
+        "OECD Corporate Tax Statistics confirm statutory rates remain broadly stable across major jurisdictions.",
+        "Tax Foundation data indicates selective rate increases in 2026 across several jurisdictions like Cyprus and Lithuania."
       ],
       "source_links": [
         "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
@@ -118,20 +135,34 @@
         "Widespread adoption of the Peppol network framework drives interoperable digital compliance."
       ],
       "source_links": [
-        "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates"
+        "https://e-invoicing.org/singapore",
+        "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
       ],
       "source_details": [
         {
-          "url": "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
+          "url": "https://e-invoicing.org/singapore",
+          "domain": "e-invoicing.org",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "domain": "cleartax.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
           "domain": "iras.gov.sg",
           "type": "primary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 1,
+        "total_sources": 3,
         "primary_source_count": 1,
-        "secondary_source_count": 0,
+        "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": true,
@@ -146,9 +177,15 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [],
-        "summary_changed": true
+        "new_sources": [
+          "https://e-invoicing.org/singapore",
+          "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
+        ],
+        "dropped_sources": [
+          "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates"
+        ],
+        "summary_changed": false
       }
     },
     {
@@ -164,8 +201,7 @@
       ],
       "source_links": [
         "https://www.reuters.com/business/tariffs",
-        "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
-        "https://usacustomsclearance.com/import-tariffs-updates"
+        "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
       ],
       "source_details": [
         {
@@ -179,18 +215,12 @@
           "domain": "usitc.gov",
           "type": "primary",
           "published_date": null
-        },
-        {
-          "url": "https://usacustomsclearance.com/import-tariffs-updates",
-          "domain": "usacustomsclearance.com",
-          "type": "secondary",
-          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 3,
+        "total_sources": 2,
         "primary_source_count": 1,
-        "secondary_source_count": 2,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": true,
@@ -206,15 +236,17 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [],
-        "dropped_sources": [],
-        "summary_changed": true
+        "dropped_sources": [
+          "https://usacustomsclearance.com/import-tariffs-updates"
+        ],
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-19T04:01:56.429101Z",
+    "timestamp": "2026-12-19T10:01:30.420246Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -225,8 +257,8 @@
       "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-19T04:01:56.429101Z",
-      "search_result_count": 33,
+      "timestamp": "2026-12-19T10:01:30.420246Z",
+      "search_result_count": 23,
       "validation_error_count": 0,
       "validation_failures": []
     }
@@ -235,8 +267,8 @@
     "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-19T04:01:56.429101Z",
-    "search_result_count": 33,
+    "timestamp": "2026-12-19T10:01:30.420246Z",
+    "search_result_count": 23,
     "validation_error_count": 0,
     "validation_failures": []
   }
