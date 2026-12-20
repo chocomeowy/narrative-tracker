@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-19 22:01
+# Tax Intelligence Briefing - 2026-12-20 04:01
 
-The global tax landscape in 2026 is characterized by the ongoing institutionalization of the Pillar Two global minimum corporate tax across approximately 140 jurisdictions, stability in statutory corporate rates following years of decline, and accelerated modernization through mandatory e-invoicing and real-time digital tax enforcement like Singapore's phased GST InvoiceNow rollout.
+The global corporate tax landscape in 2026 continues to center on the operationalization of the Pillar Two 15% global minimum tax across approximately 140 jurisdictions. Meanwhile, OECD statistics show statutory corporate rates remain stable, halting previous decades of downward competition. Concurrently, tax authorities globally are doubling down on real-time compliance enforcement through automated mandates like Singapore's InvoiceNow e-invoicing framework, driving structural changes in corporate tax reporting and digital auditing.
