@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T16:01:37.816354Z",
-  "executive_briefing": "The 2026 tax landscape continues to be shaped by the global consolidation of the 15% Pillar Two minimum tax across nearly 140 jurisdictions, alongside rising protectionist tariff escalations. Simultaneously, national tax authorities are increasingly prioritizing digital enforcement mechanisms, with mandatory real-time e-invoicing becoming a cornerstone of tax compliance, particularly in Singapore and the broader APAC region.",
+  "last_updated": "2026-12-20T22:01:25.804348Z",
+  "executive_briefing": "The 2026 tax landscape continues to be heavily influenced by global implementation of the 15% Pillar Two corporate minimum tax, alongside surging protectionist trade policies and sweeping tariff proposals targeting major economic partners like China and the EU. Concurrently, national tax authorities are accelerating real-time digital enforcement models, marked by Singapore's comprehensive phasing of the GST InvoiceNow framework through 2031.",
   "trends": [
     {
       "id": "global-minimum-corporate-tax-pillar-two-consolidation",
@@ -8,9 +8,9 @@
       "stage": "Peak Hype",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "The 15% minimum effective tax rate remains firmly established as a global standard for large multinationals, with formal adoption spanning approximately 140 jurisdictions as tracked by recent OECD statistics.",
+      "summary": "The 15% minimum effective tax rate remains firmly established as a global standard for large multinationals, with formal adoption spanning approximately 140 jurisdictions.",
       "evidence": [
-        "OECD Corporate Tax Statistics 2026 data shows broad implementation across 146 jurisdictions.",
+        "OECD Corporate Tax Statistics data shows broad implementation across over 140 jurisdictions.",
         "Universal recognition of the 15% minimum effective tax rate on cross-border profits."
       ],
       "source_links": [
@@ -43,10 +43,7 @@
         "velocity_delta": 0,
         "previous_velocity": "Steady",
         "new_sources": [],
-        "dropped_sources": [
-          "https://globalinsightwire.com/corporate-tax-15-minimum-rate-by-2026",
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en/full-report/statutory-corporate-income-tax-rates_ce84abb9.html"
-        ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -56,15 +53,14 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "International Trade",
-      "summary": "Major global economies are actively deploying import tariffs and trade adjustments as critical levers of industrial policy, injecting significant volatility into international commerce.",
+      "summary": "Major global economies are actively deploying import tariffs and trade adjustments as critical levers of industrial policy, injecting significant volatility into international commerce with proposals reaching up to 40% for specific trade partners.",
       "evidence": [
-        "Recent presidential orders and announcements regarding sweeping import tariffs have increased uncertainty across global supply chains.",
-        "USITC and global trade tracking highlights ongoing adjustments to harmonized tariff schedules."
+        "New tariff proposals announced by the US targeting 14 trading partners including China and the EU.",
+        "Average effective tariff rates projected to settle around 15-18% amid ongoing trade adjustments."
       ],
       "source_links": [
         "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
-        "https://www.reuters.com/business/tariffs",
-        "https://usacustomsclearance.com/import-tariffs-updates"
+        "https://www.reuters.com/business/tariffs"
       ],
       "source_details": [
         {
@@ -78,25 +74,19 @@
           "domain": "reuters.com",
           "type": "secondary",
           "published_date": null
-        },
-        {
-          "url": "https://usacustomsclearance.com/import-tariffs-updates",
-          "domain": "usacustomsclearance.com",
-          "type": "secondary",
-          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 3,
+        "total_sources": 2,
         "primary_source_count": 1,
-        "secondary_source_count": 2,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": true,
         "source_risk": "low"
       },
-      "confidence": 0.95,
-      "reasoning": "Aggressive trade policy shifts and newly introduced import levies demonstrate rapid policy acceleration and high velocity.",
+      "confidence": 0.96,
+      "reasoning": "Aggressive trade policy shifts, proposed retaliatory measures, and newly introduced import levies demonstrate rapid policy acceleration.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -104,12 +94,10 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [
-          "https://usacustomsclearance.com/import-tariffs-updates",
-          "https://www.reuters.com/business/tariffs",
-          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
+        "new_sources": [],
+        "dropped_sources": [
+          "https://usacustomsclearance.com/import-tariffs-updates"
         ],
-        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -119,94 +107,53 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "Governments are accelerating real-time digital reporting requirements to curb VAT/GST gaps and enhance audit visibility, with Singapore's phased InvoiceNow framework serving as a benchmark model.",
+      "summary": "Governments are accelerating real-time digital reporting requirements to curb tax gaps and enhance audit visibility, with Singapore's phased GST InvoiceNow framework requiring full compliance by 2031.",
       "evidence": [
-        "Singapore's IRAS-mandated e-invoicing rollout extends to all GST-registered entities through 2031.",
+        "Singapore's IRAS-mandated e-invoicing rollout extends to all GST-registered entities in phases through 2031.",
         "Widespread international adoption of structured data invoicing standards to automate compliance."
       ],
       "source_links": [
-        "https://stripe.com/resources/more/electronic-invoicing-101-a-quick-guide-for-businesses"
+        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+        "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html"
       ],
       "source_details": [
         {
-          "url": "https://stripe.com/resources/more/electronic-invoicing-101-a-quick-guide-for-businesses",
-          "domain": "stripe.com",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+          "domain": "iras.gov.sg",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+          "domain": "avalara.com",
           "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 1,
-        "primary_source_count": 0,
+        "total_sources": 2,
+        "primary_source_count": 1,
         "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
+        "has_primary_sources": true,
+        "source_risk": "low"
       },
       "confidence": 0.98,
       "reasoning": "Legislative implementation is actively shifting from pilot initiatives to broad enterprise mandates across key markets.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing"
+        "new_sources": [
+          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
         ],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "corporate-statutory-rate-stasis",
-      "name": "Corporate Statutory Rate Stasis",
-      "stage": "Fatigue",
-      "velocity": "Slow",
-      "category": "Corporate Tax",
-      "summary": "Long-term downward competition in statutory corporate tax rates has largely plateaued, with major economies maintaining stable rates under OECD oversight.",
-      "evidence": [
-        "OECD 2026 statistics confirm rate stabilization with only localized adjustments among reporting jurisdictions.",
-        "Global tax guides highlight a widespread shift toward rate stability rather than competitive cuts."
-      ],
-      "source_links": [
-        "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide"
-      ],
-      "source_details": [
-        {
-          "url": "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
-          "domain": "ey.com",
-          "type": "secondary",
-          "published_date": null
-        }
-      ],
-      "source_quality": {
-        "total_sources": 1,
-        "primary_source_count": 0,
-        "secondary_source_count": 1,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
-      },
-      "confidence": 0.95,
-      "reasoning": "The trend has reached maturity where aggressive cuts are superseded by international minimum tax compliance.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Fatigue",
-        "velocity_delta": 0,
-        "previous_velocity": "Slow",
-        "new_sources": [],
         "dropped_sources": [
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+          "https://stripe.com/resources/more/electronic-invoicing-101-a-quick-guide-for-businesses"
         ],
         "summary_changed": true
       }
@@ -215,10 +162,10 @@
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-20T16:01:37.816354Z",
-    "active_narratives": 4,
+    "timestamp": "2026-12-20T22:01:25.804348Z",
+    "active_narratives": 3,
     "validation": {
-      "accepted": 4,
+      "accepted": 3,
       "rejected": 0,
       "validation_error_count": 0
     },
@@ -226,8 +173,8 @@
       "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-20T16:01:37.816354Z",
-      "search_result_count": 35,
+      "timestamp": "2026-12-20T22:01:25.804348Z",
+      "search_result_count": 25,
       "validation_error_count": 0,
       "validation_failures": []
     }
@@ -236,8 +183,8 @@
     "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-20T16:01:37.816354Z",
-    "search_result_count": 35,
+    "timestamp": "2026-12-20T22:01:25.804348Z",
+    "search_result_count": 25,
     "validation_error_count": 0,
     "validation_failures": []
   }
