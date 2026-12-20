@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-20 10:01
+# Tax Intelligence Briefing - 2026-12-20 16:01
 
-The 2026 tax landscape is defined by the rigid institutionalization of the 15% Pillar Two global minimum tax and a significant shift toward aggressive protectionist trade policy via international tariff escalations. While corporate statutory rates have largely reached a period of stasis, the focus of tax administrations has moved decisively toward the digital domain, with mandatory real-time e-invoicing becoming a cornerstone of tax compliance, particularly in the APAC region.
+The 2026 tax landscape continues to be shaped by the global consolidation of the 15% Pillar Two minimum tax across nearly 140 jurisdictions, alongside rising protectionist tariff escalations. Simultaneously, national tax authorities are increasingly prioritizing digital enforcement mechanisms, with mandatory real-time e-invoicing becoming a cornerstone of tax compliance, particularly in Singapore and the broader APAC region.
