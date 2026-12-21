@@ -1,3 +1,3 @@
-# Crypto Intelligence Briefing - 2026-12-20 22:01
+# Crypto Intelligence Briefing - 2026-12-21 04:01
 
 The cryptographic landscape in late 2026 continues to experience deep institutionalization driven by record-breaking Bitcoin ETF inflows, now surpassing $130 billion in assets under management. Meanwhile, regulatory clarity remains severely bottlenecked in the U.S. Senate where the Digital Asset Market Clarity Act faces persistent gridlock over stablecoin yield structures and agency jurisdictional boundaries. Technologically, however, the industry is witnessing a structural transformation: native cross-chain liquidity networks like THORChain are successfully enabling secure, trust-minimized swaps between Bitcoin and Ethereum without reliance on risky custodial wrappers.
