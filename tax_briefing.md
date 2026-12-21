@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-20 22:01
+# Tax Intelligence Briefing - 2026-12-21 04:01
 
-The 2026 tax landscape continues to be heavily influenced by global implementation of the 15% Pillar Two corporate minimum tax, alongside surging protectionist trade policies and sweeping tariff proposals targeting major economic partners like China and the EU. Concurrently, national tax authorities are accelerating real-time digital enforcement models, marked by Singapore's comprehensive phasing of the GST InvoiceNow framework through 2031.
+The 2026 tax environment is defined by the hardening of the Pillar Two global minimum tax as a structural baseline and a significant escalation in protectionist trade policy via aggressive tariff usage. Simultaneously, tax administrations are moving toward permanent digital integration; Singapore’s mandatory GST InvoiceNow framework serves as a leading model for the shift from voluntary digital adoption to systemic, real-time enforcement of tax compliance across global business networks.
