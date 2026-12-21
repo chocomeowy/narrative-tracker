@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-21 10:02
+# Tax Intelligence Briefing - 2026-12-21 16:02
 
-The global tax landscape in late 2026 is characterized by the continued entrenchment of the Pillar Two global minimum tax standard across 146 jurisdictions, alongside active implementation and adjustment of protectionist tariffs on major trading partners by leading economies. Concurrently, tax authorities globally are doubling down on real-time digital enforcement mechanisms, accelerating the shift toward mandatory e-invoicing and transactional reporting frameworks.
+The global tax landscape in late 2026 is marked by the solidified implementation of the Pillar Two global minimum tax, with 146 jurisdictions aligned. Simultaneously, a significant surge in protectionist tariffs by major economies, particularly targeting key trade partners, is escalating trade tensions. Tax authorities are also accelerating the adoption of mandatory e-invoicing and real-time digital reporting, driven by a global push for enhanced transactional visibility and enforcement.
