@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T04:01:10.852027Z",
-  "executive_briefing": "The 2026 tax environment is defined by the hardening of the Pillar Two global minimum tax as a structural baseline and a significant escalation in protectionist trade policy via aggressive tariff usage. Simultaneously, tax administrations are moving toward permanent digital integration; Singapore\u2019s mandatory GST InvoiceNow framework serves as a leading model for the shift from voluntary digital adoption to systemic, real-time enforcement of tax compliance across global business networks.",
+  "last_updated": "2026-12-21T10:02:43.275329Z",
+  "executive_briefing": "The global tax landscape in late 2026 is characterized by the continued entrenchment of the Pillar Two global minimum tax standard across 146 jurisdictions, alongside active implementation and adjustment of protectionist tariffs on major trading partners by leading economies. Concurrently, tax authorities globally are doubling down on real-time digital enforcement mechanisms, accelerating the shift toward mandatory e-invoicing and transactional reporting frameworks.",
   "trends": [
     {
       "id": "global-minimum-corporate-tax-pillar-two-consolidation",
@@ -8,13 +8,15 @@
       "stage": "Peak Hype",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "The 15% global minimum tax is now the settled international standard, with widespread legislative adoption across 146 jurisdictions as of mid-2026.",
+      "summary": "The 15% global minimum tax remains the definitive international baseline, with continuous legislative adjustments and alignment across 146 participating jurisdictions worldwide.",
       "evidence": [
-        "2026 OECD Corporate Tax Statistics confirm 146 jurisdictions are aligned with the new standard.",
-        "Statutory rate variations continue to persist at the national level, but the effective 15% floor acts as a global binding constraint."
+        "OECD 2026 Corporate Tax Statistics confirm 146 jurisdictions aligned with the Pillar Two framework.",
+        "Ongoing global tracking by major advisory firms shows widespread adoption of Qualified Domestic Minimum Top-up Taxes (QDMTTs)."
       ],
       "source_links": [
-        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+        "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+        "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate"
       ],
       "source_details": [
         {
@@ -22,19 +24,31 @@
           "domain": "oecd.org",
           "type": "primary",
           "published_date": null
+        },
+        {
+          "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+          "domain": "pwc.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
+          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 1,
+        "total_sources": 3,
         "primary_source_count": 1,
-        "secondary_source_count": 0,
-        "wikipedia_source_count": 0,
+        "secondary_source_count": 1,
+        "wikipedia_source_count": 1,
         "blog_source_count": 0,
         "has_primary_sources": true,
         "source_risk": "low"
       },
       "confidence": 0.99,
-      "reasoning": "The framework has transitioned from a policy initiative to an operational reality for nearly all major global economies, stabilizing at the peak of the policy cycle.",
+      "reasoning": "The policy has fully shifted from negotiation to universal operational reality, remaining stable at the peak stage of implementation.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -42,7 +56,10 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [],
+        "new_sources": [
+          "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
+        ],
         "dropped_sources": [],
         "summary_changed": true
       }
@@ -53,10 +70,10 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "International Trade",
-      "summary": "Major economies are increasingly weaponizing import tariffs to reshape industrial policy, with proposed rates reaching up to 40% for strategic trade partners.",
+      "summary": "Major economies are actively deploying and revising aggressive Section 301 tariffs and import duties targeting key trade partners like China, the EU, and North American neighbors.",
       "evidence": [
-        "New Section 301 tariff proposals targeting 14 trading partners, including the EU and China.",
-        "Ongoing volatility in trade relations with North American and Asian counterparts regarding upcoming tariff enforcement dates."
+        "Proposed Section 301 tariffs covering 14 global trading partners with rates scaling up to 40%.",
+        "Ongoing diplomatic and executive negotiations regarding tariff implementation schedules and deadline postponements."
       ],
       "source_links": [
         "https://www.bbc.com/news/articles/c5y2w2w4z19o",
@@ -86,7 +103,7 @@
         "source_risk": "medium"
       },
       "confidence": 0.96,
-      "reasoning": "The velocity remains high due to active, ongoing legislative and executive branch efforts to impose new import levies, moving from announcement to implementation phase.",
+      "reasoning": "High velocity is maintained as administrations actively announce, adjust, and implement punitive trade measures and retaliatory levies.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -94,14 +111,8 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [
-          "https://www.bbc.com/news/articles/c5y2w2w4z19o",
-          "https://www.theguardian.com/business/2026/dec/20/trump-tariffs-trade-partners-china-eu"
-        ],
-        "dropped_sources": [
-          "https://www.reuters.com/business/tariffs",
-          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
-        ],
+        "new_sources": [],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -111,15 +122,15 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "National tax authorities are formalizing real-time digital reporting. Singapore\u2019s InvoiceNow framework, grounded in Peppol standards, exemplifies the global trend toward mandatory structured data transmission to reduce tax gaps.",
+      "summary": "Revenue authorities worldwide are expanding transactional visibility through mandatory structured data invoicing and real-time reporting initiatives like Singapore's InvoiceNow.",
       "evidence": [
-        "Singapore has moved to full-scale rollout of the GST InvoiceNow mandate, with compliance requirements extending through 2031.",
-        "Broad international adoption of Peppol-based structured data invoicing to enable automated audit and reporting."
+        "Singapore's rollout of the GST InvoiceNow requirement continuing its phased compliance timeline through 2031.",
+        "Broad international migration toward Peppol-compatible electronic invoicing frameworks to streamline audits."
       ],
       "source_links": [
         "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
         "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-        "https://www.cleartax.com/sg/en/e-invoicing-singapore"
+        "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing"
       ],
       "source_details": [
         {
@@ -135,8 +146,8 @@
           "published_date": null
         },
         {
-          "url": "https://www.cleartax.com/sg/en/e-invoicing-singapore",
-          "domain": "cleartax.com",
+          "url": "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing",
+          "domain": "salesforce.com",
           "type": "secondary",
           "published_date": null
         }
@@ -151,7 +162,7 @@
         "source_risk": "low"
       },
       "confidence": 0.98,
-      "reasoning": "Legislative mandates are moving rapidly from pilot programs to universal requirements for GST-registered entities, indicating a breakthrough into mainstream compliance.",
+      "reasoning": "Adoption is rapidly crossing from voluntary pilot programs to mandatory operational standards for commercial enterprises.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -160,17 +171,19 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [
+          "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing"
+        ],
+        "dropped_sources": [
           "https://www.cleartax.com/sg/en/e-invoicing-singapore"
         ],
-        "dropped_sources": [],
         "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.1-flash-lite",
+    "agent": "gemini-2.5-flash",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-21T04:01:10.852027Z",
+    "timestamp": "2026-12-21T10:02:43.275329Z",
     "active_narratives": 3,
     "validation": {
       "accepted": 3,
@@ -179,20 +192,20 @@
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-2.5-flash",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-21T04:01:10.852027Z",
-      "search_result_count": 31,
+      "timestamp": "2026-12-21T10:02:43.275329Z",
+      "search_result_count": 30,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-2.5-flash",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-21T04:01:10.852027Z",
-    "search_result_count": 31,
+    "timestamp": "2026-12-21T10:02:43.275329Z",
+    "search_result_count": 30,
     "validation_error_count": 0,
     "validation_failures": []
   }
