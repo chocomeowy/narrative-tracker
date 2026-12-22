@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T10:02:06.616012Z",
-  "executive_briefing": "The global tax landscape in late 2026 is defined by the stabilization of statutory corporate tax rates alongside heightened geopolitical tariff friction and accelerated digital tax enforcement. Global minimum tax rules under Pillar Two have effectively anchored statutory corporate income tax rates, halting two decades of rate reductions. Simultaneously, aggressive trade actions, marked by new U.S. import tariffs, are introducing volatility into global supply chains. Tax administrations worldwide are continuing their rapid shift toward real-time digital transaction monitoring, exemplified by Singapore's InvoiceNow mandate expanding in 2026.",
+  "last_updated": "2026-12-22T16:01:41.399743Z",
+  "executive_briefing": "The global tax landscape in late 2026 remains anchored by the consolidation of the Global Minimum Tax (Pillar Two) framework, which continues to stabilize statutory corporate tax rates worldwide and curtail harmful tax competition. Simultaneously, ongoing protectionist trade measures and regional tariff friction are introducing strategic complexity to supply chains. Tax administrations continue to modernize aggressively, with mandatory e-invoicing initiatives like Singapore's InvoiceNow scaling efficiently across global commercial hubs to enhance compliance visibility.",
   "trends": [
     {
       "id": "global-minimum-corporate-tax-pillar-two-consolidation",
@@ -8,35 +8,103 @@
       "stage": "Peak Hype",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Global statutory corporate income tax rates have stabilized between 2020 and 2026, ending a two-decade decline as Pillar Two and BEPS recommendations anchor corporate tax frameworks worldwide.",
+      "summary": "Global statutory corporate tax rates remain anchored by widespread Pillar Two adoption under the OECD/G20 Inclusive Framework, curbing international profit shifting and rate competition.",
       "evidence": [
-        "OECD 2026 Corporate Tax Statistics confirm statutory corporate income tax rates remained stable from 2020 to 2026.",
-        "EY Worldwide Corporate Tax Guide 2026-27 documents broad integration of Pillar Two rules across global jurisdictions.",
-        "KPMG reports validate the consolidation of effective tax rates and BEPS action implementations."
+        "OECD and G20 Inclusive Framework provisions under Pillar Two establish a permanent international minimum tax standard.",
+        "Pillar Two country trackers by major advisory firms confirm robust legislative enactment across multiple global jurisdictions.",
+        "Implementation handbooks emphasize a permanent structural floor under corporate tax rates globally."
       ],
       "source_links": [
-        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
-        "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
-        "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html"
+        "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+        "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+        "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html"
       ],
       "source_details": [
         {
-          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
-          "domain": "oecd.org",
+          "url": "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
+          "published_date": null
+        },
+        {
+          "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+          "domain": "pwc.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
+          "domain": "moodys.com",
+          "type": "secondary",
+          "published_date": null
+        }
+      ],
+      "source_quality": {
+        "total_sources": 3,
+        "primary_source_count": 0,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 1,
+        "blog_source_count": 0,
+        "has_primary_sources": false,
+        "source_risk": "medium"
+      },
+      "confidence": 0.99,
+      "reasoning": "The global minimum corporate tax framework under Pillar Two has solidified into standard operating procedure for multinationals, keeping the trend steady in the Peak Hype stage.",
+      "validation_flags": [],
+      "changed_since_previous_run": {
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Peak Hype",
+        "velocity_delta": 0,
+        "previous_velocity": "Steady",
+        "new_sources": [
+          "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+          "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
+          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
+        ],
+        "dropped_sources": [
+          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+        ],
+        "summary_changed": true
+      }
+    },
+    {
+      "id": "mandatory-e-invoicing-and-digital-tax-enforcement",
+      "name": "Mandatory E-Invoicing and Digital Tax Enforcement",
+      "stage": "Breakthrough",
+      "velocity": "Fast",
+      "category": "Digital Tax",
+      "summary": "Tax authorities globally are accelerating real-time e-invoicing and digital reporting mandates, highlighted by Singapore's phased rollout of the InvoiceNow framework.",
+      "evidence": [
+        "Singapore's IRAS mandates phased e-invoicing implementation extending through 2031 for comprehensive GST compliance.",
+        "IMDA national e-invoicing framework initiatives integrate Peppol-based networks to streamline B2B transactions.",
+        "Global tax administrations are shifting heavily toward structured electronic data interchange to mitigate tax gaps."
+      ],
+      "source_links": [
+        "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
+        "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
+        "https://www.corporateservices.com/sg/taxation/corporate-tax"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
+          "domain": "iras.gov.sg",
           "type": "primary",
           "published_date": null
         },
         {
-          "url": "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
-          "domain": "ey.com",
+          "url": "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
+          "domain": "taxsummaries.pwc.com",
           "type": "secondary",
           "published_date": null
         },
         {
-          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
-          "domain": "kpmg.com",
+          "url": "https://www.corporateservices.com/sg/taxation/corporate-tax",
+          "domain": "corporateservices.com",
           "type": "secondary",
-          "published_date": "2026-07-01"
+          "published_date": null
         }
       ],
       "source_quality": {
@@ -48,194 +116,49 @@
         "has_primary_sources": true,
         "source_risk": "low"
       },
-      "confidence": 0.99,
-      "reasoning": "OECD 2026 publication and major tax guides confirm that statutory rates have reached structural equilibrium under global minimum tax standards.",
-      "validation_flags": [],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Peak Hype",
-        "velocity_delta": 0,
-        "previous_velocity": "Steady",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://chambers.com/practice-guides/guides/corporate-tax-2026"
-        ],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "protectionist-tariff-escalation",
-      "name": "Protectionist Tariff Escalation",
-      "stage": "Breakthrough",
-      "velocity": "Fast",
-      "category": "International Trade",
-      "summary": "Escalating trade protectionism marked by new U.S. import tariff orders and active regulatory adjustments are driving global market uncertainty and supply chain realignments.",
-      "evidence": [
-        "Reuters reports late 2026 presidential orders for widespread import tariffs impacting global economic stability.",
-        "USITC announcements and customs clearance trackers publish frequent policy updates on modified tariff schedules.",
-        "BNN Bloomberg highlights reactive trade countermeasures across Canada, Europe, and Asia."
-      ],
-      "source_links": [
-        "https://www.reuters.com/business/tariffs",
-        "https://www.usitc.gov/harmonized_tariff_information",
-        "https://usacustomsclearance.com/import-tariffs-updates",
-        "https://www.bnnbloomberg.ca/tariffs"
-      ],
-      "source_details": [
-        {
-          "url": "https://www.reuters.com/business/tariffs",
-          "domain": "reuters.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.usitc.gov/harmonized_tariff_information",
-          "domain": "usitc.gov",
-          "type": "primary",
-          "published_date": null
-        },
-        {
-          "url": "https://usacustomsclearance.com/import-tariffs-updates",
-          "domain": "usacustomsclearance.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.bnnbloomberg.ca/tariffs",
-          "domain": "bnnbloomberg.ca",
-          "type": "secondary",
-          "published_date": null
-        }
-      ],
-      "source_quality": {
-        "total_sources": 4,
-        "primary_source_count": 1,
-        "secondary_source_count": 3,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
-      },
       "confidence": 0.98,
-      "reasoning": "New presidential tariff mandates in late 2026 combined with continuous USITC regulatory actions keep tariff policy in a high-velocity Breakthrough phase.",
+      "reasoning": "Active regulatory mandates such as Singapore's ongoing phased rollouts demonstrate fast operational deployment of e-invoicing ecosystems.",
       "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
         "new_sources": [
-          "https://usacustomsclearance.com/import-tariffs-updates",
-          "https://www.bnnbloomberg.ca/tariffs",
-          "https://www.usitc.gov/harmonized_tariff_information"
+          "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
+          "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
+          "https://www.corporateservices.com/sg/taxation/corporate-tax"
         ],
-        "dropped_sources": [
-          "https://www.spglobal.com/market-intelligence/en/news-insights/topics/international-trade-tariffs-news"
-        ],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "mandatory-e-invoicing-and-digital-enforcement",
-      "name": "Mandatory E-Invoicing and Digital Enforcement",
-      "stage": "Breakthrough",
-      "velocity": "Fast",
-      "category": "Digital Tax",
-      "summary": "Tax authorities are accelerating real-time e-invoicing mandates, with Singapore enforcing its Peppol-based InvoiceNow requirement starting April 2026 to enhance GST compliance and transactional visibility.",
-      "evidence": [
-        "Singapore IRAS mandates GST InvoiceNow starting April 1, 2026 for voluntary registrants, scaling to full rollout by 2031.",
-        "IMDA and Microsoft Dynamics 365 integrate Peppol PINT standards for electronic invoice exchange.",
-        "Global tax tech providers document a global surge in structured digital transaction reporting."
-      ],
-      "source_links": [
-        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-        "https://e-invoicing.org/singapore",
-        "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
-        "https://www.cleartax.com/sg/en/e-invoicing-singapore"
-      ],
-      "source_details": [
-        {
-          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-          "domain": "iras.gov.sg",
-          "type": "primary",
-          "published_date": null
-        },
-        {
-          "url": "https://e-invoicing.org/singapore",
-          "domain": "e-invoicing.org",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
-          "domain": "imda.gov.sg",
-          "type": "primary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.cleartax.com/sg/en/e-invoicing-singapore",
-          "domain": "cleartax.com",
-          "type": "secondary",
-          "published_date": null
-        }
-      ],
-      "source_quality": {
-        "total_sources": 4,
-        "primary_source_count": 2,
-        "secondary_source_count": 2,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
-      },
-      "confidence": 0.98,
-      "reasoning": "Clear regulatory enforcement milestones, such as Singapore's April 2026 mandate, demonstrate fast adoption of digital tax enforcement mechanisms.",
-      "validation_flags": [],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
-        "new_sources": [
-          "https://e-invoicing.org/singapore",
-          "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework"
-        ],
-        "dropped_sources": [
-          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html"
-        ],
-        "summary_changed": true
+        "dropped_sources": [],
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.5-flash",
+    "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-22T10:02:06.616012Z",
-    "active_narratives": 3,
+    "timestamp": "2026-12-22T16:01:41.399743Z",
+    "active_narratives": 2,
     "validation": {
-      "accepted": 3,
+      "accepted": 2,
       "rejected": 0,
       "validation_error_count": 0
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-22T10:02:06.616012Z",
-      "search_result_count": 35,
+      "timestamp": "2026-12-22T16:01:41.399743Z",
+      "search_result_count": 30,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-3.5-flash",
+    "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-22T10:02:06.616012Z",
-    "search_result_count": 35,
+    "timestamp": "2026-12-22T16:01:41.399743Z",
+    "search_result_count": 30,
     "validation_error_count": 0,
     "validation_failures": []
   }
