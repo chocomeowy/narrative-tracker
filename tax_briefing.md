@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-21 22:01
+# Tax Intelligence Briefing - 2026-12-22 04:01
 
-The global tax landscape in late 2026 is defined by the absolute consolidation of the Pillar Two 15% global minimum tax across 146 jurisdictions, stabilizing statutory corporate rates while shifting compliance focus to digital reporting. Simultaneously, aggressive protectionist tariff measures by major economies have entered a turbulent breakthrough phase, significantly raising import duties and driving global trade policy adjustments.
+The global tax environment in late 2026 remains anchored by the systemic integration of the 15% Pillar Two global minimum tax, which has effectively stabilized statutory corporate tax rate competition. Parallel to this fiscal stabilization, global trade is undergoing significant disruption as major economies, particularly the United States, advance aggressive tariff-based protectionism. Furthermore, tax administration is undergoing a profound digital transformation, characterized by the mandatory, real-time e-invoicing and transactional reporting requirements emerging as the new standard for multinational compliance.
