@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T22:01:48.954542Z",
-  "executive_briefing": "The digital asset ecosystem in late 2026 continues to experience deep structural maturation, defined by institutional anchor assets and the expansion of trustless multi-chain connectivity. While the stalled Digital Asset Market Clarity Act has introduced temporary statutory friction in the U.S. Senate, developer focus has decisively shifted toward programmatic, non-custodial solutions. Simultaneously, native cross-chain liquidity frameworks bridging Bitcoin and Ethereum environments are replacing legacy wrapped architectures, allowing predictable and secure smart contract deployment across distinct tier-1 ecosystems.",
+  "last_updated": "2026-12-23T04:01:30.931966Z",
+  "executive_briefing": "The digital asset landscape continues to undergo profound structural maturation, emphasizing institutional anchor assets and trustless multi-chain connectivity between Bitcoin and Ethereum ecosystems. While ongoing regulatory hurdles create friction, developer focus has decisively shifted toward programmatic, non-custodial solutions and native cross-chain liquidity frameworks, facilitating predictable and secure smart contract deployments across distinct tier-1 environments.",
   "trends": [
     {
       "id": "bitcoin-institutional-adoption-via-spot-etfs-treasuries",
@@ -51,7 +51,7 @@
         "previous_velocity": "High",
         "new_sources": [],
         "dropped_sources": [],
-        "summary_changed": true
+        "summary_changed": false
       }
     },
     {
@@ -62,7 +62,7 @@
       "category": "Regulation",
       "summary": "U.S. statutory initiatives to establish a definitive regulatory framework for digital assets remain stalled following procedural setbacks and cloture defeat in the Senate.",
       "evidence": [
-        "The Senate failed to advance the Digital Asset Market Clarity Act (H.R. 3633), delaying federal market structure rules.",
+        "The Senate failed to advance the Digital Asset Market Clarity Act, delaying federal market structure rules.",
         "Regulatory ambiguity persists, driving developer activity toward decentralized, trust-minimized protocol layers."
       ],
       "source_links": [
@@ -103,7 +103,7 @@
         "previous_velocity": "Low",
         "new_sources": [],
         "dropped_sources": [],
-        "summary_changed": true
+        "summary_changed": false
       }
     },
     {
@@ -114,13 +114,12 @@
       "category": "DeFi Infrastructure",
       "summary": "DeFi and protocol architecture are rapidly shifting toward non-custodial cross-chain execution between Bitcoin and Ethereum ecosystems, utilizing native pools and deterministic contracts.",
       "evidence": [
-        "Protocols like THORChain execute trustless swaps between BTC and ETH without relying on centralized wrapped tokens.",
+        "Protocols execute trustless swaps between BTC and ETH without relying on centralized wrapped tokens.",
         "Deterministic execution environments allow secure, audit-friendly smart contract logic built natively around multi-chain liquidity layers."
       ],
       "source_links": [
         "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance",
-        "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi",
-        "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps"
+        "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi"
       ],
       "source_details": [
         {
@@ -134,18 +133,12 @@
           "domain": "bitunix.com",
           "type": "secondary",
           "published_date": null
-        },
-        {
-          "url": "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps",
-          "domain": "gate.com",
-          "type": "secondary",
-          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 3,
+        "total_sources": 2,
         "primary_source_count": 0,
-        "secondary_source_count": 2,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 1,
         "blog_source_count": 0,
         "has_primary_sources": false,
@@ -160,43 +153,93 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [
-          "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance"
-        ],
+        "new_sources": [],
         "dropped_sources": [
-          "https://ethereum.org/bridges"
+          "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps"
         ],
-        "summary_changed": true
+        "summary_changed": false
+      }
+    },
+    {
+      "id": "ethereum-ecosystem-and-layered-scaling",
+      "name": "Ethereum Ecosystem and Layered Scaling",
+      "stage": "Breakthrough",
+      "velocity": "High",
+      "category": "Layer 2",
+      "summary": "Ethereum maintains its position as the premier decentralized platform for resilient apps and infrastructure, supported by active price action, market capitalization depth, and continuous L2 scaling advancements.",
+      "evidence": [
+        "Ethereum maintains high market capitalization and significant daily trading volumes across major exchanges.",
+        "Developer activity remains robust around proof-of-stake validation and decentralized application hosting."
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Ethereum"
+      ],
+      "source_details": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ethereum",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
+          "published_date": null
+        }
+      ],
+      "source_quality": {
+        "total_sources": 1,
+        "primary_source_count": 0,
+        "secondary_source_count": 0,
+        "wikipedia_source_count": 1,
+        "blog_source_count": 0,
+        "has_primary_sources": false,
+        "source_risk": "high"
+      },
+      "confidence": 0.95,
+      "reasoning": "Consistent market depth and foundational adoption support Ethereum's ongoing breakthrough status.",
+      "validation_flags": [
+        "weak_source_support",
+        "wikipedia_only"
+      ],
+      "changed_since_previous_run": {
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [
+          "https://en.wikipedia.org/wiki/Ethereum"
+        ],
+        "dropped_sources": [],
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-22T22:01:48.954542Z",
-    "active_narratives": 3,
+    "timestamp": "2026-12-23T04:01:30.931966Z",
+    "active_narratives": 4,
     "validation": {
-      "accepted": 3,
+      "accepted": 4,
       "rejected": 0,
-      "validation_error_count": 0
+      "validation_error_count": 1
     },
     "run_health": {
-      "status": "success",
+      "status": "warning",
       "model": "gemini-3.5-flash-lite",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-22T22:01:48.954542Z",
-      "search_result_count": 15,
-      "validation_error_count": 0,
-      "validation_failures": []
+      "timestamp": "2026-12-23T04:01:30.931966Z",
+      "search_result_count": 5,
+      "validation_error_count": 1,
+      "validation_failures": [
+        "Ethereum Ecosystem and Layered Scaling: dropped invalid source URL '/go/v1/AczKHT6uo-B3aytHfAEE6tZwoFxjY5-_OdZBtan5g6JPKSU0cYl8QjOPFKJ1p8SEwhG3rGDBwUF0XM_sREnqiC9qySn6OC29QUFkK-6CiykUn_2N2UTfGJWNZ1DbUQOT-eUS40PkHCbtq8SETA7GXFa8BLwG4umL917dhIqz8jW-1Cpopo_fW062Zprs0EuMC5GN2yt01RwSDQ'"
+      ]
     }
   },
   "run_health": {
-    "status": "success",
+    "status": "warning",
     "model": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-22T22:01:48.954542Z",
-    "search_result_count": 15,
-    "validation_error_count": 0,
-    "validation_failures": []
+    "timestamp": "2026-12-23T04:01:30.931966Z",
+    "search_result_count": 5,
+    "validation_error_count": 1,
+    "validation_failures": [
+      "Ethereum Ecosystem and Layered Scaling: dropped invalid source URL '/go/v1/AczKHT6uo-B3aytHfAEE6tZwoFxjY5-_OdZBtan5g6JPKSU0cYl8QjOPFKJ1p8SEwhG3rGDBwUF0XM_sREnqiC9qySn6OC29QUFkK-6CiykUn_2N2UTfGJWNZ1DbUQOT-eUS40PkHCbtq8SETA7GXFa8BLwG4umL917dhIqz8jW-1Cpopo_fW062Zprs0EuMC5GN2yt01RwSDQ'"
+    ]
   }
 }
