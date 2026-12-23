@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T16:01:31.232606Z",
-  "executive_briefing": "The global tax landscape in late 2026 is undergoing a paradigm shift characterized by the abrupt withdrawal of the United States from OECD Pillar One and Pillar Two agreements, fundamentally fracturing the previously normalized global minimum tax framework. While the 20-year downward trend in statutory corporate income tax rates has finally arrested, the environment has shifted from cooperative multilateralism to aggressive protectionism. This is evidenced by a surge in bilateral tariff negotiations and retaliatory tax threats. Simultaneously, digital administration continues its steady march, with Singapore's mandatory e-invoicing framework (2025-2031) providing a technical blueprint for real-time compliance amidst this geopolitical volatility.",
+  "last_updated": "2026-12-23T22:01:40.362654Z",
+  "executive_briefing": "The global tax and trade landscape in late 2026 is defined by extreme friction between multilateral tax agreements and aggressive bilateral protectionism. The U.S. withdrawal from OECD Pillar One and Pillar Two frameworks has destabilized the uniform 15% global minimum tax consensus, leading to fragmentation and rising trade hostilities. Concurrently, aggressive protectionist tariff expansions, such as ongoing Section 301 proposals and reciprocal duties, are reshaping global supply chains and putting intense diplomatic pressure on trade partners. Conversely, digital tax administration continues to advance steadily, exemplified by Singapore's multi-year phased rollout of mandatory Peppol-based e-invoicing through InvoiceNow, enforcing real-time compliance amidst heightened geopolitical and regulatory volatility.",
   "trends": [
     {
       "id": "pillar-two-fragmentation-and-us-withdrawal",
@@ -14,58 +14,73 @@
         "Threat of retaliatory taxes via tariffs or tax rate changes in response to US policy shifts."
       ],
       "source_links": [
-        "https://chambers.com/practice-guides/guides/corporate-tax"
+        "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+        "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+        "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html"
       ],
       "source_details": [
         {
-          "url": "https://chambers.com/practice-guides/guides/corporate-tax",
-          "domain": "chambers.com",
+          "url": "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
+          "published_date": null
+        },
+        {
+          "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+          "domain": "pwc.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
+          "domain": "moodys.com",
           "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 1,
+        "total_sources": 3,
         "primary_source_count": 0,
-        "secondary_source_count": 1,
-        "wikipedia_source_count": 0,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 1,
         "blog_source_count": 0,
         "has_primary_sources": false,
-        "source_risk": "high"
+        "source_risk": "medium"
       },
       "confidence": 0.92,
-      "reasoning": "The trend shifted from Peak Hype to Fatigue due to the sudden collapse of the unified global framework following the US exit, as reported in major legal practice guides.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "reasoning": "The trend remains in the Fatigue stage due to the continued fracture and friction in global minimum tax adoption caused by major power withdrawals.",
+      "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Fatigue",
+        "velocity_delta": 0,
+        "previous_velocity": "Fast",
         "new_sources": [
+          "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
+          "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
+          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
+        ],
+        "dropped_sources": [
           "https://chambers.com/practice-guides/guides/corporate-tax"
         ],
-        "dropped_sources": [],
         "summary_changed": false
       }
     },
     {
       "id": "protectionist-tariff-expansion",
       "name": "Protectionist Tariff Expansion",
-      "stage": "Breakthrough",
+      "stage": "Peak Hype",
       "velocity": "Fast",
       "category": "International Trade",
-      "summary": "Aggressive trade policies and new import tariffs are being used as primary tools for diplomatic and economic leverage, particularly by the U.S. government, impacting global supply chain costs.",
+      "summary": "Aggressive trade policies and new import tariffs are being utilized as primary instruments for diplomatic and economic leverage, significantly impacting global supply chains and trade negotiations.",
       "evidence": [
-        "U.S. government implementation of numerous new tariffs and trade policies in late 2026.",
-        "High-level pressure on trading partners like South Korea regarding trade gaps and troop costs.",
-        "Significant impacts on the cost of goods due to 2026 tariff updates."
+        "U.S. government implementation of fresh Section 301 tariffs and trade policy updates.",
+        "Average effective tariff rates settling higher, accompanied by ongoing court challenges and trade deals."
       ],
       "source_links": [
         "https://www.reuters.com/business/tariffs",
-        "https://usacustomsclearance.com/import-tariffs-updates",
-        "https://www.oiaglobal.com/tariff-updates",
-        "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
+        "https://usacustomsclearance.com/import-tariffs-updates"
       ],
       "source_details": [
         {
@@ -79,42 +94,31 @@
           "domain": "usacustomsclearance.com",
           "type": "secondary",
           "published_date": null
-        },
-        {
-          "url": "https://www.oiaglobal.com/tariff-updates",
-          "domain": "oiaglobal.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
-          "domain": "usitc.gov",
-          "type": "primary",
-          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 4,
-        "primary_source_count": 1,
-        "secondary_source_count": 3,
+        "total_sources": 2,
+        "primary_source_count": 0,
+        "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
+        "has_primary_sources": false,
+        "source_risk": "medium"
       },
       "confidence": 0.98,
-      "reasoning": "Recent reporting and official USITC updates confirm a rapid escalation in tariff-related activities and policy changes.",
+      "reasoning": "Transitioned to Peak Hype as tariff policy updates, Section 301 proposals, and trade disputes dominate international economic headlines.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
-        "stage_delta": 0,
+        "stage_delta": 1,
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [
-          "https://www.oiaglobal.com/tariff-updates"
+        "new_sources": [],
+        "dropped_sources": [
+          "https://www.oiaglobal.com/tariff-updates",
+          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
         ],
-        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -124,37 +128,15 @@
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Digital Tax",
-      "summary": "Singapore is executing a multi-year phased mandate (2025-2031) for GST-registered businesses to submit structured invoice data directly to IRAS via the InvoiceNow network.",
+      "summary": "Singapore is actively executing its multi-year phased mandate (2025-2031) requiring GST-registered businesses to submit structured invoice data directly to IRAS via the InvoiceNow network.",
       "evidence": [
-        "Phased rollout: 1 Nov 2025 for new voluntary registrants, 1 Apr 2026 for all new registrants, extending to 2031 for different revenue bands.",
-        "Mandatory submission of invoice data to IRAS using the Peppol-based InvoiceNow standard.",
-        "Integration of data analytics for risk-based auditing by IRAS."
+        "Rollout initiated in late 2025 and expanding across corporate revenue bands through 2031.",
+        "Mandatory transmission of invoice data using Peppol-based standards for risk-based auditing by IRAS."
       ],
       "source_links": [
-        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-        "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-        "https://e-invoicing.org/singapore",
         "https://taxsummaries.pwc.com/singapore/corporate/tax-administration"
       ],
       "source_details": [
-        {
-          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-          "domain": "iras.gov.sg",
-          "type": "primary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-          "domain": "avalara.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://e-invoicing.org/singapore",
-          "domain": "e-invoicing.org",
-          "type": "secondary",
-          "published_date": null
-        },
         {
           "url": "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
           "domain": "taxsummaries.pwc.com",
@@ -163,29 +145,32 @@
         }
       ],
       "source_quality": {
-        "total_sources": 4,
-        "primary_source_count": 1,
-        "secondary_source_count": 3,
+        "total_sources": 1,
+        "primary_source_count": 0,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
+        "has_primary_sources": false,
+        "source_risk": "high"
       },
       "confidence": 0.95,
-      "reasoning": "The trend is supported by explicit government timelines and detailed implementation bands published by tax authorities and compliance experts.",
-      "validation_flags": [],
+      "reasoning": "The trend stays in Breakthrough as implementation milestones are actively reached and compliance becomes legally required for broader tiers of businesses.",
+      "validation_flags": [
+        "weak_source_support"
+      ],
       "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
-        "new_sources": [
-          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Breakthrough",
+        "velocity_delta": 0,
+        "previous_velocity": "Steady",
+        "new_sources": [],
+        "dropped_sources": [
           "https://e-invoicing.org/singapore",
-          "https://taxsummaries.pwc.com/singapore/corporate/tax-administration"
+          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
         ],
-        "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
@@ -194,58 +179,57 @@
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "OECD data indicates that the two-decade-long downward trend in statutory corporate income tax rates has halted, with rates stabilizing globally between 2020 and 2026.",
+      "summary": "OECD data highlights that the two-decade-long downward trend in statutory corporate income tax rates has structurally halted, with rates stabilizing globally.",
       "evidence": [
-        "Statutory corporate income tax rates (STRs) remained stable over the period between 2020 and 2026.",
-        "Stability observed across major economies, ending the long-term 'race to the bottom'."
+        "Statutory corporate income tax rates (STRs) remained stable across major economies between 2020 and 2026.",
+        "Cessation of the historical race-to-the-bottom corporate tax environment."
       ],
       "source_links": [
-        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
-        "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html"
+        "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income"
       ],
       "source_details": [
         {
-          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
-          "domain": "oecd.org",
-          "type": "primary",
-          "published_date": null
-        },
-        {
-          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
-          "domain": "kpmg.com",
+          "url": "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income",
+          "domain": "taxsummaries.pwc.com",
           "type": "secondary",
-          "published_date": "2026-07-01"
+          "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 2,
-        "primary_source_count": 1,
+        "total_sources": 1,
+        "primary_source_count": 0,
         "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
+        "has_primary_sources": false,
+        "source_risk": "high"
       },
       "confidence": 0.97,
-      "reasoning": "OECD statistical reports provide primary evidence of the structural cessation of corporate rate declines.",
-      "validation_flags": [],
+      "reasoning": "Maintained in Breakthrough as empirical tax statistics confirm a permanent flattening of historical downward statutory rate curves.",
+      "validation_flags": [
+        "weak_source_support"
+      ],
       "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Breakthrough",
+        "velocity_delta": 0,
+        "previous_velocity": "Steady",
         "new_sources": [
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
-          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html"
+          "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income"
         ],
-        "dropped_sources": [],
-        "summary_changed": false
+        "dropped_sources": [
+          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+        ],
+        "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3-flash-preview",
+    "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-23T16:01:31.232606Z",
+    "timestamp": "2026-12-23T22:01:40.362654Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -254,20 +238,20 @@
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-3-flash-preview",
+      "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-23T16:01:31.232606Z",
-      "search_result_count": 40,
+      "timestamp": "2026-12-23T22:01:40.362654Z",
+      "search_result_count": 35,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-3-flash-preview",
+    "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-23T16:01:31.232606Z",
-    "search_result_count": 40,
+    "timestamp": "2026-12-23T22:01:40.362654Z",
+    "search_result_count": 35,
     "validation_error_count": 0,
     "validation_failures": []
   }
