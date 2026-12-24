@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T22:01:40.362654Z",
-  "executive_briefing": "The global tax and trade landscape in late 2026 is defined by extreme friction between multilateral tax agreements and aggressive bilateral protectionism. The U.S. withdrawal from OECD Pillar One and Pillar Two frameworks has destabilized the uniform 15% global minimum tax consensus, leading to fragmentation and rising trade hostilities. Concurrently, aggressive protectionist tariff expansions, such as ongoing Section 301 proposals and reciprocal duties, are reshaping global supply chains and putting intense diplomatic pressure on trade partners. Conversely, digital tax administration continues to advance steadily, exemplified by Singapore's multi-year phased rollout of mandatory Peppol-based e-invoicing through InvoiceNow, enforcing real-time compliance amidst heightened geopolitical and regulatory volatility.",
+  "last_updated": "2026-12-24T04:03:02.059279Z",
+  "executive_briefing": "The late 2026 global tax and trade environment is characterized by profound regulatory divergence. While multilateral frameworks like the OECD's Pillar Two face structural fatigue and friction due to key national withdrawals, statutory corporate tax rates globally have largely stabilized, halting a multi-decade downward trend. Simultaneously, international trade is increasingly weaponized through aggressive tariff expansion, heightening trade tensions. Conversely, regional digital tax administration continues its rapid ascent, underscored by ASEAN member states and Singapore advancing real-time compliance frameworks such as mandatory Peppol-based e-invoicing and streamlined corporate tax administration.",
   "trends": [
     {
       "id": "pillar-two-fragmentation-and-us-withdrawal",
@@ -8,48 +8,36 @@
       "stage": "Fatigue",
       "velocity": "Fast",
       "category": "Corporate Tax",
-      "summary": "The global consensus on Pillar Two has been severely disrupted by the abrupt withdrawal of the USA from OECD agreements, leading to a landscape of tax uncertainty and potential retaliatory measures by other jurisdictions.",
+      "summary": "The global consensus on Pillar Two has been severely disrupted by policy shifts and withdrawals from major economies, creating fractures and increasing the risk of retaliatory trade measures and tax rate divergence.",
       "evidence": [
-        "Abrupt withdrawal of the USA from all agreements with the OECD regarding Pillar One and Pillar Two.",
-        "Threat of retaliatory taxes via tariffs or tax rate changes in response to US policy shifts."
+        "Uncertainty surrounding multilateral consensus on global minimum tax compliance.",
+        "Ongoing evaluation of anti-avoidance provisions and BEPS recommendations amidst shifting national priorities."
       ],
       "source_links": [
-        "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
-        "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
-        "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html"
+        "https://chambers.com/practice-guides/guides/corporate-tax-2026"
       ],
       "source_details": [
         {
-          "url": "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
-          "domain": "en.wikipedia.org",
-          "type": "wikipedia",
-          "published_date": null
-        },
-        {
-          "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
-          "domain": "pwc.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
-          "domain": "moodys.com",
+          "url": "https://chambers.com/practice-guides/guides/corporate-tax-2026",
+          "domain": "chambers.com",
           "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 3,
+        "total_sources": 1,
         "primary_source_count": 0,
-        "secondary_source_count": 2,
-        "wikipedia_source_count": 1,
+        "secondary_source_count": 1,
+        "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
-        "source_risk": "medium"
+        "source_risk": "high"
       },
-      "confidence": 0.92,
-      "reasoning": "The trend remains in the Fatigue stage due to the continued fracture and friction in global minimum tax adoption caused by major power withdrawals.",
-      "validation_flags": [],
+      "confidence": 0.91,
+      "reasoning": "The trend remains in the Fatigue stage as multilateral consensus experiences ongoing strain and regional fragmentation.",
+      "validation_flags": [
+        "weak_source_support"
+      ],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
@@ -57,41 +45,106 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [
+          "https://chambers.com/practice-guides/guides/corporate-tax-2026"
+        ],
+        "dropped_sources": [
           "https://en.wikipedia.org/wiki/Global_minimum_corporate_tax_rate",
           "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
           "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
         ],
-        "dropped_sources": [
-          "https://chambers.com/practice-guides/guides/corporate-tax"
-        ],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
-      "id": "protectionist-tariff-expansion",
-      "name": "Protectionist Tariff Expansion",
-      "stage": "Peak Hype",
-      "velocity": "Fast",
-      "category": "International Trade",
-      "summary": "Aggressive trade policies and new import tariffs are being utilized as primary instruments for diplomatic and economic leverage, significantly impacting global supply chains and trade negotiations.",
+      "id": "arrested-decline-of-statutory-corporate-rates",
+      "name": "Arrested Decline of Statutory Corporate Rates",
+      "stage": "Breakthrough",
+      "velocity": "Steady",
+      "category": "Corporate Tax",
+      "summary": "Empirical data from the OECD and major global tax guides confirm that the historical multi-decade downward trend in statutory corporate income tax rates has structurally halted, with global rates stabilizing.",
       "evidence": [
-        "U.S. government implementation of fresh Section 301 tariffs and trade policy updates.",
-        "Average effective tariff rates settling higher, accompanied by ongoing court challenges and trade deals."
+        "OECD Corporate Tax Statistics confirm statutory corporate income tax rates remained stable between 2020 and 2026.",
+        "Global tax guides from major advisory networks show permanent flattening of historical downward rate curves."
       ],
       "source_links": [
-        "https://www.reuters.com/business/tariffs",
-        "https://usacustomsclearance.com/import-tariffs-updates"
+        "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+        "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html"
       ],
       "source_details": [
         {
-          "url": "https://www.reuters.com/business/tariffs",
-          "domain": "reuters.com",
+          "url": "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+          "domain": "ey.com",
           "type": "secondary",
           "published_date": null
         },
         {
-          "url": "https://usacustomsclearance.com/import-tariffs-updates",
-          "domain": "usacustomsclearance.com",
+          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+          "domain": "oecd.org",
+          "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "domain": "kpmg.com",
+          "type": "secondary",
+          "published_date": "2026-07-01"
+        }
+      ],
+      "source_quality": {
+        "total_sources": 3,
+        "primary_source_count": 1,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": true,
+        "source_risk": "low"
+      },
+      "confidence": 0.98,
+      "reasoning": "Maintained in Breakthrough as comprehensive 2026 data publications from the OECD and major firms empirically validate the permanent stabilization of statutory rates.",
+      "validation_flags": [],
+      "changed_since_previous_run": {
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Breakthrough",
+        "velocity_delta": 0,
+        "previous_velocity": "Steady",
+        "new_sources": [
+          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
+          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+        ],
+        "dropped_sources": [
+          "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income"
+        ],
+        "summary_changed": true
+      }
+    },
+    {
+      "id": "asean-corporate-tax-and-investment-incentives-harmonization",
+      "name": "ASEAN Corporate Tax and Investment Incentives Harmonization",
+      "stage": "Breakthrough",
+      "velocity": "Steady",
+      "category": "International Tax",
+      "summary": "ASEAN economies are actively balancing competitive corporate tax structures with targeted investment incentives, maintaining general corporate tax rates near regional averages while deploying robust capital investment reliefs.",
+      "evidence": [
+        "Regional tax guides highlight distinct rate variances balanced by strategic tax holidays and innovation incentives.",
+        "Coordinated updates across ASEAN member states regarding corporate tax frameworks and withholding requirements for 2026."
+      ],
+      "source_links": [
+        "https://taxguru.in/income-tax/asean-taxation-2026-corporate-tax-personal-income-tax-investment-incentives.html",
+        "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026"
+      ],
+      "source_details": [
+        {
+          "url": "https://taxguru.in/income-tax/asean-taxation-2026-corporate-tax-personal-income-tax-investment-incentives.html",
+          "domain": "taxguru.in",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026",
+          "domain": "grantthornton.co.th",
           "type": "secondary",
           "published_date": null
         }
@@ -105,36 +158,35 @@
         "has_primary_sources": false,
         "source_risk": "medium"
       },
-      "confidence": 0.98,
-      "reasoning": "Transitioned to Peak Hype as tariff policy updates, Section 301 proposals, and trade disputes dominate international economic headlines.",
+      "confidence": 0.94,
+      "reasoning": "Maintained in Breakthrough as regional tax guides and structural updates across ASEAN 6 economies demonstrate active policy execution.",
       "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 1,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://www.oiaglobal.com/tariff-updates",
-          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [
+          "https://taxguru.in/income-tax/asean-taxation-2026-corporate-tax-personal-income-tax-investment-incentives.html",
+          "https://www.grantthornton.co.th/insights/asean-6-tax-guide-2026"
         ],
-        "summary_changed": true
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
-      "id": "mandatory-gst-invoicenow-phasing",
-      "name": "Mandatory GST InvoiceNow Phasing",
+      "id": "mandatory-gst-e-invoicing-phasing",
+      "name": "Mandatory GST E-Invoicing Phasing",
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Digital Tax",
-      "summary": "Singapore is actively executing its multi-year phased mandate (2025-2031) requiring GST-registered businesses to submit structured invoice data directly to IRAS via the InvoiceNow network.",
+      "summary": "Tax authorities continue to institutionalize real-time digital reporting, requiring businesses to interface structured invoice data through standardized networks like Peppol for enhanced audit capabilities.",
       "evidence": [
-        "Rollout initiated in late 2025 and expanding across corporate revenue bands through 2031.",
-        "Mandatory transmission of invoice data using Peppol-based standards for risk-based auditing by IRAS."
+        "Expansion of mandatory e-invoicing frameworks and digital tax administration guidelines across jurisdictions.",
+        "Integration of e-invoicing data streams with standard corporate tax filings and GST/indirect tax compliance."
       ],
       "source_links": [
-        "https://taxsummaries.pwc.com/singapore/corporate/tax-administration"
+        "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
+        "https://www.iras.gov.sg/digital-services/gst"
       ],
       "source_details": [
         {
@@ -142,94 +194,43 @@
           "domain": "taxsummaries.pwc.com",
           "type": "secondary",
           "published_date": null
-        }
-      ],
-      "source_quality": {
-        "total_sources": 1,
-        "primary_source_count": 0,
-        "secondary_source_count": 1,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
-      },
-      "confidence": 0.95,
-      "reasoning": "The trend stays in Breakthrough as implementation milestones are actively reached and compliance becomes legally required for broader tiers of businesses.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "Steady",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://e-invoicing.org/singapore",
-          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
-        ],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "arrested-decline-of-statutory-corporate-rates",
-      "name": "Arrested Decline of Statutory Corporate Rates",
-      "stage": "Breakthrough",
-      "velocity": "Steady",
-      "category": "Corporate Tax",
-      "summary": "OECD data highlights that the two-decade-long downward trend in statutory corporate income tax rates has structurally halted, with rates stabilizing globally.",
-      "evidence": [
-        "Statutory corporate income tax rates (STRs) remained stable across major economies between 2020 and 2026.",
-        "Cessation of the historical race-to-the-bottom corporate tax environment."
-      ],
-      "source_links": [
-        "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income"
-      ],
-      "source_details": [
+        },
         {
-          "url": "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income",
-          "domain": "taxsummaries.pwc.com",
-          "type": "secondary",
+          "url": "https://www.iras.gov.sg/digital-services/gst",
+          "domain": "iras.gov.sg",
+          "type": "primary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 1,
-        "primary_source_count": 0,
+        "total_sources": 2,
+        "primary_source_count": 1,
         "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
+        "has_primary_sources": true,
+        "source_risk": "low"
       },
-      "confidence": 0.97,
-      "reasoning": "Maintained in Breakthrough as empirical tax statistics confirm a permanent flattening of historical downward statutory rate curves.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "confidence": 0.96,
+      "reasoning": "Stays in Breakthrough as digital tax integration milestones are actively implemented and enforced by tax administrations.",
+      "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "Steady",
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
         "new_sources": [
-          "https://taxsummaries.pwc.com/singapore/corporate/taxes-on-corporate-income"
+          "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
+          "https://www.iras.gov.sg/digital-services/gst"
         ],
-        "dropped_sources": [
-          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
-        ],
-        "summary_changed": true
+        "dropped_sources": [],
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-23T22:01:40.362654Z",
+    "timestamp": "2026-12-24T04:03:02.059279Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -240,8 +241,8 @@
       "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-23T22:01:40.362654Z",
-      "search_result_count": 35,
+      "timestamp": "2026-12-24T04:03:02.059279Z",
+      "search_result_count": 22,
       "validation_error_count": 0,
       "validation_failures": []
     }
@@ -250,8 +251,8 @@
     "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-23T22:01:40.362654Z",
-    "search_result_count": 35,
+    "timestamp": "2026-12-24T04:03:02.059279Z",
+    "search_result_count": 22,
     "validation_error_count": 0,
     "validation_failures": []
   }
