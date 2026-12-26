@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T04:02:22.654389Z",
-  "executive_briefing": "Global tax and trade frameworks in late 2026 continue to adjust around baseline structural stabilization and rapid digital transformation. Statutory corporate tax rates have largely stabilized globally, arresting multi-year downward trends as nations favor base protection and transparency, backed by OECD 2026 data and regional updates. Meanwhile, the implementation of Pillar Two continues to face regional legislative friction, and automated digital enforcement such as Singapore's InvoiceNow expansion accelerates real-time tax compliance.",
+  "last_updated": "2026-12-26T10:01:35.420660Z",
+  "executive_briefing": "Global tax and trade frameworks in late 2026 continue to adjust around baseline structural stabilization and rapid digital transformation. Statutory corporate tax rates have largely stabilized globally, arresting multi-year downward trends as nations favor base protection and transparency, backed by OECD 2026 data and regional updates. Meanwhile, the implementation of Pillar Two continues to face regional legislative friction, and automated digital enforcement such as Singapore's InvoiceNow expansion accelerates real-time tax compliance, alongside escalating international tariff policy actions.",
   "trends": [
     {
       "id": "stabilization-of-statutory-corporate-rates",
@@ -48,7 +48,7 @@
         "source_risk": "low"
       },
       "confidence": 0.96,
-      "reasoning": "Retained in Breakthrough as official 2026 publications from the OECD, EY, and Tax Foundation confirm structural stabilization and plateauing corporate tax rates worldwide.",
+      "reasoning": "Retained in Breakthrough as official late-2026 publications from the OECD, EY, and Tax Foundation confirm structural stabilization and plateauing corporate tax rates worldwide.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -56,13 +56,9 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [
-          "https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026"
-        ],
-        "dropped_sources": [
-          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html"
-        ],
-        "summary_changed": true
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
@@ -77,39 +73,43 @@
         "Direct transmission of structured e-invoices to tax authorities becoming standard practice."
       ],
       "source_links": [
-        "https://www.iras.gov.sg/digital-services/gst"
+        "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing"
       ],
       "source_details": [
         {
-          "url": "https://www.iras.gov.sg/digital-services/gst",
-          "domain": "iras.gov.sg",
-          "type": "primary",
+          "url": "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing",
+          "domain": "salesforce.com",
+          "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
         "total_sources": 1,
-        "primary_source_count": 1,
-        "secondary_source_count": 0,
+        "primary_source_count": 0,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
+        "has_primary_sources": false,
+        "source_risk": "high"
       },
       "confidence": 0.97,
       "reasoning": "Maintained in Breakthrough with fast velocity as e-invoicing and digital reporting mandates expand actively across major jurisdictions.",
-      "validation_flags": [],
+      "validation_flags": [
+        "weak_source_support"
+      ],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework"
+        "new_sources": [
+          "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing"
         ],
-        "summary_changed": true
+        "dropped_sources": [
+          "https://www.iras.gov.sg/digital-services/gst"
+        ],
+        "summary_changed": false
       }
     },
     {
@@ -160,20 +160,71 @@
         "velocity_delta": 0,
         "previous_velocity": "Steady",
         "new_sources": [],
-        "dropped_sources": [
-          "https://www.aaptaxlaw.com/international/corporate-tax-rates-by-country-2026.html"
+        "dropped_sources": [],
+        "summary_changed": false
+      }
+    },
+    {
+      "id": "escalation-of-international-trade-tariffs",
+      "name": "Escalation of International Trade Tariffs",
+      "stage": "Peak Hype",
+      "velocity": "Fast",
+      "category": "Tariffs",
+      "summary": "Renewed use of import tariffs and trade restrictions is causing widespread market uncertainty and forcing multinational supply chain adjustments.",
+      "evidence": [
+        "Presidential orders implementing slates of import tariffs accompanied by export controls on critical materials.",
+        "Active monitoring requirements via U.S. and international tariff trackers handling frequent 2026 revisions."
+      ],
+      "source_links": [
+        "https://www.reuters.com/business/tariffs",
+        "https://usacustomsclearance.com/import-tariffs-updates"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.reuters.com/business/tariffs",
+          "domain": "reuters.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://usacustomsclearance.com/import-tariffs-updates",
+          "domain": "usacustomsclearance.com",
+          "type": "secondary",
+          "published_date": null
+        }
+      ],
+      "source_quality": {
+        "total_sources": 2,
+        "primary_source_count": 0,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": false,
+        "source_risk": "medium"
+      },
+      "confidence": 0.95,
+      "reasoning": "Placed in Peak Hype due to sudden, disruptive regulatory shifts and heavy market focus on international trade barrier updates.",
+      "validation_flags": [],
+      "changed_since_previous_run": {
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [
+          "https://www.reuters.com/business/tariffs",
+          "https://usacustomsclearance.com/import-tariffs-updates"
         ],
-        "summary_changed": true
+        "dropped_sources": [],
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-26T04:02:22.654389Z",
-    "active_narratives": 3,
+    "timestamp": "2026-12-26T10:01:35.420660Z",
+    "active_narratives": 4,
     "validation": {
-      "accepted": 3,
+      "accepted": 4,
       "rejected": 0,
       "validation_error_count": 0
     },
@@ -181,8 +232,8 @@
       "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-26T04:02:22.654389Z",
-      "search_result_count": 21,
+      "timestamp": "2026-12-26T10:01:35.420660Z",
+      "search_result_count": 35,
       "validation_error_count": 0,
       "validation_failures": []
     }
@@ -191,8 +242,8 @@
     "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-26T04:02:22.654389Z",
-    "search_result_count": 21,
+    "timestamp": "2026-12-26T10:01:35.420660Z",
+    "search_result_count": 35,
     "validation_error_count": 0,
     "validation_failures": []
   }
