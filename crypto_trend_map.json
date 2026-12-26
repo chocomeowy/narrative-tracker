@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T04:02:14.685968Z",
-  "executive_briefing": "The digital asset landscape in late 2026 is defined by two major parallel narratives: the rapid structural integration of Bitcoin through institutional ETFs and corporate treasuries approaching critical mass, and the technical maturity of native cross-chain liquidity bridging Bitcoin and EVM ecosystems. Meanwhile, legislative efforts like the Clarity Act remain stalled in the Senate, forcing continued reliance on existing regulatory boundaries while developers build around these hurdles.",
+  "last_updated": "2026-12-26T10:01:16.643551Z",
+  "executive_briefing": "The digital asset landscape in late 2026 continues to experience structural evolution, driven by institutional Bitcoin adoption through spot ETFs and corporate treasuries reaching scale. Concurrently, technical advancements in trust-minimized, native cross-chain liquidity bridging Bitcoin and EVM ecosystems are eliminating reliance on wrapped assets. Meanwhile, legislative efforts regarding the Digital Asset Market Clarity Act remain stalled in the Senate, forcing developers and markets to adapt within existing boundaries.",
   "trends": [
     {
       "id": "btc-evm-native-cross-chain-liquidity",
@@ -8,14 +8,14 @@
       "stage": "Breakthrough",
       "velocity": "High",
       "category": "DeFi Infrastructure",
-      "summary": "Decentralized liquidity protocols and non-custodial routing engines seamlessly connect native Bitcoin liquidity directly with Ethereum and broader EVM-compatible smart contract environments without centralized intermediaries.",
+      "summary": "Decentralized liquidity protocols and non-custodial routing engines seamlessly connect native Bitcoin liquidity directly with Ethereum and broader EVM-compatible smart contract environments without centralized intermediaries or wrapped assets.",
       "evidence": [
-        "Protocols utilize continuous multi-chain liquidity pools to enable trust-minimized asset swaps.",
-        "Shared liquidity frameworks bypass wrapped assets and centralized custodians entirely."
+        "Protocols utilize continuous multi-chain liquidity pools to enable trust-minimized asset swaps between native assets.",
+        "Shared liquidity frameworks bypass wrapped tokens and centralized custodians entirely."
       ],
       "source_links": [
         "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps",
-        "https://www.datawallet.com/crypto/best-crypto-bridges"
+        "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi"
       ],
       "source_details": [
         {
@@ -25,8 +25,8 @@
           "published_date": null
         },
         {
-          "url": "https://www.datawallet.com/crypto/best-crypto-bridges",
-          "domain": "datawallet.com",
+          "url": "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi",
+          "domain": "bitunix.com",
           "type": "secondary",
           "published_date": null
         }
@@ -41,7 +41,7 @@
         "source_risk": "medium"
       },
       "confidence": 0.96,
-      "reasoning": "Continuous volume tracking and robust adoption of non-custodial routing engines maintain high, stable momentum for cross-chain activity.",
+      "reasoning": "Continuous volume tracking and robust adoption of non-custodial routing engines maintain high, stable momentum for cross-chain activity and interoperability.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -50,9 +50,11 @@
         "velocity_delta": 0,
         "previous_velocity": "High",
         "new_sources": [
+          "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi"
+        ],
+        "dropped_sources": [
           "https://www.datawallet.com/crypto/best-crypto-bridges"
         ],
-        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -71,6 +73,7 @@
         "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
         "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
         "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
+        "https://www.ark-invest.com/articles/analyst-research/bitcoins-evolving-institutional-role",
         "https://www.gate.com/learn/articles/bitcoins-evolving-institutional-role/16682"
       ],
       "source_details": [
@@ -93,6 +96,12 @@
           "published_date": null
         },
         {
+          "url": "https://www.ark-invest.com/articles/analyst-research/bitcoins-evolving-institutional-role",
+          "domain": "ark-invest.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
           "url": "https://www.gate.com/learn/articles/bitcoins-evolving-institutional-role/16682",
           "domain": "gate.com",
           "type": "secondary",
@@ -100,26 +109,25 @@
         }
       ],
       "source_quality": {
-        "total_sources": 4,
+        "total_sources": 5,
         "primary_source_count": 0,
-        "secondary_source_count": 4,
+        "secondary_source_count": 5,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
         "source_risk": "medium"
       },
       "confidence": 0.95,
-      "reasoning": "Substantial capital inflows into spot ETFs and robust corporate treasury strategies indicate strong institutional validation, pushing this trend into Peak Hype.",
+      "reasoning": "Substantial capital inflows into spot ETFs and robust corporate treasury strategies indicate strong institutional validation, keeping this trend in Peak Hype.",
       "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Peak Hype",
+        "velocity_delta": 0,
+        "previous_velocity": "High",
         "new_sources": [
-          "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
-          "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111",
-          "https://cryptothreads.io/learn/bitcoin-institutional-adoption",
-          "https://www.gate.com/learn/articles/bitcoins-evolving-institutional-role/16682"
+          "https://www.ark-invest.com/articles/analyst-research/bitcoins-evolving-institutional-role"
         ],
         "dropped_sources": [],
         "summary_changed": false
@@ -181,7 +189,7 @@
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-26T04:02:14.685968Z",
+    "timestamp": "2026-12-26T10:01:16.643551Z",
     "active_narratives": 3,
     "validation": {
       "accepted": 3,
@@ -192,8 +200,8 @@
       "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-26T04:02:14.685968Z",
-      "search_result_count": 15,
+      "timestamp": "2026-12-26T10:01:16.643551Z",
+      "search_result_count": 10,
       "validation_error_count": 0,
       "validation_failures": []
     }
@@ -202,8 +210,8 @@
     "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-26T04:02:14.685968Z",
-    "search_result_count": 15,
+    "timestamp": "2026-12-26T10:01:16.643551Z",
+    "search_result_count": 10,
     "validation_error_count": 0,
     "validation_failures": []
   }
