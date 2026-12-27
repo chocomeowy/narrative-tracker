@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T22:01:21.604378Z",
-  "executive_briefing": "Global tax landscapes in late 2026 are defined by the convergence of fiscal consolidation and aggressive trade protectionism. While corporate income tax rates show resilience and minimal headline volatility, national authorities are increasingly shifting focus toward digital enforcement mechanisms, such as mandatory e-invoicing, to close tax gaps. Simultaneously, international trade policy has entered a period of heightened friction, with frequent tariff adjustments, court challenges, and export controls forcing multinational corporations to adapt their supply chain strategies under a regime of significant regulatory uncertainty.",
+  "last_updated": "2026-12-27T04:02:13.992004Z",
+  "executive_briefing": "As of late 2026, the global corporate tax landscape is defined by a plateau in statutory rate competition, with governments shifting focus toward strengthening fiscal integrity through standardized digital enforcement. The implementation of Pillar Two continues to be a point of significant friction, characterized by complex, multi-jurisdictional legislative delays. Meanwhile, international trade remains highly volatile, with frequent tariff adjustments and protectionist policies forcing multinational corporations to prioritize supply chain resilience and regulatory adaptability.",
   "trends": [
     {
       "id": "stabilization-of-statutory-corporate-rates",
@@ -8,10 +8,10 @@
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Global statutory corporate tax rates remain largely stable as governments favor base protection and revenue integrity over downward competition, reinforced by regional frameworks like ASEAN.",
+      "summary": "Global statutory corporate tax rates remain largely stable, with a worldwide average of 23.52%, as governments prioritize tax base integrity over downward competition.",
       "evidence": [
-        "OECD 2026 data shows jurisdictions maintaining existing rate structures with minimal widespread cuts.",
-        "ASEAN corporate tax rates remain clustered with Singapore at 17% and others averaging near regional benchmarks."
+        "2026 worldwide average corporate tax rate is 23.52% across 181 jurisdictions.",
+        "Regional benchmarks in ASEAN remain clustered with Singapore at 17%."
       ],
       "source_links": [
         "https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026",
@@ -41,7 +41,7 @@
         "source_risk": "low"
       },
       "confidence": 0.98,
-      "reasoning": "Data confirms that global corporate rates continue to plateau, reinforcing the breakthrough status of this stabilization phase.",
+      "reasoning": "Consolidated OECD and Tax Foundation data confirms that statutory rates have plateaued, indicating a mature breakthrough phase.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -50,9 +50,7 @@
         "velocity_delta": 0,
         "previous_velocity": "Steady",
         "new_sources": [],
-        "dropped_sources": [
-          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide"
-        ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -62,17 +60,23 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "Governments are aggressively adopting real-time e-invoicing and digital reporting to automate VAT/GST oversight and eliminate manual audit reliance, led by frameworks like Singapore's InvoiceNow.",
+      "summary": "Governments are rapidly deploying mandatory e-invoicing and real-time reporting to close tax gaps, with Singapore's InvoiceNow serving as a primary model for phased adoption.",
       "evidence": [
-        "Singapore's multiyear mandate requiring structured invoice data transmission via InvoiceNow and Peppol standards.",
-        "Widespread enterprise integration of e-invoicing to automate tax authority compliance."
+        "Singapore's phased e-invoicing mandate is rolling out to all taxpayers by 2031.",
+        "Increased focus on structured digital invoice transmission to replace manual audits."
       ],
       "source_links": [
+        "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
         "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing",
-        "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
-        "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html"
+        "https://taxsummaries.pwc.com/singapore/corporate/tax-administration"
       ],
       "source_details": [
+        {
+          "url": "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
+          "domain": "avalara.com",
+          "type": "secondary",
+          "published_date": null
+        },
         {
           "url": "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing",
           "domain": "salesforce.com",
@@ -82,12 +86,6 @@
         {
           "url": "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
           "domain": "taxsummaries.pwc.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-          "domain": "avalara.com",
           "type": "secondary",
           "published_date": null
         }
@@ -102,7 +100,7 @@
         "source_risk": "medium"
       },
       "confidence": 0.96,
-      "reasoning": "Accelerating adoption of digital mandates keeps this trend in the breakthrough phase with high velocity as governments prioritize tax-gap reduction.",
+      "reasoning": "High-velocity implementation across jurisdictions maintains this as a breakthrough trend, driven by the shift toward automated tax administration.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -111,9 +109,11 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [
+          "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html"
+        ],
+        "dropped_sources": [
           "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html"
         ],
-        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -123,14 +123,15 @@
       "stage": "Peak Hype",
       "velocity": "Fast",
       "category": "Tariffs",
-      "summary": "Renewed use of tariffs, trade barriers, and court challenges under Section 122 are causing significant market volatility and forcing rapid supply chain reconfigurations.",
+      "summary": "Trade protectionism has intensified with active tariff hikes and regulatory interventions, leading to ongoing market volatility and supply chain disruption.",
       "evidence": [
-        "U.S. tariff-hike threats and active trade deal pressures on international partners.",
-        "Court of International Trade (CIT) rulings and tracking of global effective tariff rates settling around 15-18%."
+        "Frequent updates to HTS tariff schedules and U.S. import policy adjustments.",
+        "Widespread global trade friction necessitating frequent corporate supply chain reconfigurations."
       ],
       "source_links": [
         "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
-        "https://usacustomsclearance.com/import-tariffs-updates"
+        "https://usacustomsclearance.com/import-tariffs-updates",
+        "https://www.oiaglobal.com/tariff-updates"
       ],
       "source_details": [
         {
@@ -144,6 +145,66 @@
           "domain": "usacustomsclearance.com",
           "type": "secondary",
           "published_date": null
+        },
+        {
+          "url": "https://www.oiaglobal.com/tariff-updates",
+          "domain": "oiaglobal.com",
+          "type": "secondary",
+          "published_date": null
+        }
+      ],
+      "source_quality": {
+        "total_sources": 3,
+        "primary_source_count": 1,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": true,
+        "source_risk": "low"
+      },
+      "confidence": 0.97,
+      "reasoning": "Constant flux in tariff announcements and trade policy updates keeps this trend at the peak of global attention and volatility.",
+      "validation_flags": [],
+      "changed_since_previous_run": {
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Peak Hype",
+        "velocity_delta": 0,
+        "previous_velocity": "Fast",
+        "new_sources": [
+          "https://www.oiaglobal.com/tariff-updates"
+        ],
+        "dropped_sources": [],
+        "summary_changed": true
+      }
+    },
+    {
+      "id": "pillar-two-implementation-friction",
+      "name": "Pillar Two Implementation Friction",
+      "stage": "Fatigue",
+      "velocity": "Steady",
+      "category": "Corporate Tax",
+      "summary": "The global minimum tax framework is experiencing significant delays and uneven adoption, causing frustration for multinational entities seeking regulatory clarity.",
+      "evidence": [
+        "Complex and piecemeal adoption of the 15% minimum tax framework across 140 jurisdictions.",
+        "Technical harmonization challenges leading to inconsistent global application."
+      ],
+      "source_links": [
+        "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+          "domain": "pwc.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+          "domain": "oecd.org",
+          "type": "primary",
+          "published_date": null
         }
       ],
       "source_quality": {
@@ -155,73 +216,27 @@
         "has_primary_sources": true,
         "source_risk": "low"
       },
-      "confidence": 0.97,
-      "reasoning": "High volume of ongoing tariff announcements, legal reviews, and real-time market impacts maintain this trend at Peak Hype.",
-      "validation_flags": [],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Peak Hype",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://www.oiaglobal.com/tariff-updates"
-        ],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "pillar-two-implementation-friction",
-      "name": "Pillar Two Implementation Friction",
-      "stage": "Fatigue",
-      "velocity": "Steady",
-      "category": "Corporate Tax",
-      "summary": "The global minimum tax framework continues to suffer from slow, piecemeal legislative adoption and intense technical harmonization challenges across jurisdictions.",
-      "evidence": [
-        "PwC Country Tracker and multi-jurisdictional reporting highlighting persistent unevenness and complexity in global adoption."
-      ],
-      "source_links": [
-        "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
-      ],
-      "source_details": [
-        {
-          "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
-          "domain": "pwc.com",
-          "type": "secondary",
-          "published_date": null
-        }
-      ],
-      "source_quality": {
-        "total_sources": 1,
-        "primary_source_count": 0,
-        "secondary_source_count": 1,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
-      },
       "confidence": 0.93,
-      "reasoning": "The long-standing nature of implementation delays and structural divergence keeps this trend firmly in the fatigue category.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "reasoning": "The prolonged and technically taxing nature of the Pillar Two rollout sustains the fatigue status.",
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Fatigue",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [],
+        "new_sources": [
+          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+        ],
         "dropped_sources": [],
         "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.5-flash-lite",
+    "agent": "gemini-3.1-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-26T22:01:21.604378Z",
+    "timestamp": "2026-12-27T04:02:13.992004Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -230,20 +245,20 @@
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gemini-3.1-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-26T22:01:21.604378Z",
-      "search_result_count": 26,
+      "timestamp": "2026-12-27T04:02:13.992004Z",
+      "search_result_count": 31,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3.1-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-26T22:01:21.604378Z",
-    "search_result_count": 26,
+    "timestamp": "2026-12-27T04:02:13.992004Z",
+    "search_result_count": 31,
     "validation_error_count": 0,
     "validation_failures": []
   }
