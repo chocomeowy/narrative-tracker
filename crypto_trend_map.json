@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T04:01:48.124008Z",
-  "executive_briefing": "The digital asset ecosystem in late 2026 continues its profound maturation, anchored by robust institutional adoption of Bitcoin through spot ETFs and growing corporate treasury holdings exceeding $130 billion. Simultaneously, trust-minimized, native cross-chain liquidity bridging Bitcoin and EVM ecosystems like Ethereum without wrapped assets has solidified its position in decentralized finance. However, regulatory headwinds remain pronounced; the formal defeat of the Digital Asset Market Clarity Act in the Senate has stalled comprehensive statutory clarity, leaving developers to navigate existing regulatory boundaries while impacting long-term smart contract integration frameworks.",
+  "last_updated": "2026-12-27T10:02:20.566897Z",
+  "executive_briefing": "The digital asset landscape continues to evolve around institutional Bitcoin adoption and cross-chain capabilities bridging Bitcoin and Ethereum. While the Digital Asset Market Clarity Act remains stalled in the Senate, developer and enterprise initiatives continue to advance native smart contracts and multi-chain liquidity protocols, ensuring robust long-term integration.",
   "trends": [
     {
       "id": "btc-evm-native-cross-chain-liquidity",
@@ -8,7 +8,7 @@
       "stage": "Breakthrough",
       "velocity": "High",
       "category": "DeFi Infrastructure",
-      "summary": "Decentralized liquidity protocols and non-custodial routing engines are seamlessly connecting native Bitcoin liquidity directly with Ethereum and broader EVM-compatible smart contract environments without centralized intermediaries or wrapped assets.",
+      "summary": "Decentralized protocols and non-custodial routing engines are seamlessly connecting native Bitcoin liquidity directly with Ethereum and broader EVM-compatible smart contract environments without centralized intermediaries.",
       "evidence": [
         "Protocols utilize continuous multi-chain liquidity pools to enable trust-minimized asset swaps between native assets.",
         "Shared liquidity frameworks bypass wrapped tokens and centralized custodians entirely via architectures like THORChain."
@@ -49,11 +49,9 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [
-          "https://docs.thorchain.org/native-cross-chain-swaps"
-        ],
+        "new_sources": [],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
@@ -62,10 +60,10 @@
       "stage": "Peak Hype",
       "velocity": "High",
       "category": "Institutional Finance",
-      "summary": "Spot Bitcoin ETFs and expanding corporate treasury reserves have transformed Bitcoin into a primary strategic institutional asset class, surpassing $130 billion in AUM and bridging traditional finance with decentralized crypto markets.",
+      "summary": "Spot Bitcoin ETFs and expanding corporate treasury reserves have transformed Bitcoin into a primary strategic institutional asset class, bridging traditional finance with decentralized crypto markets.",
       "evidence": [
-        "US spot Bitcoin ETFs hold over $130 billion in assets as corporate and major banking BTC holdings expand significantly.",
-        "Major financial institutions such as BlackRock, Fidelity, and Wells Fargo drive continuous institutional allocation."
+        "US spot Bitcoin ETFs hold significant assets as corporate and major banking BTC holdings expand.",
+        "Major financial institutions drive continuous institutional allocation."
       ],
       "source_links": [
         "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-institutional-investors-are-becoming-more-important-to-bitcoin-adoption",
@@ -104,9 +102,7 @@
         "velocity_delta": 0,
         "previous_velocity": "High",
         "new_sources": [],
-        "dropped_sources": [
-          "https://cryptothreads.io/learn/bitcoin-institutional-adoption"
-        ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -116,9 +112,9 @@
       "stage": "Fatigue",
       "velocity": "Moderate",
       "category": "Regulation",
-      "summary": "Efforts to establish a definitive statutory framework separating SEC and CFTC jurisdictions face prolonged delays following the Senate's formal rejection of the Digital Asset Market Clarity Act, creating ongoing regulatory ambiguity for digital asset integration.",
+      "summary": "Efforts to establish a definitive statutory framework separating SEC and CFTC jurisdictions face prolonged delays following the Senate's formal rejection of the Digital Asset Market Clarity Act.",
       "evidence": [
-        "The Senate rejected cloture on the Digital Asset Market Clarity Act following a 49-50 defeat.",
+        "The Senate rejected cloture on the Digital Asset Market Clarity Act following a narrow defeat.",
         "Committees continue to face legislative roadblocks following intense debate over market structure definitions."
       ],
       "source_links": [
@@ -149,7 +145,7 @@
         "source_risk": "medium"
       },
       "confidence": 0.94,
-      "reasoning": "Recent intelligence confirms the Senate defeat of the Clarity Act, maintaining the fatigue stage due to persistent policy stagnation and its impact on broader ecosystem clarity.",
+      "reasoning": "Recent intelligence confirms the Senate defeat of the Clarity Act, maintaining the fatigue stage due to persistent policy stagnation.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -159,6 +155,54 @@
         "previous_velocity": "Moderate",
         "new_sources": [],
         "dropped_sources": [],
+        "summary_changed": true
+      }
+    },
+    {
+      "id": "ethereum-enterprise-alliance-and-smart-contract-infrastructure",
+      "name": "Ethereum Enterprise Alliance and Smart Contract Infrastructure",
+      "stage": "Breakthrough",
+      "velocity": "High",
+      "category": "Layer 1 / Enterprise",
+      "summary": "Ethereum continues to serve as the baseline smart contract and decentralized application platform, with strong enterprise focus following successful post-Merge consensus mechanisms.",
+      "evidence": [
+        "The network's shift to proof-of-stake drastically cut energy usage while maintaining massive market capitalization second only to Bitcoin.",
+        "DeFi and token standards continue to drive heavy deployment of immutable smart contracts."
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance"
+      ],
+      "source_details": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance",
+          "domain": "en.wikipedia.org",
+          "type": "wikipedia",
+          "published_date": null
+        }
+      ],
+      "source_quality": {
+        "total_sources": 1,
+        "primary_source_count": 0,
+        "secondary_source_count": 0,
+        "wikipedia_source_count": 1,
+        "blog_source_count": 0,
+        "has_primary_sources": false,
+        "source_risk": "high"
+      },
+      "confidence": 0.97,
+      "reasoning": "New intelligence reinforces Ethereum's foundational role in decentralized applications and enterprise smart contract standards.",
+      "validation_flags": [
+        "weak_source_support",
+        "wikipedia_only"
+      ],
+      "changed_since_previous_run": {
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [
+          "https://en.wikipedia.org/wiki/Ethereum_Enterprise_Alliance"
+        ],
+        "dropped_sources": [],
         "summary_changed": false
       }
     }
@@ -166,10 +210,10 @@
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-27T04:01:48.124008Z",
-    "active_narratives": 3,
+    "timestamp": "2026-12-27T10:02:20.566897Z",
+    "active_narratives": 4,
     "validation": {
-      "accepted": 3,
+      "accepted": 4,
       "rejected": 0,
       "validation_error_count": 0
     },
@@ -177,8 +221,8 @@
       "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-27T04:01:48.124008Z",
-      "search_result_count": 20,
+      "timestamp": "2026-12-27T10:02:20.566897Z",
+      "search_result_count": 1,
       "validation_error_count": 0,
       "validation_failures": []
     }
@@ -187,8 +231,8 @@
     "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-27T04:01:48.124008Z",
-    "search_result_count": 20,
+    "timestamp": "2026-12-27T10:02:20.566897Z",
+    "search_result_count": 1,
     "validation_error_count": 0,
     "validation_failures": []
   }
