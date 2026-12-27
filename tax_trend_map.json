@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T16:01:29.398955Z",
-  "executive_briefing": "As of late 2026, the global corporate tax landscape remains focused on fiscal stabilization and enforcement. Statutory corporate tax rates continue to plateau globally, though strategic modifications are occurring across select jurisdictions. Concurrently, international trade policy experiences heightened volatility due to dynamic tariff updates and legal challenges regarding import duties. Meanwhile, the multi-jurisdictional implementation of the Pillar Two global minimum tax and accelerated digital enforcement frameworks like e-invoicing drive substantial transformation and compliance pressures for multinational corporations worldwide.",
+  "last_updated": "2026-12-27T22:01:56.104696Z",
+  "executive_briefing": "As of late 2026, global corporate tax policy centers heavily on stabilization, digital modernization, and compliance adjustments. Statutory corporate tax rates continue to plateau globally, though strategic modifications are occurring in select jurisdictions like Ukraine and regional ASEAN markets. Concurrently, the multi-jurisdictional implementation of the Pillar Two global minimum tax and accelerated digital enforcement frameworks\u2014exemplified by Singapore's Peppol-based InvoiceNow mandates and wider transaction reporting\u2014drive substantial transformation and compliance pressures for multinational corporations worldwide.",
   "trends": [
     {
       "id": "stabilization-of-statutory-corporate-rates",
@@ -36,12 +36,8 @@
         "velocity_delta": 0,
         "previous_velocity": "Steady",
         "new_sources": [],
-        "dropped_sources": [
-          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html",
-          "https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026",
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
-        ],
-        "summary_changed": true
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
@@ -50,36 +46,48 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "Tax authorities worldwide are rapidly expanding electronic invoicing architectures and automated transaction reporting frameworks to improve compliance transparency.",
+      "summary": "Tax authorities worldwide are rapidly expanding electronic invoicing architectures and automated transaction reporting frameworks to improve compliance transparency, as seen with Singapore's InvoiceNow mandates.",
       "evidence": [
         "Widespread enterprise adoption and integration of structured e-invoicing standards.",
-        "Regulatory push toward automated, real-time transaction tracking across global commercial networks."
+        "Regulatory push toward automated, real-time transaction tracking across global commercial networks such as Singapore's Peppol framework."
       ],
       "source_links": [
-        "https://grokipedia.com/page/Invoicing_Software"
+        "https://e-invoicing.org/singapore",
+        "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+        "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html"
       ],
       "source_details": [
         {
-          "url": "https://grokipedia.com/page/Invoicing_Software",
-          "domain": "grokipedia.com",
+          "url": "https://e-invoicing.org/singapore",
+          "domain": "e-invoicing.org",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "domain": "cleartax.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+          "domain": "avalara.com",
           "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 1,
+        "total_sources": 3,
         "primary_source_count": 0,
-        "secondary_source_count": 1,
+        "secondary_source_count": 3,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
-        "source_risk": "high"
+        "source_risk": "medium"
       },
       "confidence": 0.95,
       "reasoning": "Accelerated deployment of e-invoicing systems and automation tools maintains rapid momentum within the breakthrough phase.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
@@ -87,52 +95,12 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [
+          "https://e-invoicing.org/singapore",
+          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+          "https://www.cleartax.com/sg/en/e-invoicing-singapore"
+        ],
+        "dropped_sources": [
           "https://grokipedia.com/page/Invoicing_Software"
-        ],
-        "dropped_sources": [
-          "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
-          "https://www.salesforce.com/sales/revenue-lifecycle-management/e-invoicing"
-        ],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "escalation-of-international-trade-tariffs",
-      "name": "Escalation of International Trade Tariffs",
-      "stage": "Peak Hype",
-      "velocity": "Fast",
-      "category": "Tariffs",
-      "summary": "Protectionist measures, shifting trade policies, and active tariff adjustments across major economies continue to dominate corporate risk management and cross-border planning.",
-      "evidence": [
-        "New trade policy proposals and ongoing tariff expansions impacting major trading partners including China and the EU.",
-        "Judicial interventions and active revisions affecting effective tariff rates."
-      ],
-      "source_links": [],
-      "source_details": [],
-      "source_quality": {
-        "total_sources": 0,
-        "primary_source_count": 0,
-        "secondary_source_count": 0,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
-      },
-      "confidence": 0.97,
-      "reasoning": "Frequent tariff announcements, legal rulings, and proactive trade investigations keep this trend at peak hype with fast velocity.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Peak Hype",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [
-          "https://usacustomsclearance.com/import-tariffs-updates",
-          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
         ],
         "summary_changed": true
       }
@@ -171,44 +139,72 @@
         "velocity_delta": 0,
         "previous_velocity": "Steady",
         "new_sources": [],
-        "dropped_sources": [
-          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
-          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
-        ],
-        "summary_changed": true
+        "dropped_sources": [],
+        "summary_changed": false
+      }
+    },
+    {
+      "id": "regional-asean-corporate-tax-and-trade-harmonization",
+      "name": "Regional ASEAN Corporate Tax and Trade Harmonization",
+      "stage": "Incubation",
+      "velocity": "Steady",
+      "category": "International",
+      "summary": "ASEAN economies continue navigating nuanced corporate tax structures, balancing competitive regional rates like Singapore's 17% alongside broader regional tax guidance updates for 2026.",
+      "evidence": [
+        "ASEAN 6 Tax Guides outlining localized standard corporate tax variations and exemptions.",
+        "Ongoing regional alignment attempts concerning tax incentives and compliance."
+      ],
+      "source_links": [],
+      "source_details": [],
+      "source_quality": {
+        "total_sources": 0,
+        "primary_source_count": 0,
+        "secondary_source_count": 0,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": false,
+        "source_risk": "high"
+      },
+      "confidence": 0.92,
+      "reasoning": "New regional insights and guides for 2026 emphasize the structural variances and competitive positioning of corporate tax frameworks within Southeast Asia.",
+      "validation_flags": [
+        "weak_source_support"
+      ],
+      "changed_since_previous_run": {
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-27T16:01:29.398955Z",
+    "timestamp": "2026-12-27T22:01:56.104696Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
       "rejected": 0,
-      "validation_error_count": 12
+      "validation_error_count": 7
     },
     "run_health": {
       "status": "warning",
       "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-27T16:01:29.398955Z",
-      "search_result_count": 25,
-      "validation_error_count": 12,
+      "timestamp": "2026-12-27T22:01:56.104696Z",
+      "search_result_count": 31,
+      "validation_error_count": 7,
       "validation_failures": [
-        "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/Ae7SFU4aMewiazE2PAGVYH_BvH25CiwQiwYxE1rRgOkhx1dVTPqEOQBWQ7Bd350njuCsGvu9VU2NJ3Y6sJWot0xEcNByg2IXEJ-Qpew2t-q19NchvySIFL5_PgNsYTpkzgsyG6S8C1kSQL-61TGlT5x-0wvJgO3RBSa8fRoucJjlVryquWXg4WrdXc2YU9FeVTehOD3vZYDDVKRNG1kzwamtoLWwF6vn7nv2t96cadBn3mmfk3xW6e1KnEibSiS9BA'",
-        "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/Ae7SFU4aMewiazE2PAGVYH_BvH25CiwQiwYxE1rRgSbtlrkKJJHKWg9WoFdUEgZ9gO2xZtoXhgU_qNczT4Rz6y_O8ZfrLOnTNP-ypOAwrxj14hJPcxIel7a45f-QwaQXzAXsjW_Vyen1yrm1Bzgu7VGE-_Rrd81A0EDZGmGzYr1ya6qPiEO5s6iqNKwUPrR7u5n2JxrvpR3N66IS4iDruoWfwLxmuhNparvpE-lYdThTJWvEnQRlapUwoOmPQeo4NR14XN-5JncOzuUm6ZTPojaneW4RFm6hyoHuI3XhtKikZqtD36kkUeWpL70MiIVRiUG9gdNzKAYZARY5b32UDQ'",
+        "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/AUq21aE92hjrazGKYAGQNlTOIR1ORUMs5EZb9YWOgOyq7fGQcQiq7fNbIVuOFWrQam7Ynm-99adxL5ZQ992RxYvrvOeYj9kGKwcZy2-VQV3PNw2GYUu-7xg3C6b7rmD-HruKR48oCtni_XXGXXlD6zELaOzcgxO_mgTnZp68-48kWFejI7SZRLlJwoQKsC3wxeWOIpqLEnBCuU3u0dh3lT3BW4bj1jdFzMIIvbI6qumk6ADS8s88eR-4flg0OJ1TBw'",
+        "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/AUq21aE92hjrazGKYAGQNlTOIR1ORUMs5EZb9YWOgf16Da6Uo_gftWUYY51T8f7UfCkot9eCYgva7o4TdH_GIKJNQ60mSsKuBrjmTPL3MpSK--42m7OqqgGc-idD-FXoCSpv5f72lS3MfzQ9XyQdCU7gg0OeSPchcrvVzuHBID2_1sp2P7xOCyaHuyGBbBmt25rwVKC5Q-_KoeEpVxQRRzRuPojY8u7qS7wNzAlHg4_W5muwsFU-osAT7x4ffQYCFInt_Y7mRPp1o-BQ70eJLioEizkJR8nRxi3Qnuo5UqVDOe2qwkAfHvW0oV3T8XeLeVBQrEA_9lIDKlZmtg0DCg'",
         "Stabilization of Statutory Corporate Rates: source_links missing",
-        "Mandatory Digital Tax Enforcement: dropped invalid source URL '/go/v1/ActdYmNZvH5LazE2PAFXVxUGXBJwyPxBBF5XpBrrgbKG-RctCFluO4QUE4yf1Nz0tgpk1EuGR1NY9NyYa3kv-vuzACt9UhNfYNOdMnkHuu1JPD-By6wyw2pg0LvIHOgMbAtrEJIM5XHPyguVcSuqq_u42RV9rv6NOyrov3limGbs--DJ6KfB_Wf2X0Cmhge9JNcZnAvZE-XOfhzLsboL3jvJQaL1CQQ'",
-        "Mandatory Digital Tax Enforcement: dropped invalid source URL '/go/v1/ActdYmNZvH5LazE2PAFXVxUGXBJwyPxBBF5XpBrrg2G1pYU-3mG-YCOPXhNr6_6BNDP--fog3pU7-5plMdfpOUN6cHMf2gVNn6tkgaExFDTyoxJe9RKt7TrHdt2GAvCsvEk0G4cjPT534KUPOeagpFs4hv-Pq--_r-M78H2jxEO4rUTObkGo_kVjdsi3p8mN2R8Qx8jit2_n3EkQG3X2OUu6hvpfhpektPLi5i9eve1Y3X-Vq8NwERVv7w4Jo_v_a4R2TjIJbTZ9DQ'",
-        "Escalation of International Trade Tariffs: dropped invalid source URL '/go/v1/AYzZjYhw_i0dazE2PAHI-lXsedTqEB3PNzLcf0xZhUKWgBZc6GliQEx5ZsUZSeRFRF_jkeVfeW5ykLsxtnMESvB8YZ-rsH51pklOVKhE6uaDrMm_rm72ub1DxJfg3W2I1TqBE7xdjPj6oNXBi9xTnFRGcmelZ5rEovKLaXKCoMmTu6wOFxYRak7VzPQ1TF1wOUaSlA1yMqgdweROvVLjFquhyZLR8jDBetgpJsq1kW8LFM4Gmv37L63vY-0AnFBLu3-OMUIS-tKGdq2XVCIbvEIkyJwtkp1zUX61U14H'",
-        "Escalation of International Trade Tariffs: dropped invalid source URL '/go/v1/AYzZjYhw_i0dazE2PAHI-lXsedTqEB3PNzLcf0xZhrspus5gFUISi0DcyuRNmplRLdJYrx7OHgHQIDTmDQbvHIX-cgSuZ1z8vjd29F_yHUQAib4apqqzDJueEaNLpb3YOPXrP15yG6P_ZT_HBi-cSUNnDettgVnRDk_X66s5N5-ZSxtrjxeEWV9U__bh-CkQvBENDKP1ZMa19ygKA-MLIYDVydDAsI3UOnHDFJevKngdIVMx8wXO6MmTLKNECA'",
-        "Escalation of International Trade Tariffs: dropped invalid source URL '/go/v1/AYzZjYhw_i0dazE2PAHI-lXsedTqEB3PNzLcf0xZiY3x-1XySxJHIBP7-8fubmThtH77CQKCEqsYbpw85NXRevno3ZoFYYYZkKgd9Cf65rlt-FPaIn_StKtcBCZfh7OVVpCdPDRLZ7IheCRKcdztpnFyqlvCLxm58ABxP4VopAOB715vzrRBR4gmp-OnZ0c-HWzKPg1h6ktA6NklVUZnj5uijZjZ1sqotRa5YD2-urP0Wi4P'",
-        "Escalation of International Trade Tariffs: source_links missing",
-        "Pillar Two Implementation Friction: dropped invalid source URL '/go/v1/AUNgdUK6SEdCazE2PAGx8pqWBzA8mE3lCP05NPc0gkpl69IgcQvqqPtUy6Dijsy_0CH0rsvQuQ6IOl9PotA_iPmLlnGut9_MFHDz1RapLQCObquUe7JYM0EExWyZucV5yVP929e5mKL46YGNsKYI-KMh7lvPy3tGrW1IufRzDYph3jafON9Xt5VTNwwqTc56GxLMgWUaBfHSqwGatKCWNdgGnbJklBK5c5dwzHLicv9cBw'",
-        "Pillar Two Implementation Friction: dropped invalid source URL '/go/v1/AUNgdUK6SEdCazE2PAGx8pqWBzA8mE3lCP05NPc0gytOZgX0RTG7-UAdXFZfjNxRL80mgCX6FI0E1qGCBrWxdEnNKtpIalEqQsu9vwaZIOr7IOz3q8vlMX-LahNb5Z1wzz9pHSfRD-hFmTkj0_P1Cx8EDeUdND1OBFyrOZuB7FCFTML20KC_NQFKQYF2MdCkeOimuIURtx3dMCZmWdNzKH2q-AkLzem-bv2a9R15k6KlOJxiFeyQsJiGtW-QIc8-WWZiT8bam2xioV9dSkVspsDefY5OLU_UcSb96oG-qgLcMKEUpAA'",
-        "Pillar Two Implementation Friction: source_links missing"
+        "Pillar Two Implementation Friction: dropped invalid source URL '/go/v1/AbwSOQZ39EOqazGKnAG-ZkBMgfBQbmgQmgwDb8EIg3j4JvoT0pStu1_Z_p20J-I--fmkDEZ4ekEGJYAiYaqebXz6g25lcsfRnjp229qlWXA-0dI1X049b7bLO6P367m1SrsoIDN3oU-iWlV_zI05TjwurGX_c6T1Sm8L1egHquLk9pp3LjCVemB3iPb5dI6X5p8YmQEk2VajIwDy90BQPiKBcbdhLsyn1liBYT_idEVHNjlz-kkqhQ5pSFuo-_fHo7NkC3mrJPsxoazGO-YpJuoveLiU8RY5XTpExpkask87QsDaRww'",
+        "Pillar Two Implementation Friction: source_links missing",
+        "Regional ASEAN Corporate Tax and Trade Harmonization: dropped invalid source URL '/go/v1/Ac4D56n9VQiDazGKnAHQupsqRn7tkgOgEDOYiT-bgm-hT9DS6Wm2ttecNVa2Ukphjug9d7IRQL2tzrjxmKwt4hzQ7IiWlbRxvBeIh6VauT-SOkMXfNLtbQ5keiFOGnVRnpkyrORIqI0LQLIDugtHev6feE3iQhu1Wm7qr0OsefcL0igzsfD4As9fwRxyXVJ54DQVsn6miTJcc01XcULVrWyS55E0Q0M_k1CtBfBm3N1Ln5RY1RonZe1rJk03cNeS6AWUbcyOHzKOVElxS_eE6K-x5G1Hto1Pm0LdtPrOGs0J'",
+        "Regional ASEAN Corporate Tax and Trade Harmonization: source_links missing"
       ]
     }
   },
@@ -216,22 +212,17 @@
     "status": "warning",
     "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-27T16:01:29.398955Z",
-    "search_result_count": 25,
-    "validation_error_count": 12,
+    "timestamp": "2026-12-27T22:01:56.104696Z",
+    "search_result_count": 31,
+    "validation_error_count": 7,
     "validation_failures": [
-      "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/Ae7SFU4aMewiazE2PAGVYH_BvH25CiwQiwYxE1rRgOkhx1dVTPqEOQBWQ7Bd350njuCsGvu9VU2NJ3Y6sJWot0xEcNByg2IXEJ-Qpew2t-q19NchvySIFL5_PgNsYTpkzgsyG6S8C1kSQL-61TGlT5x-0wvJgO3RBSa8fRoucJjlVryquWXg4WrdXc2YU9FeVTehOD3vZYDDVKRNG1kzwamtoLWwF6vn7nv2t96cadBn3mmfk3xW6e1KnEibSiS9BA'",
-      "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/Ae7SFU4aMewiazE2PAGVYH_BvH25CiwQiwYxE1rRgSbtlrkKJJHKWg9WoFdUEgZ9gO2xZtoXhgU_qNczT4Rz6y_O8ZfrLOnTNP-ypOAwrxj14hJPcxIel7a45f-QwaQXzAXsjW_Vyen1yrm1Bzgu7VGE-_Rrd81A0EDZGmGzYr1ya6qPiEO5s6iqNKwUPrR7u5n2JxrvpR3N66IS4iDruoWfwLxmuhNparvpE-lYdThTJWvEnQRlapUwoOmPQeo4NR14XN-5JncOzuUm6ZTPojaneW4RFm6hyoHuI3XhtKikZqtD36kkUeWpL70MiIVRiUG9gdNzKAYZARY5b32UDQ'",
+      "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/AUq21aE92hjrazGKYAGQNlTOIR1ORUMs5EZb9YWOgOyq7fGQcQiq7fNbIVuOFWrQam7Ynm-99adxL5ZQ992RxYvrvOeYj9kGKwcZy2-VQV3PNw2GYUu-7xg3C6b7rmD-HruKR48oCtni_XXGXXlD6zELaOzcgxO_mgTnZp68-48kWFejI7SZRLlJwoQKsC3wxeWOIpqLEnBCuU3u0dh3lT3BW4bj1jdFzMIIvbI6qumk6ADS8s88eR-4flg0OJ1TBw'",
+      "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/AUq21aE92hjrazGKYAGQNlTOIR1ORUMs5EZb9YWOgf16Da6Uo_gftWUYY51T8f7UfCkot9eCYgva7o4TdH_GIKJNQ60mSsKuBrjmTPL3MpSK--42m7OqqgGc-idD-FXoCSpv5f72lS3MfzQ9XyQdCU7gg0OeSPchcrvVzuHBID2_1sp2P7xOCyaHuyGBbBmt25rwVKC5Q-_KoeEpVxQRRzRuPojY8u7qS7wNzAlHg4_W5muwsFU-osAT7x4ffQYCFInt_Y7mRPp1o-BQ70eJLioEizkJR8nRxi3Qnuo5UqVDOe2qwkAfHvW0oV3T8XeLeVBQrEA_9lIDKlZmtg0DCg'",
       "Stabilization of Statutory Corporate Rates: source_links missing",
-      "Mandatory Digital Tax Enforcement: dropped invalid source URL '/go/v1/ActdYmNZvH5LazE2PAFXVxUGXBJwyPxBBF5XpBrrgbKG-RctCFluO4QUE4yf1Nz0tgpk1EuGR1NY9NyYa3kv-vuzACt9UhNfYNOdMnkHuu1JPD-By6wyw2pg0LvIHOgMbAtrEJIM5XHPyguVcSuqq_u42RV9rv6NOyrov3limGbs--DJ6KfB_Wf2X0Cmhge9JNcZnAvZE-XOfhzLsboL3jvJQaL1CQQ'",
-      "Mandatory Digital Tax Enforcement: dropped invalid source URL '/go/v1/ActdYmNZvH5LazE2PAFXVxUGXBJwyPxBBF5XpBrrg2G1pYU-3mG-YCOPXhNr6_6BNDP--fog3pU7-5plMdfpOUN6cHMf2gVNn6tkgaExFDTyoxJe9RKt7TrHdt2GAvCsvEk0G4cjPT534KUPOeagpFs4hv-Pq--_r-M78H2jxEO4rUTObkGo_kVjdsi3p8mN2R8Qx8jit2_n3EkQG3X2OUu6hvpfhpektPLi5i9eve1Y3X-Vq8NwERVv7w4Jo_v_a4R2TjIJbTZ9DQ'",
-      "Escalation of International Trade Tariffs: dropped invalid source URL '/go/v1/AYzZjYhw_i0dazE2PAHI-lXsedTqEB3PNzLcf0xZhUKWgBZc6GliQEx5ZsUZSeRFRF_jkeVfeW5ykLsxtnMESvB8YZ-rsH51pklOVKhE6uaDrMm_rm72ub1DxJfg3W2I1TqBE7xdjPj6oNXBi9xTnFRGcmelZ5rEovKLaXKCoMmTu6wOFxYRak7VzPQ1TF1wOUaSlA1yMqgdweROvVLjFquhyZLR8jDBetgpJsq1kW8LFM4Gmv37L63vY-0AnFBLu3-OMUIS-tKGdq2XVCIbvEIkyJwtkp1zUX61U14H'",
-      "Escalation of International Trade Tariffs: dropped invalid source URL '/go/v1/AYzZjYhw_i0dazE2PAHI-lXsedTqEB3PNzLcf0xZhrspus5gFUISi0DcyuRNmplRLdJYrx7OHgHQIDTmDQbvHIX-cgSuZ1z8vjd29F_yHUQAib4apqqzDJueEaNLpb3YOPXrP15yG6P_ZT_HBi-cSUNnDettgVnRDk_X66s5N5-ZSxtrjxeEWV9U__bh-CkQvBENDKP1ZMa19ygKA-MLIYDVydDAsI3UOnHDFJevKngdIVMx8wXO6MmTLKNECA'",
-      "Escalation of International Trade Tariffs: dropped invalid source URL '/go/v1/AYzZjYhw_i0dazE2PAHI-lXsedTqEB3PNzLcf0xZiY3x-1XySxJHIBP7-8fubmThtH77CQKCEqsYbpw85NXRevno3ZoFYYYZkKgd9Cf65rlt-FPaIn_StKtcBCZfh7OVVpCdPDRLZ7IheCRKcdztpnFyqlvCLxm58ABxP4VopAOB715vzrRBR4gmp-OnZ0c-HWzKPg1h6ktA6NklVUZnj5uijZjZ1sqotRa5YD2-urP0Wi4P'",
-      "Escalation of International Trade Tariffs: source_links missing",
-      "Pillar Two Implementation Friction: dropped invalid source URL '/go/v1/AUNgdUK6SEdCazE2PAGx8pqWBzA8mE3lCP05NPc0gkpl69IgcQvqqPtUy6Dijsy_0CH0rsvQuQ6IOl9PotA_iPmLlnGut9_MFHDz1RapLQCObquUe7JYM0EExWyZucV5yVP929e5mKL46YGNsKYI-KMh7lvPy3tGrW1IufRzDYph3jafON9Xt5VTNwwqTc56GxLMgWUaBfHSqwGatKCWNdgGnbJklBK5c5dwzHLicv9cBw'",
-      "Pillar Two Implementation Friction: dropped invalid source URL '/go/v1/AUNgdUK6SEdCazE2PAGx8pqWBzA8mE3lCP05NPc0gytOZgX0RTG7-UAdXFZfjNxRL80mgCX6FI0E1qGCBrWxdEnNKtpIalEqQsu9vwaZIOr7IOz3q8vlMX-LahNb5Z1wzz9pHSfRD-hFmTkj0_P1Cx8EDeUdND1OBFyrOZuB7FCFTML20KC_NQFKQYF2MdCkeOimuIURtx3dMCZmWdNzKH2q-AkLzem-bv2a9R15k6KlOJxiFeyQsJiGtW-QIc8-WWZiT8bam2xioV9dSkVspsDefY5OLU_UcSb96oG-qgLcMKEUpAA'",
-      "Pillar Two Implementation Friction: source_links missing"
+      "Pillar Two Implementation Friction: dropped invalid source URL '/go/v1/AbwSOQZ39EOqazGKnAG-ZkBMgfBQbmgQmgwDb8EIg3j4JvoT0pStu1_Z_p20J-I--fmkDEZ4ekEGJYAiYaqebXz6g25lcsfRnjp229qlWXA-0dI1X049b7bLO6P367m1SrsoIDN3oU-iWlV_zI05TjwurGX_c6T1Sm8L1egHquLk9pp3LjCVemB3iPb5dI6X5p8YmQEk2VajIwDy90BQPiKBcbdhLsyn1liBYT_idEVHNjlz-kkqhQ5pSFuo-_fHo7NkC3mrJPsxoazGO-YpJuoveLiU8RY5XTpExpkask87QsDaRww'",
+      "Pillar Two Implementation Friction: source_links missing",
+      "Regional ASEAN Corporate Tax and Trade Harmonization: dropped invalid source URL '/go/v1/Ac4D56n9VQiDazGKnAHQupsqRn7tkgOgEDOYiT-bgm-hT9DS6Wm2ttecNVa2Ukphjug9d7IRQL2tzrjxmKwt4hzQ7IiWlbRxvBeIh6VauT-SOkMXfNLtbQ5keiFOGnVRnpkyrORIqI0LQLIDugtHev6feE3iQhu1Wm7qr0OsefcL0igzsfD4As9fwRxyXVJ54DQVsn6miTJcc01XcULVrWyS55E0Q0M_k1CtBfBm3N1Ln5RY1RonZe1rJk03cNeS6AWUbcyOHzKOVElxS_eE6K-x5G1Hto1Pm0LdtPrOGs0J'",
+      "Regional ASEAN Corporate Tax and Trade Harmonization: source_links missing"
     ]
   }
 }
