@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-28 16:01
+# Tax Intelligence Briefing - 2026-12-28 22:01
 
-As of late 2026, the global corporate tax landscape is characterized by a dual-track environment: the technical stabilization of the OECD Pillar Two minimum tax framework alongside a volatile shift toward aggressive protectionist trade policies. While multinational entities continue to manage the administrative 'fatigue' associated with multi-jurisdictional Pillar Two compliance, the recent re-introduction of significant import tariffs in the United States and elsewhere has introduced a new layer of macroeconomic and tax policy uncertainty, compelling firms to reassess supply chain costs and cross-border trade models.
+The global tax landscape in late 2026 continues to experience deep structural shifts as statutory corporate rates flatten around a worldwide baseline of 23.52% while compliance frameworks harden. Multinationals remain burdened by Pillar Two administrative fatigue, but the dominant expanding vector involves aggressive national trade tariffs and accelerating digital tax enforcement through automated e-invoicing.
