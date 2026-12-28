@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T10:03:28.800772Z",
-  "executive_briefing": "As of late 2026, global corporate tax policy continues to center on stabilization, digital modernization, and compliance harmonization. Statutory corporate tax rates have flattened globally, with the worldwide average hovering around 23.52%. Concurrently, the multi-jurisdictional implementation of the Pillar Two global minimum tax and accelerated digital enforcement frameworks\u2014such as Peppol-based e-invoicing mandates\u2014drive significant transformation and compliance pressures for multinational corporations worldwide.",
+  "last_updated": "2026-12-28T16:01:46.698764Z",
+  "executive_briefing": "As of late 2026, the global corporate tax landscape is characterized by a dual-track environment: the technical stabilization of the OECD Pillar Two minimum tax framework alongside a volatile shift toward aggressive protectionist trade policies. While multinational entities continue to manage the administrative 'fatigue' associated with multi-jurisdictional Pillar Two compliance, the recent re-introduction of significant import tariffs in the United States and elsewhere has introduced a new layer of macroeconomic and tax policy uncertainty, compelling firms to reassess supply chain costs and cross-border trade models.",
   "trends": [
     {
       "id": "stabilization-of-statutory-corporate-rates",
@@ -8,10 +8,10 @@
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Global statutory corporate tax rates have largely stabilized following long-term downward trends, with the worldwide average remaining around 23.52% across monitored jurisdictions as base integrity stays a priority.",
+      "summary": "Global statutory corporate tax rates have flattened into a stable phase, with the worldwide average maintaining a baseline near 23.52% as jurisdictions prioritize revenue base integrity over competitive rate slashing.",
       "evidence": [
         "The 2026 worldwide average corporate tax rate is 23.52% across 181 jurisdictions.",
-        "OECD Corporate Tax Statistics and Tax Foundation trackers indicate baseline rates have largely flattened into a stable phase."
+        "OECD data confirms that corporate tax rate trajectories have largely flattened."
       ],
       "source_links": [
         "https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026",
@@ -41,7 +41,7 @@
         "source_risk": "low"
       },
       "confidence": 0.98,
-      "reasoning": "Recent 2026 Tax Foundation and OECD data confirm that the global rate trajectory has flattened into a stable breakthrough phase with minimal volatility.",
+      "reasoning": "Data remains consistent with previous quarters, confirming a matured and stable global rate environment.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -51,7 +51,7 @@
         "previous_velocity": "Steady",
         "new_sources": [],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
@@ -60,32 +60,39 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "Tax authorities worldwide are rapidly expanding electronic invoicing architectures and automated transaction reporting frameworks to improve compliance transparency, as seen with ongoing regional e-invoicing rollouts.",
+      "summary": "Tax administrations are rapidly integrating structured e-invoicing (e.g., Peppol-based systems like Singapore's InvoiceNow) to automate compliance, enhance transparency, and reduce manual reporting errors.",
       "evidence": [
-        "Widespread enterprise adoption and integration of structured e-invoicing standards.",
-        "Singapore and international tax administrations implementing progressive digital compliance mandates."
+        "Widespread adoption of the Peppol-based InvoiceNow framework in Singapore.",
+        "Governments are pivoting to real-time transactional reporting to improve auditing capabilities."
       ],
       "source_links": [
-        "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
-        "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates"
+        "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
+        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+        "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html"
       ],
       "source_details": [
         {
-          "url": "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
-          "domain": "taxsummaries.pwc.com",
-          "type": "secondary",
+          "url": "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
+          "domain": "imda.gov.sg",
+          "type": "primary",
           "published_date": null
         },
         {
-          "url": "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
           "domain": "iras.gov.sg",
           "type": "primary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
+          "domain": "avalara.com",
+          "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 2,
-        "primary_source_count": 1,
+        "total_sources": 3,
+        "primary_source_count": 2,
         "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
@@ -93,7 +100,7 @@
         "source_risk": "low"
       },
       "confidence": 0.95,
-      "reasoning": "Accelerated deployment of e-invoicing systems and automation tools maintain rapid momentum within the breakthrough phase.",
+      "reasoning": "Standardized digital mandates are accelerating globally, moving from elective pilots to required enterprise infrastructure.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -102,15 +109,13 @@
         "velocity_delta": 0,
         "previous_velocity": "Fast",
         "new_sources": [
-          "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
-          "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates"
-        ],
-        "dropped_sources": [
-          "https://e-invoicing.org/singapore",
-          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-          "https://www.cleartax.com/sg/en/e-invoicing-singapore",
+          "https://www.avalara.com/us/en/learn/guides/what-is-electronic-invoicing-e-invoicing.html",
           "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
           "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
+        ],
+        "dropped_sources": [
+          "https://taxsummaries.pwc.com/singapore/corporate/tax-administration",
+          "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates"
         ],
         "summary_changed": true
       }
@@ -121,15 +126,15 @@
       "stage": "Fatigue",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "The global rollout of the 15% minimum corporate tax framework continues to create administrative burdens and compliance friction for multinational entities due to complex, staggered adoption timelines.",
+      "summary": "Multinational entities are experiencing operational fatigue due to the ongoing, complex, and staggered implementation of the 15% global minimum tax across varying jurisdictions.",
       "evidence": [
-        "Global Anti-Base Erosion rules (GloBE) creating complex multi-jurisdictional compliance and enforcement requirements.",
-        "Staggered legislative rollouts and country tracker updates showing ongoing harmonization hurdles."
+        "Ongoing complexity in reconciling local tax codes with OECD GloBE rules.",
+        "Continuous updates from PwC and Deloitte country trackers reveal disparate national progress."
       ],
       "source_links": [
         "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
         "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
-        "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html"
+        "https://www.deloitte.com/us/en/services/audit-assurance/articles/pillar-two-tax.html"
       ],
       "source_details": [
         {
@@ -145,7 +150,7 @@
           "published_date": null
         },
         {
-          "url": "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html",
+          "url": "https://www.deloitte.com/us/en/services/audit-assurance/articles/pillar-two-tax.html",
           "domain": "deloitte.com",
           "type": "secondary",
           "published_date": null
@@ -161,7 +166,7 @@
         "source_risk": "medium"
       },
       "confidence": 0.94,
-      "reasoning": "Persistent administrative complexity and multi-jurisdictional rollout friction sustain corporate compliance fatigue.",
+      "reasoning": "Legislative implementation remains a multi-year, resource-intensive burden that has entered a phase of sustained, steady-state administrative fatigue.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -169,38 +174,103 @@
         "previous_stage": "Fatigue",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [],
+        "new_sources": [
+          "https://www.deloitte.com/us/en/services/audit-assurance/articles/pillar-two-tax.html"
+        ],
+        "dropped_sources": [
+          "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html"
+        ],
+        "summary_changed": true
+      }
+    },
+    {
+      "id": "resurgence-of-global-import-tariffs",
+      "name": "Resurgence of Global Import Tariffs",
+      "stage": "Incubation",
+      "velocity": "Fast",
+      "category": "Tariffs",
+      "summary": "A rapid shift toward aggressive import tariffs, particularly in the U.S., is creating significant uncertainty in international trade policy, impacting supply chain costs and corporate tax planning.",
+      "evidence": [
+        "Recent announcements by the U.S. administration regarding new import tariff slates.",
+        "Active monitoring by trade commissions of HTS and tariff-related trade disputes."
+      ],
+      "source_links": [
+        "https://www.reuters.com/business/tariffs",
+        "https://usacustomsclearance.com/import-tariffs-updates",
+        "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.reuters.com/business/tariffs",
+          "domain": "reuters.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://usacustomsclearance.com/import-tariffs-updates",
+          "domain": "usacustomsclearance.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
+          "domain": "usitc.gov",
+          "type": "primary",
+          "published_date": null
+        }
+      ],
+      "source_quality": {
+        "total_sources": 3,
+        "primary_source_count": 1,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": true,
+        "source_risk": "low"
+      },
+      "confidence": 0.92,
+      "reasoning": "This is a new, high-velocity trend that is rapidly emerging and disrupting existing international tax and trade expectations.",
+      "validation_flags": [],
+      "changed_since_previous_run": {
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
+        "new_sources": [
+          "https://www.reuters.com/business/tariffs",
+          "https://usacustomsclearance.com/import-tariffs-updates",
+          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
+        ],
         "dropped_sources": [],
         "summary_changed": false
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.5-flash-lite",
+    "agent": "gemini-3.1-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-28T10:03:28.800772Z",
-    "active_narratives": 3,
+    "timestamp": "2026-12-28T16:01:46.698764Z",
+    "active_narratives": 4,
     "validation": {
-      "accepted": 3,
+      "accepted": 4,
       "rejected": 0,
       "validation_error_count": 0
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gemini-3.1-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-28T10:03:28.800772Z",
-      "search_result_count": 26,
+      "timestamp": "2026-12-28T16:01:46.698764Z",
+      "search_result_count": 25,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3.1-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-28T10:03:28.800772Z",
-    "search_result_count": 26,
+    "timestamp": "2026-12-28T16:01:46.698764Z",
+    "search_result_count": 25,
     "validation_error_count": 0,
     "validation_failures": []
   }
