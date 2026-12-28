@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T22:01:56.104696Z",
-  "executive_briefing": "As of late 2026, global corporate tax policy centers heavily on stabilization, digital modernization, and compliance adjustments. Statutory corporate tax rates continue to plateau globally, though strategic modifications are occurring in select jurisdictions like Ukraine and regional ASEAN markets. Concurrently, the multi-jurisdictional implementation of the Pillar Two global minimum tax and accelerated digital enforcement frameworks\u2014exemplified by Singapore's Peppol-based InvoiceNow mandates and wider transaction reporting\u2014drive substantial transformation and compliance pressures for multinational corporations worldwide.",
+  "last_updated": "2026-12-28T04:03:09.893735Z",
+  "executive_briefing": "As of late 2026, global corporate tax policy continues to center heavily on stabilization, digital modernization, and compliance adjustments. Statutory corporate tax rates have flattened globally, with the worldwide average hovering around 23.52%. Concurrently, the multi-jurisdictional implementation of the Pillar Two global minimum tax and accelerated digital enforcement frameworks\u2014exemplified by Singapore's Peppol-based InvoiceNow mandates\u2014drive substantial transformation and compliance pressures for multinational corporations worldwide.",
   "trends": [
     {
       "id": "stabilization-of-statutory-corporate-rates",
@@ -8,36 +8,53 @@
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Global statutory corporate tax rates have largely stabilized following long-term downward trends, with only a small number of countries adjusting rates in 2026 as base integrity remains a priority.",
+      "summary": "Global statutory corporate tax rates have largely stabilized following long-term downward trends, with the worldwide average remaining around 23.52% across monitored jurisdictions as base integrity stays a priority.",
       "evidence": [
-        "In 2026, nine countries made changes to their statutory corporate income tax rates.",
-        "OECD Corporate Tax Statistics indicate that a minority of covered jurisdictions maintain rates at or above 30 percent."
+        "The 2026 worldwide average corporate tax rate is 23.52% across 181 jurisdictions.",
+        "OECD Corporate Tax Statistics and Tax Foundation trackers indicate baseline rates have largely flattened into a stable phase."
       ],
-      "source_links": [],
-      "source_details": [],
+      "source_links": [
+        "https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026",
+        "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+      ],
+      "source_details": [
+        {
+          "url": "https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026",
+          "domain": "taxfoundation.org",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html",
+          "domain": "oecd.org",
+          "type": "primary",
+          "published_date": null
+        }
+      ],
       "source_quality": {
-        "total_sources": 0,
-        "primary_source_count": 0,
-        "secondary_source_count": 0,
+        "total_sources": 2,
+        "primary_source_count": 1,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
+        "has_primary_sources": true,
+        "source_risk": "low"
       },
       "confidence": 0.98,
-      "reasoning": "Recent 2026 OECD data and Tax Foundation trackers confirm that while isolated adjustments happen, the broader global rate trajectory has flattened into a stable breakthrough phase.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "reasoning": "Recent 2026 Tax Foundation and OECD data confirm that the global rate trajectory has flattened into a stable breakthrough phase with minimal volatility.",
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [],
+        "new_sources": [
+          "https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026",
+          "https://www.oecd.org/en/publications/corporate-tax-statistics-2026_73af6222-en.html"
+        ],
         "dropped_sources": [],
-        "summary_changed": false
+        "summary_changed": true
       }
     },
     {
@@ -49,18 +66,26 @@
       "summary": "Tax authorities worldwide are rapidly expanding electronic invoicing architectures and automated transaction reporting frameworks to improve compliance transparency, as seen with Singapore's InvoiceNow mandates.",
       "evidence": [
         "Widespread enterprise adoption and integration of structured e-invoicing standards.",
-        "Regulatory push toward automated, real-time transaction tracking across global commercial networks such as Singapore's Peppol framework."
+        "Singapore's phased implementation of the GST InvoiceNow Requirement extending from voluntary registrants through 2031."
       ],
       "source_links": [
         "https://e-invoicing.org/singapore",
+        "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
         "https://www.cleartax.com/sg/en/e-invoicing-singapore",
-        "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html"
+        "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
+        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
       ],
       "source_details": [
         {
           "url": "https://e-invoicing.org/singapore",
           "domain": "e-invoicing.org",
           "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
+          "domain": "imda.gov.sg",
+          "type": "primary",
           "published_date": null
         },
         {
@@ -74,6 +99,74 @@
           "domain": "avalara.com",
           "type": "secondary",
           "published_date": null
+        },
+        {
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+          "domain": "iras.gov.sg",
+          "type": "primary",
+          "published_date": null
+        }
+      ],
+      "source_quality": {
+        "total_sources": 5,
+        "primary_source_count": 2,
+        "secondary_source_count": 3,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": true,
+        "source_risk": "low"
+      },
+      "confidence": 0.95,
+      "reasoning": "Accelerated deployment of e-invoicing systems and automation tools like Singapore's InvoiceNow maintain rapid momentum within the breakthrough phase.",
+      "validation_flags": [],
+      "changed_since_previous_run": {
+        "is_new": false,
+        "stage_delta": 0,
+        "previous_stage": "Breakthrough",
+        "velocity_delta": 0,
+        "previous_velocity": "Fast",
+        "new_sources": [
+          "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
+          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
+        ],
+        "dropped_sources": [],
+        "summary_changed": false
+      }
+    },
+    {
+      "id": "pillar-two-implementation-friction",
+      "name": "Pillar Two Implementation Friction",
+      "stage": "Fatigue",
+      "velocity": "Steady",
+      "category": "Corporate Tax",
+      "summary": "The global rollout of the 15% minimum corporate tax framework continues to create administrative burdens and compliance friction for multinational entities due to complex, staggered adoption timelines.",
+      "evidence": [
+        "Global Anti-Base Erosion rules (GloBE) creating complex multi-jurisdictional compliance and enforcement requirements.",
+        "Staggered legislative rollouts and country tracker updates showing ongoing harmonization hurdles."
+      ],
+      "source_links": [
+        "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+        "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
+        "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html",
+          "domain": "pwc.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
+          "domain": "moodys.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html",
+          "domain": "deloitte.com",
+          "type": "secondary",
+          "published_date": null
         }
       ],
       "source_quality": {
@@ -85,96 +178,20 @@
         "has_primary_sources": false,
         "source_risk": "medium"
       },
-      "confidence": 0.95,
-      "reasoning": "Accelerated deployment of e-invoicing systems and automation tools maintains rapid momentum within the breakthrough phase.",
-      "validation_flags": [],
-      "changed_since_previous_run": {
-        "is_new": false,
-        "stage_delta": 0,
-        "previous_stage": "Breakthrough",
-        "velocity_delta": 0,
-        "previous_velocity": "Fast",
-        "new_sources": [
-          "https://e-invoicing.org/singapore",
-          "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-          "https://www.cleartax.com/sg/en/e-invoicing-singapore"
-        ],
-        "dropped_sources": [
-          "https://grokipedia.com/page/Invoicing_Software"
-        ],
-        "summary_changed": true
-      }
-    },
-    {
-      "id": "pillar-two-implementation-friction",
-      "name": "Pillar Two Implementation Friction",
-      "stage": "Fatigue",
-      "velocity": "Steady",
-      "category": "Corporate Tax",
-      "summary": "The global rollout of the 15% minimum corporate tax framework continues to create administrative burdens and compliance friction for multinational entities due to complex, staggered adoption timelines.",
-      "evidence": [
-        "Approximately 140 countries progressing through fragmented legislative timelines for global minimum tax adoption.",
-        "Prolonged compliance timelines and harmonization hurdles challenging tax departments of multinational corporations."
-      ],
-      "source_links": [],
-      "source_details": [],
-      "source_quality": {
-        "total_sources": 0,
-        "primary_source_count": 0,
-        "secondary_source_count": 0,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
-      },
       "confidence": 0.94,
       "reasoning": "Persistent administrative complexity and multi-jurisdictional rollout friction sustain corporate compliance fatigue.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
+      "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
         "stage_delta": 0,
         "previous_stage": "Fatigue",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [],
-        "dropped_sources": [],
-        "summary_changed": false
-      }
-    },
-    {
-      "id": "regional-asean-corporate-tax-and-trade-harmonization",
-      "name": "Regional ASEAN Corporate Tax and Trade Harmonization",
-      "stage": "Incubation",
-      "velocity": "Steady",
-      "category": "International",
-      "summary": "ASEAN economies continue navigating nuanced corporate tax structures, balancing competitive regional rates like Singapore's 17% alongside broader regional tax guidance updates for 2026.",
-      "evidence": [
-        "ASEAN 6 Tax Guides outlining localized standard corporate tax variations and exemptions.",
-        "Ongoing regional alignment attempts concerning tax incentives and compliance."
-      ],
-      "source_links": [],
-      "source_details": [],
-      "source_quality": {
-        "total_sources": 0,
-        "primary_source_count": 0,
-        "secondary_source_count": 0,
-        "wikipedia_source_count": 0,
-        "blog_source_count": 0,
-        "has_primary_sources": false,
-        "source_risk": "high"
-      },
-      "confidence": 0.92,
-      "reasoning": "New regional insights and guides for 2026 emphasize the structural variances and competitive positioning of corporate tax frameworks within Southeast Asia.",
-      "validation_flags": [
-        "weak_source_support"
-      ],
-      "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
-        "new_sources": [],
+        "new_sources": [
+          "https://www.deloitte.com/an/en/services/tax/perspectives/oecd-pillar-two.html",
+          "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
+          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
+        ],
         "dropped_sources": [],
         "summary_changed": false
       }
@@ -183,46 +200,30 @@
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-27T22:01:56.104696Z",
-    "active_narratives": 4,
+    "timestamp": "2026-12-28T04:03:09.893735Z",
+    "active_narratives": 3,
     "validation": {
-      "accepted": 4,
+      "accepted": 3,
       "rejected": 0,
-      "validation_error_count": 7
+      "validation_error_count": 0
     },
     "run_health": {
-      "status": "warning",
+      "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-27T22:01:56.104696Z",
-      "search_result_count": 31,
-      "validation_error_count": 7,
-      "validation_failures": [
-        "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/AUq21aE92hjrazGKYAGQNlTOIR1ORUMs5EZb9YWOgOyq7fGQcQiq7fNbIVuOFWrQam7Ynm-99adxL5ZQ992RxYvrvOeYj9kGKwcZy2-VQV3PNw2GYUu-7xg3C6b7rmD-HruKR48oCtni_XXGXXlD6zELaOzcgxO_mgTnZp68-48kWFejI7SZRLlJwoQKsC3wxeWOIpqLEnBCuU3u0dh3lT3BW4bj1jdFzMIIvbI6qumk6ADS8s88eR-4flg0OJ1TBw'",
-        "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/AUq21aE92hjrazGKYAGQNlTOIR1ORUMs5EZb9YWOgf16Da6Uo_gftWUYY51T8f7UfCkot9eCYgva7o4TdH_GIKJNQ60mSsKuBrjmTPL3MpSK--42m7OqqgGc-idD-FXoCSpv5f72lS3MfzQ9XyQdCU7gg0OeSPchcrvVzuHBID2_1sp2P7xOCyaHuyGBbBmt25rwVKC5Q-_KoeEpVxQRRzRuPojY8u7qS7wNzAlHg4_W5muwsFU-osAT7x4ffQYCFInt_Y7mRPp1o-BQ70eJLioEizkJR8nRxi3Qnuo5UqVDOe2qwkAfHvW0oV3T8XeLeVBQrEA_9lIDKlZmtg0DCg'",
-        "Stabilization of Statutory Corporate Rates: source_links missing",
-        "Pillar Two Implementation Friction: dropped invalid source URL '/go/v1/AbwSOQZ39EOqazGKnAG-ZkBMgfBQbmgQmgwDb8EIg3j4JvoT0pStu1_Z_p20J-I--fmkDEZ4ekEGJYAiYaqebXz6g25lcsfRnjp229qlWXA-0dI1X049b7bLO6P367m1SrsoIDN3oU-iWlV_zI05TjwurGX_c6T1Sm8L1egHquLk9pp3LjCVemB3iPb5dI6X5p8YmQEk2VajIwDy90BQPiKBcbdhLsyn1liBYT_idEVHNjlz-kkqhQ5pSFuo-_fHo7NkC3mrJPsxoazGO-YpJuoveLiU8RY5XTpExpkask87QsDaRww'",
-        "Pillar Two Implementation Friction: source_links missing",
-        "Regional ASEAN Corporate Tax and Trade Harmonization: dropped invalid source URL '/go/v1/Ac4D56n9VQiDazGKnAHQupsqRn7tkgOgEDOYiT-bgm-hT9DS6Wm2ttecNVa2Ukphjug9d7IRQL2tzrjxmKwt4hzQ7IiWlbRxvBeIh6VauT-SOkMXfNLtbQ5keiFOGnVRnpkyrORIqI0LQLIDugtHev6feE3iQhu1Wm7qr0OsefcL0igzsfD4As9fwRxyXVJ54DQVsn6miTJcc01XcULVrWyS55E0Q0M_k1CtBfBm3N1Ln5RY1RonZe1rJk03cNeS6AWUbcyOHzKOVElxS_eE6K-x5G1Hto1Pm0LdtPrOGs0J'",
-        "Regional ASEAN Corporate Tax and Trade Harmonization: source_links missing"
-      ]
+      "timestamp": "2026-12-28T04:03:09.893735Z",
+      "search_result_count": 18,
+      "validation_error_count": 0,
+      "validation_failures": []
     }
   },
   "run_health": {
-    "status": "warning",
+    "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-27T22:01:56.104696Z",
-    "search_result_count": 31,
-    "validation_error_count": 7,
-    "validation_failures": [
-      "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/AUq21aE92hjrazGKYAGQNlTOIR1ORUMs5EZb9YWOgOyq7fGQcQiq7fNbIVuOFWrQam7Ynm-99adxL5ZQ992RxYvrvOeYj9kGKwcZy2-VQV3PNw2GYUu-7xg3C6b7rmD-HruKR48oCtni_XXGXXlD6zELaOzcgxO_mgTnZp68-48kWFejI7SZRLlJwoQKsC3wxeWOIpqLEnBCuU3u0dh3lT3BW4bj1jdFzMIIvbI6qumk6ADS8s88eR-4flg0OJ1TBw'",
-      "Stabilization of Statutory Corporate Rates: dropped invalid source URL '/go/v1/AUq21aE92hjrazGKYAGQNlTOIR1ORUMs5EZb9YWOgf16Da6Uo_gftWUYY51T8f7UfCkot9eCYgva7o4TdH_GIKJNQ60mSsKuBrjmTPL3MpSK--42m7OqqgGc-idD-FXoCSpv5f72lS3MfzQ9XyQdCU7gg0OeSPchcrvVzuHBID2_1sp2P7xOCyaHuyGBbBmt25rwVKC5Q-_KoeEpVxQRRzRuPojY8u7qS7wNzAlHg4_W5muwsFU-osAT7x4ffQYCFInt_Y7mRPp1o-BQ70eJLioEizkJR8nRxi3Qnuo5UqVDOe2qwkAfHvW0oV3T8XeLeVBQrEA_9lIDKlZmtg0DCg'",
-      "Stabilization of Statutory Corporate Rates: source_links missing",
-      "Pillar Two Implementation Friction: dropped invalid source URL '/go/v1/AbwSOQZ39EOqazGKnAG-ZkBMgfBQbmgQmgwDb8EIg3j4JvoT0pStu1_Z_p20J-I--fmkDEZ4ekEGJYAiYaqebXz6g25lcsfRnjp229qlWXA-0dI1X049b7bLO6P367m1SrsoIDN3oU-iWlV_zI05TjwurGX_c6T1Sm8L1egHquLk9pp3LjCVemB3iPb5dI6X5p8YmQEk2VajIwDy90BQPiKBcbdhLsyn1liBYT_idEVHNjlz-kkqhQ5pSFuo-_fHo7NkC3mrJPsxoazGO-YpJuoveLiU8RY5XTpExpkask87QsDaRww'",
-      "Pillar Two Implementation Friction: source_links missing",
-      "Regional ASEAN Corporate Tax and Trade Harmonization: dropped invalid source URL '/go/v1/Ac4D56n9VQiDazGKnAHQupsqRn7tkgOgEDOYiT-bgm-hT9DS6Wm2ttecNVa2Ukphjug9d7IRQL2tzrjxmKwt4hzQ7IiWlbRxvBeIh6VauT-SOkMXfNLtbQ5keiFOGnVRnpkyrORIqI0LQLIDugtHev6feE3iQhu1Wm7qr0OsefcL0igzsfD4As9fwRxyXVJ54DQVsn6miTJcc01XcULVrWyS55E0Q0M_k1CtBfBm3N1Ln5RY1RonZe1rJk03cNeS6AWUbcyOHzKOVElxS_eE6K-x5G1Hto1Pm0LdtPrOGs0J'",
-      "Regional ASEAN Corporate Tax and Trade Harmonization: source_links missing"
-    ]
+    "timestamp": "2026-12-28T04:03:09.893735Z",
+    "search_result_count": 18,
+    "validation_error_count": 0,
+    "validation_failures": []
   }
 }
