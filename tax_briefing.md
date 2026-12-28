@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-28 04:03
+# Tax Intelligence Briefing - 2026-12-28 10:03
 
-As of late 2026, global corporate tax policy continues to center heavily on stabilization, digital modernization, and compliance adjustments. Statutory corporate tax rates have flattened globally, with the worldwide average hovering around 23.52%. Concurrently, the multi-jurisdictional implementation of the Pillar Two global minimum tax and accelerated digital enforcement frameworks—exemplified by Singapore's Peppol-based InvoiceNow mandates—drive substantial transformation and compliance pressures for multinational corporations worldwide.
+As of late 2026, global corporate tax policy continues to center on stabilization, digital modernization, and compliance harmonization. Statutory corporate tax rates have flattened globally, with the worldwide average hovering around 23.52%. Concurrently, the multi-jurisdictional implementation of the Pillar Two global minimum tax and accelerated digital enforcement frameworks—such as Peppol-based e-invoicing mandates—drive significant transformation and compliance pressures for multinational corporations worldwide.
