@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-28 22:01
+# Tax Intelligence Briefing - 2026-12-29 04:01
 
-The global tax landscape in late 2026 continues to experience deep structural shifts as statutory corporate rates flatten around a worldwide baseline of 23.52% while compliance frameworks harden. Multinationals remain burdened by Pillar Two administrative fatigue, but the dominant expanding vector involves aggressive national trade tariffs and accelerating digital tax enforcement through automated e-invoicing.
+The global tax landscape in late 2026 continues to experience deep structural shifts as statutory corporate rates flatten around a worldwide baseline while compliance frameworks harden. Multinationals remain burdened by Pillar Two administrative fatigue, but the dominant expanding vector involves aggressive national trade tariffs and accelerating digital tax enforcement through automated e-invoicing and real-time transactional reporting.
