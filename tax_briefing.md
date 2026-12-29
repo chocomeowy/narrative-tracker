@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-29 04:01
+# Tax Intelligence Briefing - 2026-12-29 10:01
 
-The global tax landscape in late 2026 continues to experience deep structural shifts as statutory corporate rates flatten around a worldwide baseline while compliance frameworks harden. Multinationals remain burdened by Pillar Two administrative fatigue, but the dominant expanding vector involves aggressive national trade tariffs and accelerating digital tax enforcement through automated e-invoicing and real-time transactional reporting.
+As of late 2026, the global tax environment is defined by the crystallization of a 23.5% average corporate tax baseline and the hardening of digital compliance via widespread Peppol-based e-invoicing mandates. While administrative friction remains high due to the staggered implementation of Pillar Two (Global Minimum Tax), the most disruptive emergent force is the weaponization of tariffs, which is forcing a total overhaul of multinational supply chain tax strategies. Governments are increasingly prioritizing data-driven real-time transactional monitoring over traditional audits.
