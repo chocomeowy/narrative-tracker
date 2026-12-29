@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-29 16:01
+# Tax Intelligence Briefing - 2026-12-29 22:01
 
-As of late 2026, the global corporate tax landscape has reached a mature state of equilibrium, with statutory rates centering around 23.5%. The primary driver of global tax strategy is no longer base erosion, but rather the rapid weaponization of import tariffs and the mandatory adoption of Peppol-based digital compliance. Governments are increasingly utilizing real-time transactional data from e-invoicing networks to enforce compliance, while Pillar Two implementation has entered a period of administrative fatigue due to the inherent complexity of local legislative adoption.
+As of late 2026, corporate tax rates continue to display stability globally, holding around the 23.52% worldwide average, while international trade measures and digital compliance frameworks dominate multinational strategy. Pillar Two implementation faces ongoing administrative resistance and complexity, and digital compliance continues its rapid march toward mandatory real-time enforcement via architectures such as Singapore's InvoiceNow and Peppol standards.
