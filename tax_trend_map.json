@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T22:01:39.686608Z",
-  "executive_briefing": "As of late 2026, corporate tax rates continue to display stability globally, holding around the 23.52% worldwide average, while international trade measures and digital compliance frameworks dominate multinational strategy. Pillar Two implementation faces ongoing administrative resistance and complexity, and digital compliance continues its rapid march toward mandatory real-time enforcement via architectures such as Singapore's InvoiceNow and Peppol standards.",
+  "last_updated": "2026-12-30T04:01:52.186623Z",
+  "executive_briefing": "As of late 2026, the international tax and trade environment is characterized by a stabilization of global statutory corporate tax rates around 23.52%, alongside significant disruption driven by new U.S. import tariffs and trade measures. Concurrently, the implementation of OECD Pillar Two rules continues to generate administrative fatigue for multinational corporations, while digital tax administration and e-invoicing mandates, such as Singapore's InvoiceNow and Peppol standards, advance rapidly toward mandatory enforcement.",
   "trends": [
     {
       "id": "stabilization-of-statutory-corporate-rates",
@@ -8,7 +8,7 @@
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Global statutory corporate tax rates have flattened, with the 2026 worldwide average settling at approximately 23.52% across 181 jurisdictions.",
+      "summary": "Global statutory corporate tax rates have flattened, with the worldwide average settling at approximately 23.52% across 181 jurisdictions.",
       "evidence": [
         "Tax Foundation 2026 data confirms the worldwide average rate is 23.52%.",
         "OECD Corporate Tax Statistics provide comprehensive indicators showing flat global statutory averages."
@@ -41,7 +41,7 @@
         "source_risk": "low"
       },
       "confidence": 0.98,
-      "reasoning": "Data from both the Tax Foundation and OECD confirm that corporate tax rates have plateaued globally, ending the race-to-the-bottom trend.",
+      "reasoning": "Data from the Tax Foundation and OECD confirms that statutory rates have plateaued globally, with no significant divergence from previous metrics.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -50,9 +50,7 @@
         "velocity_delta": 0,
         "previous_velocity": "Steady",
         "new_sources": [],
-        "dropped_sources": [
-          "https://kpmg.com/us/en/taxnewsflash/news/2026/07/oecd-corporate-tax-statistics-2026.html"
-        ],
+        "dropped_sources": [],
         "summary_changed": true
       }
     },
@@ -102,7 +100,7 @@
         "source_risk": "low"
       },
       "confidence": 0.96,
-      "reasoning": "Digital compliance mandates have shifted from optional pilots to rigid operational requirements for value-added and goods and services taxes.",
+      "reasoning": "Digital compliance mandates continue to evolve rapidly from pilots into strict operational requirements for value-added and goods and services taxes.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -110,13 +108,9 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [
-          "https://e-invoicing.org/singapore"
-        ],
-        "dropped_sources": [
-          "https://www.cleartax.com/sg/en/e-invoicing-singapore"
-        ],
-        "summary_changed": true
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": false
       }
     },
     {
@@ -165,7 +159,7 @@
         "source_risk": "medium"
       },
       "confidence": 0.94,
-      "reasoning": "The complexity of localized GloBE legislative adoption continues to stretch enterprise tax departments, justifying a sustained 'Fatigue' classification.",
+      "reasoning": "The complex realities of localized GloBE legislative adoption continue to stretch enterprise tax departments, justifying a sustained 'Fatigue' classification.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -173,12 +167,69 @@
         "previous_stage": "Fatigue",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
+        "new_sources": [],
+        "dropped_sources": [],
+        "summary_changed": false
+      }
+    },
+    {
+      "id": "uncertainty-and-expansion-in-international-trade-tariffs",
+      "name": "Uncertainty and Expansion in International Trade Tariffs",
+      "stage": "Incubation",
+      "velocity": "Fast",
+      "category": "Tariffs",
+      "summary": "New slates of import tariffs ordered by the U.S. administration are driving economic uncertainty and prompting rigorous monitoring of changing trade flows and costs.",
+      "evidence": [
+        "Reuters reports that recent presidential orders on import tariffs have thrown the global economy into uncertainty.",
+        "Brookings and St. Louis Fed data interactives track shifts in U.S. trade flows, tariffs applied, and price changes."
+      ],
+      "source_links": [
+        "https://www.reuters.com/business/tariffs",
+        "https://www.stlouisfed.org/on-the-economy/2026/jan/shifting-us-import-landscape-recent-changes-tariffs-trade",
+        "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.reuters.com/business/tariffs",
+          "domain": "reuters.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.stlouisfed.org/on-the-economy/2026/jan/shifting-us-import-landscape-recent-changes-tariffs-trade",
+          "domain": "stlouisfed.org",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies",
+          "domain": "brookings.edu",
+          "type": "primary",
+          "published_date": null
+        }
+      ],
+      "source_quality": {
+        "total_sources": 3,
+        "primary_source_count": 1,
+        "secondary_source_count": 2,
+        "wikipedia_source_count": 0,
+        "blog_source_count": 0,
+        "has_primary_sources": true,
+        "source_risk": "low"
+      },
+      "confidence": 0.95,
+      "reasoning": "Recent aggressive trade policy announcements introduce fresh compliance volatility and require real-time tracking of import duties and supply chains.",
+      "validation_flags": [],
+      "changed_since_previous_run": {
+        "is_new": true,
+        "stage_delta": "new",
+        "velocity_delta": "new",
         "new_sources": [
-          "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html"
+          "https://www.reuters.com/business/tariffs",
+          "https://www.stlouisfed.org/on-the-economy/2026/jan/shifting-us-import-landscape-recent-changes-tariffs-trade",
+          "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies"
         ],
-        "dropped_sources": [
-          "https://www.pwc.com/gx/en/services/tax/pillar-two-readiness/country-tracker.html"
-        ],
+        "dropped_sources": [],
         "summary_changed": false
       }
     }
@@ -186,10 +237,10 @@
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-29T22:01:39.686608Z",
-    "active_narratives": 3,
+    "timestamp": "2026-12-30T04:01:52.186623Z",
+    "active_narratives": 4,
     "validation": {
-      "accepted": 3,
+      "accepted": 4,
       "rejected": 0,
       "validation_error_count": 0
     },
@@ -197,8 +248,8 @@
       "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-29T22:01:39.686608Z",
-      "search_result_count": 31,
+      "timestamp": "2026-12-30T04:01:52.186623Z",
+      "search_result_count": 25,
       "validation_error_count": 0,
       "validation_failures": []
     }
@@ -207,8 +258,8 @@
     "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-29T22:01:39.686608Z",
-    "search_result_count": 31,
+    "timestamp": "2026-12-30T04:01:52.186623Z",
+    "search_result_count": 25,
     "validation_error_count": 0,
     "validation_failures": []
   }

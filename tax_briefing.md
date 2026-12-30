@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-29 22:01
+# Tax Intelligence Briefing - 2026-12-30 04:01
 
-As of late 2026, corporate tax rates continue to display stability globally, holding around the 23.52% worldwide average, while international trade measures and digital compliance frameworks dominate multinational strategy. Pillar Two implementation faces ongoing administrative resistance and complexity, and digital compliance continues its rapid march toward mandatory real-time enforcement via architectures such as Singapore's InvoiceNow and Peppol standards.
+As of late 2026, the international tax and trade environment is characterized by a stabilization of global statutory corporate tax rates around 23.52%, alongside significant disruption driven by new U.S. import tariffs and trade measures. Concurrently, the implementation of OECD Pillar Two rules continues to generate administrative fatigue for multinational corporations, while digital tax administration and e-invoicing mandates, such as Singapore's InvoiceNow and Peppol standards, advance rapidly toward mandatory enforcement.
