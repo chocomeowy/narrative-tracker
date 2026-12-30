@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T04:01:52.186623Z",
-  "executive_briefing": "As of late 2026, the international tax and trade environment is characterized by a stabilization of global statutory corporate tax rates around 23.52%, alongside significant disruption driven by new U.S. import tariffs and trade measures. Concurrently, the implementation of OECD Pillar Two rules continues to generate administrative fatigue for multinational corporations, while digital tax administration and e-invoicing mandates, such as Singapore's InvoiceNow and Peppol standards, advance rapidly toward mandatory enforcement.",
+  "last_updated": "2026-12-30T10:01:33.350059Z",
+  "executive_briefing": "As of late 2026, the global corporate tax landscape remains dominated by a stable average statutory rate of 23.52%, though significant volatility has been introduced by aggressive U.S. tariff policies and the ongoing administrative burdens of OECD Pillar Two compliance. Digital tax transformation is accelerating, particularly in Singapore, where mandatory e-invoicing (InvoiceNow) is institutionalizing real-time transaction reporting. Organizations are managing a dual-pressure environment of high regulatory compliance fatigue and increasing geopolitical uncertainty affecting supply chain cost structures.",
   "trends": [
     {
       "id": "stabilization-of-statutory-corporate-rates",
@@ -8,7 +8,7 @@
       "stage": "Breakthrough",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Global statutory corporate tax rates have flattened, with the worldwide average settling at approximately 23.52% across 181 jurisdictions.",
+      "summary": "Global statutory corporate tax rates have flattened, with the worldwide average settling at approximately 23.52% across 181 jurisdictions as of late 2026.",
       "evidence": [
         "Tax Foundation 2026 data confirms the worldwide average rate is 23.52%.",
         "OECD Corporate Tax Statistics provide comprehensive indicators showing flat global statutory averages."
@@ -41,7 +41,7 @@
         "source_risk": "low"
       },
       "confidence": 0.98,
-      "reasoning": "Data from the Tax Foundation and OECD confirms that statutory rates have plateaued globally, with no significant divergence from previous metrics.",
+      "reasoning": "Data from the Tax Foundation and OECD consistently confirms that statutory rates have plateaued globally, with no significant divergence from previous metrics.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -60,15 +60,15 @@
       "stage": "Breakthrough",
       "velocity": "Fast",
       "category": "Digital Tax",
-      "summary": "Tax authorities are institutionalizing e-invoicing as core infrastructure, with systems like Singapore's InvoiceNow setting the standard for global Peppol integration and reporting.",
+      "summary": "Tax authorities are institutionalizing e-invoicing as core infrastructure, with Singapore's mandatory InvoiceNow and Peppol integration setting a global standard for structured data submission.",
       "evidence": [
         "IMDA's nationwide e-invoicing initiative leverages the Peppol framework.",
-        "Singapore's multiyear mandate requires structured invoice data transmission to IRAS."
+        "GST-registered businesses in Singapore are now mandated to submit invoice data to IRAS through the InvoiceNow network."
       ],
       "source_links": [
         "https://www.imda.gov.sg/how-we-can-help/nationwide-e-invoicing-framework",
         "https://www.avalara.com/us/en/blog/singapore-e-invoicing-invoicenow-gst-invoicenow-mandate-2026-2031.html",
-        "https://e-invoicing.org/singapore"
+        "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
       ],
       "source_details": [
         {
@@ -84,23 +84,23 @@
           "published_date": null
         },
         {
-          "url": "https://e-invoicing.org/singapore",
-          "domain": "e-invoicing.org",
-          "type": "secondary",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+          "domain": "iras.gov.sg",
+          "type": "primary",
           "published_date": null
         }
       ],
       "source_quality": {
         "total_sources": 3,
-        "primary_source_count": 1,
-        "secondary_source_count": 2,
+        "primary_source_count": 2,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": true,
         "source_risk": "low"
       },
       "confidence": 0.96,
-      "reasoning": "Digital compliance mandates continue to evolve rapidly from pilots into strict operational requirements for value-added and goods and services taxes.",
+      "reasoning": "Digital compliance mandates have shifted from pilot programs to strict operational requirements for VAT and GST-registered taxpayers.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -108,9 +108,13 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "Fast",
-        "new_sources": [],
-        "dropped_sources": [],
-        "summary_changed": false
+        "new_sources": [
+          "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement"
+        ],
+        "dropped_sources": [
+          "https://e-invoicing.org/singapore"
+        ],
+        "summary_changed": true
       }
     },
     {
@@ -119,47 +123,40 @@
       "stage": "Fatigue",
       "velocity": "Steady",
       "category": "Corporate Tax",
-      "summary": "Multinationals face significant ongoing administrative burdens due to the fragmented global rollout of the 15% Global Minimum Tax (GloBE rules).",
+      "summary": "Multinationals face ongoing administrative burdens and resource strain due to the fragmented global rollout of the 15% Global Minimum Tax (GloBE rules).",
       "evidence": [
-        "Moody's and Deloitte insights highlight continuing compliance challenges and organizational resource strain.",
-        "EY implementation handbooks emphasize the complexity of enforcing a minimum tax floor across disparate jurisdictions."
+        "EY's 2026 Worldwide Corporate Tax Guide emphasizes the complexity of navigating diverse jurisdictional implementations.",
+        "Deloitte and Moody's indicate persistent compliance challenges for MNEs."
       ],
       "source_links": [
-        "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
-        "https://www.deloitte.com/us/en/services/audit-assurance/articles/pillar-two-tax.html",
-        "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf"
+        "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
+        "https://www.deloitte.com/southeast-asia/en/services/international-specialist-services/services/csg-2026-guide-to-taxation-in-sea.html"
       ],
       "source_details": [
         {
-          "url": "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html",
-          "domain": "moodys.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.deloitte.com/us/en/services/audit-assurance/articles/pillar-two-tax.html",
-          "domain": "deloitte.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf",
+          "url": "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide",
           "domain": "ey.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.deloitte.com/southeast-asia/en/services/international-specialist-services/services/csg-2026-guide-to-taxation-in-sea.html",
+          "domain": "deloitte.com",
           "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 3,
+        "total_sources": 2,
         "primary_source_count": 0,
-        "secondary_source_count": 3,
+        "secondary_source_count": 2,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": false,
         "source_risk": "medium"
       },
       "confidence": 0.94,
-      "reasoning": "The complex realities of localized GloBE legislative adoption continue to stretch enterprise tax departments, justifying a sustained 'Fatigue' classification.",
+      "reasoning": "The complex, multi-jurisdictional rollout of Pillar Two continues to consume significant tax department resources, justifying a sustained 'Fatigue' classification.",
       "validation_flags": [],
       "changed_since_previous_run": {
         "is_new": false,
@@ -167,77 +164,82 @@
         "previous_stage": "Fatigue",
         "velocity_delta": 0,
         "previous_velocity": "Steady",
-        "new_sources": [],
-        "dropped_sources": [],
-        "summary_changed": false
+        "new_sources": [
+          "https://www.deloitte.com/southeast-asia/en/services/international-specialist-services/services/csg-2026-guide-to-taxation-in-sea.html",
+          "https://www.ey.com/en_gl/technical/tax-guides/worldwide-corporate-tax-guide"
+        ],
+        "dropped_sources": [
+          "https://www.deloitte.com/us/en/services/audit-assurance/articles/pillar-two-tax.html",
+          "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/minimum-tax-implementation-handbook-pillar-two.pdf",
+          "https://www.moodys.com/web/en/us/insights/public-sector/understanding-pillar-two-the-global-minimum-tax-policy.html"
+        ],
+        "summary_changed": true
       }
     },
     {
       "id": "uncertainty-and-expansion-in-international-trade-tariffs",
       "name": "Uncertainty and Expansion in International Trade Tariffs",
-      "stage": "Incubation",
+      "stage": "Peak Hype",
       "velocity": "Fast",
       "category": "Tariffs",
-      "summary": "New slates of import tariffs ordered by the U.S. administration are driving economic uncertainty and prompting rigorous monitoring of changing trade flows and costs.",
+      "summary": "U.S. Section 301 tariffs and broader trade policy shifts are driving heightened market uncertainty, impacting global supply chains and trade cost structures.",
       "evidence": [
-        "Reuters reports that recent presidential orders on import tariffs have thrown the global economy into uncertainty.",
-        "Brookings and St. Louis Fed data interactives track shifts in U.S. trade flows, tariffs applied, and price changes."
+        "Recent U.S. presidential trade orders are penalizing specific trade partners, as reported by major international outlets.",
+        "The U.S. International Trade Commission maintains ongoing archives of rapidly changing tariff schedules."
       ],
       "source_links": [
-        "https://www.reuters.com/business/tariffs",
-        "https://www.stlouisfed.org/on-the-economy/2026/jan/shifting-us-import-landscape-recent-changes-tariffs-trade",
-        "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies"
+        "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
+        "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target"
       ],
       "source_details": [
         {
-          "url": "https://www.reuters.com/business/tariffs",
-          "domain": "reuters.com",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.stlouisfed.org/on-the-economy/2026/jan/shifting-us-import-landscape-recent-changes-tariffs-trade",
-          "domain": "stlouisfed.org",
-          "type": "secondary",
-          "published_date": null
-        },
-        {
-          "url": "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies",
-          "domain": "brookings.edu",
+          "url": "https://www.usitc.gov/harmonized_tariff_information/announcement_archive",
+          "domain": "usitc.gov",
           "type": "primary",
           "published_date": null
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target",
+          "domain": "aljazeera.com",
+          "type": "secondary",
+          "published_date": "2026-11-25"
         }
       ],
       "source_quality": {
-        "total_sources": 3,
+        "total_sources": 2,
         "primary_source_count": 1,
-        "secondary_source_count": 2,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": true,
         "source_risk": "low"
       },
       "confidence": 0.95,
-      "reasoning": "Recent aggressive trade policy announcements introduce fresh compliance volatility and require real-time tracking of import duties and supply chains.",
+      "reasoning": "Escalating trade policy announcements have moved the trend from Incubation to Peak Hype due to widespread industry concern and active trade policy implementation.",
       "validation_flags": [],
       "changed_since_previous_run": {
-        "is_new": true,
-        "stage_delta": "new",
-        "velocity_delta": "new",
+        "is_new": false,
+        "stage_delta": 2,
+        "previous_stage": "Incubation",
+        "velocity_delta": 0,
+        "previous_velocity": "Fast",
         "new_sources": [
-          "https://www.reuters.com/business/tariffs",
-          "https://www.stlouisfed.org/on-the-economy/2026/jan/shifting-us-import-landscape-recent-changes-tariffs-trade",
-          "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies"
+          "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target",
+          "https://www.usitc.gov/harmonized_tariff_information/announcement_archive"
         ],
-        "dropped_sources": [],
-        "summary_changed": false
+        "dropped_sources": [
+          "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies",
+          "https://www.reuters.com/business/tariffs",
+          "https://www.stlouisfed.org/on-the-economy/2026/jan/shifting-us-import-landscape-recent-changes-tariffs-trade"
+        ],
+        "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
-    "agent": "gemini-3.5-flash-lite",
+    "agent": "gemini-3.1-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-30T04:01:52.186623Z",
+    "timestamp": "2026-12-30T10:01:33.350059Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -246,20 +248,20 @@
     },
     "run_health": {
       "status": "success",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gemini-3.1-flash-lite",
       "focus": "Corporate Tax / Tariffs",
-      "timestamp": "2026-12-30T04:01:52.186623Z",
-      "search_result_count": 25,
+      "timestamp": "2026-12-30T10:01:33.350059Z",
+      "search_result_count": 32,
       "validation_error_count": 0,
       "validation_failures": []
     }
   },
   "run_health": {
     "status": "success",
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3.1-flash-lite",
     "focus": "Corporate Tax / Tariffs",
-    "timestamp": "2026-12-30T04:01:52.186623Z",
-    "search_result_count": 25,
+    "timestamp": "2026-12-30T10:01:33.350059Z",
+    "search_result_count": 32,
     "validation_error_count": 0,
     "validation_failures": []
   }
