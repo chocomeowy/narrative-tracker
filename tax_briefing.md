@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-30 22:01
+# Tax Intelligence Briefing - 2026-12-31 04:01
 
-The global tax landscape in late 2026 exhibits continued stabilization of statutory corporate rates at an average of 23.52%, while multinational organizations experience persistent operational strain from Pillar Two implementation and dynamic trade tariff policies. Meanwhile, digital transformation accelerates as automated e-invoicing standards become mandatory enforcement instruments for tax authorities like Singapore's IRAS.
+The global corporate tax landscape in late 2026 demonstrates continued stabilization of statutory rates globally around 23.52%, arresting decades of downward pressure, although multinational enterprises face operational friction due to the ongoing rollout of Pillar Two global minimum tax rules and regional variations like ASEAN frameworks. Concurrently, digital tax transformation accelerates, with real-time mandatory e-invoicing requirements (such as Singapore's GST InvoiceNow framework) becoming deeply embedded compliance standards.
