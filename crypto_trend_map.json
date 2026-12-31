@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T10:01:35.202373Z",
-  "executive_briefing": "The crypto landscape is experiencing foundational shifts centered around institutional maturity, regulatory stagnation, and native cross-chain interoperability. Bitcoin's integration into traditional finance is solidly anchored by nearly $100 billion in spot ETF assets under management and expanding corporate treasuries, keeping it in a phase of peak institutional adoption. Meanwhile, Ethereum maintains its dominant utility position as the primary decentralized smart contract execution layer. However, structural challenges remain apparent; the legislative stagnation surrounding the Clarity Act in the U.S. Senate has temporarily delayed comprehensive digital asset definitions and market structures. Concurrently, technical architectures are pushing past custodial wrapping models toward trustless, native cross-chain liquidity protocols like THORChain, optimizing security and capital efficiency between Bitcoin and EVM ecosystems.",
+  "last_updated": "2026-12-31T16:01:13.235070Z",
+  "executive_briefing": "The crypto landscape continues to evolve around institutional maturity, legislative gridlock concerning digital assets, and the maturation of cross-chain liquidity. Institutional adoption of Bitcoin remains robustly anchored by spot ETFs and corporate treasuries. Meanwhile, Ethereum sustains its foundational dominance in smart contract execution and decentralized applications. Regulatory progress remains stalled following Senate hurdles with the Clarity Act, delaying comprehensive market structures, while technical architectures lean heavily into trustless, native cross-chain routing such as THORChain to bridge Bitcoin and EVM ecosystems.",
   "trends": [
     {
       "id": "btc-evm-native-cross-chain-liquidity",
@@ -15,7 +15,9 @@
       ],
       "source_links": [
         "https://www.gate.com/learn/articles/how-thorchain-enables-btc-to-eth-cross-chain-swaps",
-        "https://ethereum.org/bridges"
+        "https://docs.thorchain.org/native-cross-chain-swaps",
+        "https://defillama.com/research/spotlight/thorchain-cross-chain-btc-to-eth-swap-cost",
+        "https://www.thordex.io"
       ],
       "source_details": [
         {
@@ -25,20 +27,32 @@
           "published_date": null
         },
         {
-          "url": "https://ethereum.org/bridges",
-          "domain": "ethereum.org",
-          "type": "primary",
+          "url": "https://docs.thorchain.org/native-cross-chain-swaps",
+          "domain": "docs.thorchain.org",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://defillama.com/research/spotlight/thorchain-cross-chain-btc-to-eth-swap-cost",
+          "domain": "defillama.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
+          "url": "https://www.thordex.io",
+          "domain": "thordex.io",
+          "type": "secondary",
           "published_date": null
         }
       ],
       "source_quality": {
-        "total_sources": 2,
-        "primary_source_count": 1,
-        "secondary_source_count": 1,
+        "total_sources": 4,
+        "primary_source_count": 0,
+        "secondary_source_count": 4,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
-        "has_primary_sources": true,
-        "source_risk": "low"
+        "has_primary_sources": false,
+        "source_risk": "medium"
       },
       "confidence": 0.97,
       "reasoning": "Technical adoption remains high as native protocols prove more resilient than legacy custodial bridges.",
@@ -49,9 +63,13 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [],
+        "new_sources": [
+          "https://defillama.com/research/spotlight/thorchain-cross-chain-btc-to-eth-swap-cost",
+          "https://docs.thorchain.org/native-cross-chain-swaps",
+          "https://www.thordex.io"
+        ],
         "dropped_sources": [
-          "https://www.bitunix.com/hub/blog/bitcoin/bitcoin-to-ethereum-bridges-defi"
+          "https://ethereum.org/bridges"
         ],
         "summary_changed": false
       }
@@ -117,9 +135,7 @@
         "previous_stage": "Peak Hype",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [
-          "https://www.theblock.co/learn/macro/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc-407111"
-        ],
+        "new_sources": [],
         "dropped_sources": [],
         "summary_changed": false
       }
@@ -138,6 +154,7 @@
       "source_links": [
         "https://ethereum.org",
         "https://etherscan.io",
+        "https://coinmarketcap.com/currencies/ethereum",
         "https://www.binance.com/en/price/ethereum"
       ],
       "source_details": [
@@ -154,6 +171,12 @@
           "published_date": null
         },
         {
+          "url": "https://coinmarketcap.com/currencies/ethereum",
+          "domain": "coinmarketcap.com",
+          "type": "secondary",
+          "published_date": null
+        },
+        {
           "url": "https://www.binance.com/en/price/ethereum",
           "domain": "binance.com",
           "type": "secondary",
@@ -161,9 +184,9 @@
         }
       ],
       "source_quality": {
-        "total_sources": 3,
+        "total_sources": 4,
         "primary_source_count": 1,
-        "secondary_source_count": 2,
+        "secondary_source_count": 3,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": true,
@@ -178,7 +201,9 @@
         "previous_stage": "Breakthrough",
         "velocity_delta": 0,
         "previous_velocity": "High",
-        "new_sources": [],
+        "new_sources": [
+          "https://coinmarketcap.com/currencies/ethereum"
+        ],
         "dropped_sources": [],
         "summary_changed": false
       }
@@ -189,7 +214,7 @@
       "stage": "Incubation",
       "velocity": "Moderate",
       "category": "Regulation",
-      "summary": "Legislative stalemate in the U.S. Senate regarding stablecoin regulation continues to delay broader statutory clarity for digital assets.",
+      "summary": "Legislative stalemate in the U.S. Senate regarding the Clarity Act continues to delay broader statutory clarity for digital assets.",
       "evidence": [
         "Senate procedural gridlock following the defeat of the latest cloture vote.",
         "Ongoing disputes regarding jurisdictional oversight of yield-bearing assets."
@@ -197,7 +222,7 @@
       "source_links": [
         "https://www.forbes.com/sites/digital-assets/2026/11/11/the-clarity-act-is-effectively-tabled-until-january-after-a-49-50-senate-defeat-and-a-democratic-midterm-sweep",
         "https://www.banking.senate.gov/newsroom/majority/the-facts-the-clarity-act",
-        "https://digitalmoneytimes.com/2026/12/23/clarity-act-status-senate-cloture-vote-hr-3633"
+        "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text"
       ],
       "source_details": [
         {
@@ -213,16 +238,16 @@
           "published_date": null
         },
         {
-          "url": "https://digitalmoneytimes.com/2026/12/23/clarity-act-status-senate-cloture-vote-hr-3633",
-          "domain": "digitalmoneytimes.com",
-          "type": "secondary",
-          "published_date": "2026-12-23"
+          "url": "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text",
+          "domain": "lummis.senate.gov",
+          "type": "primary",
+          "published_date": null
         }
       ],
       "source_quality": {
         "total_sources": 3,
-        "primary_source_count": 1,
-        "secondary_source_count": 2,
+        "primary_source_count": 2,
+        "secondary_source_count": 1,
         "wikipedia_source_count": 0,
         "blog_source_count": 0,
         "has_primary_sources": true,
@@ -238,19 +263,19 @@
         "velocity_delta": 0,
         "previous_velocity": "Moderate",
         "new_sources": [
-          "https://digitalmoneytimes.com/2026/12/23/clarity-act-status-senate-cloture-vote-hr-3633"
+          "https://www.lummis.senate.gov/press-releases/lummis-releases-updated-clarity-act-text"
         ],
         "dropped_sources": [
-          "https://tech-insider.org/clarity-act-crypto-regulation-senate-stablecoin-2026"
+          "https://digitalmoneytimes.com/2026/12/23/clarity-act-status-senate-cloture-vote-hr-3633"
         ],
-        "summary_changed": false
+        "summary_changed": true
       }
     }
   ],
   "intelligence_metadata": {
     "agent": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-31T10:01:35.202373Z",
+    "timestamp": "2026-12-31T16:01:13.235070Z",
     "active_narratives": 4,
     "validation": {
       "accepted": 4,
@@ -261,7 +286,7 @@
       "status": "success",
       "model": "gemini-3.5-flash-lite",
       "focus": "BTC / ETH / Clarity",
-      "timestamp": "2026-12-31T10:01:35.202373Z",
+      "timestamp": "2026-12-31T16:01:13.235070Z",
       "search_result_count": 15,
       "validation_error_count": 0,
       "validation_failures": []
@@ -271,7 +296,7 @@
     "status": "success",
     "model": "gemini-3.5-flash-lite",
     "focus": "BTC / ETH / Clarity",
-    "timestamp": "2026-12-31T10:01:35.202373Z",
+    "timestamp": "2026-12-31T16:01:13.235070Z",
     "search_result_count": 15,
     "validation_error_count": 0,
     "validation_failures": []
