@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2026-12-31 22:01
+# Tax Intelligence Briefing - 2027-01-01 04:01
 
 The 2026 global tax landscape is heavily defined by heightened trade protectionism, aggressive import tariff updates, and the ongoing rollout of mandatory compliance architectures like Singapore's InvoiceNow. Statutory corporate income tax rates globally have stabilized near the 23.5% average, as nations prioritize administrative enforcement and digital tax tracking over competitive rate-cutting. Meanwhile, Pillar Two global minimum tax implementation continues to demand significant operational focus from multinational enterprises despite administrative fatigue.
