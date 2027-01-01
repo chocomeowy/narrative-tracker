@@ -1,3 +1,3 @@
-# Crypto Intelligence Briefing - 2027-01-01 10:00
+# Crypto Intelligence Briefing - 2027-01-01 16:01
 
-The crypto intelligence landscape continues to be shaped by institutional maturity, legislative gridlock surrounding the Clarity Act, and the expansion of native trustless interoperability. Bitcoin's role as a core institutional asset class remains firm through spot ETFs with assets approaching $100 billion and growing corporate treasury allocations. Meanwhile, Ethereum maintains its position as the foundational smart contract execution layer, and ongoing regulatory friction in the Senate highlights the continued need for clear jurisdictional boundaries between the SEC and CFTC.
+Institutional adoption of Bitcoin continues to mature as spot ETF assets approach $100 billion, firmly embedding digital assets within traditional corporate treasuries and institutional portfolios. Concurrently, statutory regulatory clarity remains stalled in the U.S. Senate as the CLARITY Act encounters post-midterm legislative friction, prolonging uncertainty around SEC versus CFTC jurisdictional authority.
