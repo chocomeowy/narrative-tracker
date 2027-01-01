@@ -1,3 +1,3 @@
-# Crypto Intelligence Briefing - 2027-01-01 16:01
+# Crypto Intelligence Briefing - 2027-01-01 22:01
 
-Institutional adoption of Bitcoin continues to mature as spot ETF assets approach $100 billion, firmly embedding digital assets within traditional corporate treasuries and institutional portfolios. Concurrently, statutory regulatory clarity remains stalled in the U.S. Senate as the CLARITY Act encounters post-midterm legislative friction, prolonging uncertainty around SEC versus CFTC jurisdictional authority.
+Institutional adoption of Bitcoin accelerates as spot ETF assets push closer to the $100 billion mark, cementing its position in traditional portfolios. Simultaneously, native cross-chain liquidity mechanisms between Bitcoin and Ethereum are expanding via decentralized protocols, bypassing wrapped asset risks. Regulatory frameworks like the Clarity Act remain crucial as debates persist over how statutory definitions will eventually impact cross-chain infrastructure and institutional holding strategies.
