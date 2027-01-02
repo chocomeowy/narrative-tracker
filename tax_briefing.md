@@ -1,3 +1,3 @@
-# Tax Intelligence Briefing - 2027-01-01 22:01
+# Tax Intelligence Briefing - 2027-01-02 04:01
 
 The global tax landscape in 2027 continues to be driven by robust compliance enforcement, international alignment around the Pillar Two global minimum tax, and dynamic trade protectionism. Statutory corporate tax rates globally remain anchored near a stable 23.5% average, signaling the conclusion of aggressive rate-cutting competition. Meanwhile, digital enforcement accelerates via initiatives like Singapore's InvoiceNow, and ongoing implementation friction defines the administrative rollout of global minimum tax frameworks for multinational corporations.
