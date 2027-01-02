@@ -1,3 +1,3 @@
-# Crypto Intelligence Briefing - 2027-01-01 22:01
+# Crypto Intelligence Briefing - 2027-01-02 04:01
 
-Institutional adoption of Bitcoin accelerates as spot ETF assets push closer to the $100 billion mark, cementing its position in traditional portfolios. Simultaneously, native cross-chain liquidity mechanisms between Bitcoin and Ethereum are expanding via decentralized protocols, bypassing wrapped asset risks. Regulatory frameworks like the Clarity Act remain crucial as debates persist over how statutory definitions will eventually impact cross-chain infrastructure and institutional holding strategies.
+Institutional adoption of Bitcoin remains robust as spot ETFs maintain heavy inflows, while cross-chain infrastructure between Bitcoin and Ethereum continues to mature. Meanwhile, regulatory efforts surrounding the Digital Asset Market Clarity Act face legislative hurdles in the Senate following recent votes, continuing to shape discussions around market structure, jurisdiction, and digital asset definitions.
